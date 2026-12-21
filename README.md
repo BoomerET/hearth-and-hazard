@@ -25,4 +25,4 @@ The editable source is in `src/inns` and `src/tables` (one JSON file per documen
 python3 tools/gen.py .
 ```
 
-Commit the changes and push a new version tag, such as `v1.1.0`.  GitHub Actions packs the compendiums and publishes the release, and Foundry offers the update.
+Commit and push the changes, then publish a new release on GitHub with a version tag such as `v1.1.0`.  GitHub Actions packs the compendiums and attaches the module files to the release, and Foundry offers the update.
