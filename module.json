@@ -2,7 +2,7 @@
   "id": "hearth-and-hazard",
   "title": "Hearth and Hazard: Inns for GURPS",
   "description": "100 inns, taverns and lodgings for GURPS Fourth Edition, Dungeon Fantasy style, as a journal compendium with 1d20 roll tables.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -14,9 +14,12 @@
   ],
   "url": "https://github.com/BoomerET/hearth-and-hazard",
   "manifest": "https://github.com/BoomerET/hearth-and-hazard/releases/latest/download/module.json",
-  "download": "https://github.com/BoomerET/hearth-and-hazard/releases/download/v1.0.0/hearth-and-hazard.zip",
+  "download": "https://github.com/BoomerET/hearth-and-hazard/releases/download/v1.1.0/hearth-and-hazard.zip",
   "styles": [
     "styles/hearth.css"
+  ],
+  "esmodules": [
+    "scripts/hearth.js"
   ],
   "packs": [
     {

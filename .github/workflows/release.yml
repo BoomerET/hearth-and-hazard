@@ -36,7 +36,7 @@ jobs:
       - name: Zip the module
         run: |
           mkdir -p dist/hearth-and-hazard
-          cp -r module.json README.md styles packs dist/hearth-and-hazard/
+          cp -r module.json README.md styles scripts packs dist/hearth-and-hazard/
           cd dist/hearth-and-hazard && zip -r ../../hearth-and-hazard.zip .
 
       - name: Attach the files to the release

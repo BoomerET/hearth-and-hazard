@@ -144,20 +144,21 @@ def main():
                  "img": "icons/svg/d20-grey.svg", "formula": "1d20",
                  "description": f"<p>Roll for a random {esc(g.lower())} inn.  Click the result to open its journal entry.</p>",
                  "replacement": True, "displayRoll": True, "folder": None, "sort": (k + 1) * 1000,
-                 "ownership": {"default": 0}, "flags": {}, "results": results}
+                 "ownership": {"default": 0}, "flags": {MOD: {"innTable": True}}, "results": results}
         safe = "".join(c if c.isalnum() else "_" for c in g)
         (OUT / "src" / "tables" / f"table_{safe}_{tid}.json").write_text(json.dumps(table, indent=2, ensure_ascii=False))
 
     module = {
         "id": MOD, "title": "Hearth and Hazard: Inns for GURPS",
         "description": "100 inns, taverns and lodgings for GURPS Fourth Edition, Dungeon Fantasy style, as a journal compendium with 1d20 roll tables.",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "compatibility": {"minimum": "13", "verified": "14"},
         "authors": [{"name": "N5BA"}],
         "url": "https://github.com/BoomerET/hearth-and-hazard",
         "manifest": "https://github.com/BoomerET/hearth-and-hazard/releases/latest/download/module.json",
-        "download": "https://github.com/BoomerET/hearth-and-hazard/releases/download/v1.0.0/hearth-and-hazard.zip",
+        "download": "https://github.com/BoomerET/hearth-and-hazard/releases/download/v1.1.0/hearth-and-hazard.zip",
         "styles": ["styles/hearth.css"],
+        "esmodules": ["scripts/hearth.js"],
         "packs": [{"name": PACK, "label": "Hearth and Hazard: Inns", "path": f"packs/{PACK}",
                    "type": "JournalEntry", "ownership": {"PLAYER": "NONE", "ASSISTANT": "OWNER"}},
                   {"name": "tables", "label": "Hearth and Hazard: Roll Tables", "path": "packs/tables",

@@ -8,7 +8,7 @@
   />
 </p>
 
-A Foundry VTT module with 100 inns, taverns and lodgings for GURPS Fourth Edition, Dungeon Fantasy style.  This is version 1.0.0.
+A Foundry VTT module with 100 inns, taverns and lodgings for GURPS Fourth Edition, Dungeon Fantasy style.  This is version 1.1.0.
 
 - **Hearth and Hazard: Inns** has a Start Here folder (How to Use and the Quick-Pick Table) and five folders of 20 inns each: Town and City, Road and River, Wilderness, Dungeon-Side, and Strange and Exotic.
 - **Hearth and Hazard: Roll Tables** has one 1d20 table for each group.  Each result links to its inn.
