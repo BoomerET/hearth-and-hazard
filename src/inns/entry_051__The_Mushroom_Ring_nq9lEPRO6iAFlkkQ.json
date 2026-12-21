@@ -1,0 +1,32 @@
+{
+  "_id": "nq9lEPRO6iAFlkkQ",
+  "_key": "!journal!nq9lEPRO6iAFlkkQ",
+  "name": "051. The Mushroom Ring",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 51000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "BucL7k4Ckxq6dQxI",
+      "_key": "!journal.pages!nq9lEPRO6iAFlkkQ.BucL7k4Ckxq6dQxI",
+      "name": "051. The Mushroom Ring",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 51 · Wilderness</span><h1>The Mushroom Ring</h1>\n<p class=\"hh-tagline\">Fey inn that appears in a fairy ring after dark.</p>\n<p class=\"hh-meta\"><span>Where: Forest glade</span><span>Price tier: Strange</span><span>Best for: Fey bargains, lost time</span></p></header>\n<p class=\"hh-desc\">When the moon rises, a lantern-lit inn appears inside a ring of white mushrooms.  The food is wonderful, the music is better, and no one wants to leave.  Time runs differently inside.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>The Host</strong>, a fey lord.</p>\n<p><em>Traits:</em> Trickster, Appearance (Very Handsome), Code of Honor (keeps the letter of a bargain).</p>\n<p><em>Skills:</em> Fast-Talk-17, Carousing-16, Thaumatology-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A night&#x27;s stay</td><td>A memory of your choice</td></tr><tr><td>A feast</td><td>A secret</td></tr><tr><td>Directions home</td><td>Your true name</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who gives a gift without being asked.</li><li>−4 for anyone who refuses food or drink.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Leave before dawn, or you&#x27;ll come back years later.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A guest the heroes meet inside says he arrived yesterday.  His clothes are a century out of date.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-m15XqKuN6b6ogigw\"><h3>Secret (GM only)</h3><p>The fey court needs a mortal champion for a duel, and the Host has picked one of the heroes.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

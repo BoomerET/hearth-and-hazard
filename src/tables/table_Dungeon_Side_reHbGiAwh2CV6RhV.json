@@ -1,0 +1,338 @@
+{
+  "_id": "reHbGiAwh2CV6RhV",
+  "_key": "!tables!reHbGiAwh2CV6RhV",
+  "name": "Hearth and Hazard: Dungeon-Side",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d20",
+  "description": "<p>Roll for a random dungeon-side inn.  Click the result to open its journal entry.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "DKMeN6aJ7EE61VGX",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.DKMeN6aJ7EE61VGX",
+      "type": "document",
+      "name": "The Lantern and Ladder",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Cp8bNH9x3nT3xoyU",
+      "description": "<p>No. 1.  Adventurers&#x27; inn on the main street of a dungeon town.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "igLcemwHwDdqaBLy",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.igLcemwHwDdqaBLy",
+      "type": "document",
+      "name": "The Last Torch",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.58l6IWfdm3NEVv4D",
+      "description": "<p>No. 6.  Lone hut at the dungeon entrance, outside the town walls.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "sZHt9KI5yTBTSntI",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.sZHt9KI5yTBTSntI",
+      "type": "document",
+      "name": "The Bucket and Rope",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.PpPjwpoTlk5e7zem",
+      "description": "<p>No. 63.  Inn at the top of a well shaft that leads into the dungeon.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "j6F1LEiaqIzJrimO",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.j6F1LEiaqIzJrimO",
+      "type": "document",
+      "name": "The Goblin Market",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.L8KkZC7YsFlOUEZg",
+      "description": "<p>No. 64.  Goblin-run inn in a truce zone on the dungeon&#x27;s first level.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "MVmsmeFcdr1LTZot",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.MVmsmeFcdr1LTZot",
+      "type": "document",
+      "name": "The Second Chance",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.QuG5AlxhniPi6rp9",
+      "description": "<p>No. 65.  Temple outpost that brings back the dead, for a price.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "qP4hrRifbcWJn2YC",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.qP4hrRifbcWJn2YC",
+      "type": "document",
+      "name": "The Map Room",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.mI0rJiEDOmmB1Mqa",
+      "description": "<p>No. 66.  Cartographers&#x27; tavern that buys and sells dungeon maps.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Odci4Q9l0VJcOgUA",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.Odci4Q9l0VJcOgUA",
+      "type": "document",
+      "name": "The Mule Line",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.fLQceehtcKqFyzdx",
+      "description": "<p>No. 67.  Porters&#x27; and hirelings&#x27; hall near the dungeon entrance.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "vKzKGTFRJTX0BPKY",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.vKzKGTFRJTX0BPKY",
+      "type": "document",
+      "name": "The Bone Pile",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.kAXhbW13twlbJP3d",
+      "description": "<p>No. 68.  Tavern that cooks monsters brought up from the dungeon.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "BEopRTzTJ6JLOnUe",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.BEopRTzTJ6JLOnUe",
+      "type": "document",
+      "name": "The Echo",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.li8UU2i973Ss0ryK",
+      "description": "<p>No. 69.  Inn carved into the dungeon&#x27;s outer antechamber.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1TuybaOV73McTmmD",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.1TuybaOV73McTmmD",
+      "type": "document",
+      "name": "The Deep Gate Barracks",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Fh8zLsJk91g3CNRv",
+      "description": "<p>No. 70.  Garrison guarding the dungeon that rents bunks to delvers.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "lKKl5hzHxGBTMWpQ",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.lKKl5hzHxGBTMWpQ",
+      "type": "document",
+      "name": "The Lucky Dip",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.aYWzIXnh1e5a7ckE",
+      "description": "<p>No. 71.  Charm-seller&#x27;s bar where delvers buy their luck.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4bYU3ksLWqWALBVR",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.4bYU3ksLWqWALBVR",
+      "type": "document",
+      "name": "The Undercroft Club",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.LfDkEC43YCUlmTiW",
+      "description": "<p>No. 72.  Exclusive club for delvers who have reached the third level.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9dg1W3WLjD47rkmQ",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.9dg1W3WLjD47rkmQ",
+      "type": "document",
+      "name": "The Rescuers' Lodge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.aVr0WUOphs6W2VDl",
+      "description": "<p>No. 73.  Rescue company that brings lost parties back, for a fee.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bzcYWarGqN8F8Ffn",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.bzcYWarGqN8F8Ffn",
+      "type": "document",
+      "name": "The Slime Pit",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Zz15Qn8jiBNIGiRJ",
+      "description": "<p>No. 74.  Tavern built over a cavern of garbage-eating slime.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "VjyzYdFTZYZDfJDG",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.VjyzYdFTZYZDfJDG",
+      "type": "document",
+      "name": "The Last Will",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.nc3rSsiEUFtFW4iR",
+      "description": "<p>No. 75.  Notary&#x27;s tavern where delvers leave wills and money.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "RE66K4RzEjY4uMps",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.RE66K4RzEjY4uMps",
+      "type": "document",
+      "name": "The Mirror",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.MhYLoMH5rPkJjjf1",
+      "description": "<p>No. 76.  A perfect copy of the Lantern and Ladder, on the dungeon&#x27;s second level.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "KADhiYhp8h6Ea7zw",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.KADhiYhp8h6Ea7zw",
+      "type": "document",
+      "name": "The Mushroom Farm",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.6BQf8Asybz8uNuG1",
+      "description": "<p>No. 77.  Underground farm stall that feeds delvers on the second level.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "tYldRyKd5G2Lp3cc",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.tYldRyKd5G2Lp3cc",
+      "type": "document",
+      "name": "The Chain Gang",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.WzQQ5SRRFvAfhhwf",
+      "description": "<p>No. 78.  Prison camp where convicts work the dungeon, with an inn for guards and visitors.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "axrGN88KNlePm6QJ",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.axrGN88KNlePm6QJ",
+      "type": "document",
+      "name": "The Dragon's Tooth",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.TpuFhArUgqzT6ZnH",
+      "description": "<p>No. 79.  Trophy tavern built by the band that slew a dragon.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "LEq0YxQNXtL1rmZs",
+      "_key": "!tables.results!reHbGiAwh2CV6RhV.LEq0YxQNXtL1rmZs",
+      "type": "document",
+      "name": "The Bards' Watch",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.z60cUCOMfP69RCnd",
+      "description": "<p>No. 80.  Tavern where bards wait to buy the stories of returning delvers.</p>",
+      "img": "icons/svg/door-exit.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ]
+}

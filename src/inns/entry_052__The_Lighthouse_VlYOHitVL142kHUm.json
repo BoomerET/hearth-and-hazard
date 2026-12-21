@@ -1,0 +1,32 @@
+{
+  "_id": "VlYOHitVL142kHUm",
+  "_key": "!journal!VlYOHitVL142kHUm",
+  "name": "052. The Lighthouse",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 52000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "qRrk5JH7EkLmoNjz",
+      "_key": "!journal.pages!VlYOHitVL142kHUm.qRrk5JH7EkLmoNjz",
+      "name": "052. The Lighthouse",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 52 · Wilderness</span><h1>The Lighthouse</h1>\n<p class=\"hh-tagline\">Lonely lighthouse that takes in shipwrecked guests.</p>\n<p class=\"hh-meta\"><span>Where: Rocky coast</span><span>Price tier: Low</span><span>Best for: Wrecks, storms, smugglers</span></p></header>\n<p class=\"hh-desc\">A white tower on a black rock, with a lamp that burns all night.  The keeper&#x27;s kitchen is warm and the rooms are tiny.  Wreckage washes up on the beach below after every storm.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ansel Rook</strong>, lighthouse keeper.</p>\n<p><em>Traits:</em> Loner (9), Sense of Duty (sailors), Secret (brother).</p>\n<p><em>Skills:</em> Weather Sense-15, Navigation (Sea)-13, Swimming-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Supper</td><td>$3</td></tr><tr><td>Salvage bought</td><td>Half its value</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for sailors.</li><li>−3 for anyone who touches the lamp.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Wreckers on this coast use false lights to lure ships onto the rocks.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>On a stormy night, a second light appears on the cliffs and a ship turns toward it.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-MwlYiVEezToiSxdo\"><h3>Secret (GM only)</h3><p>The wrecker is Ansel&#x27;s brother.  Ansel has never been able to turn him in.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

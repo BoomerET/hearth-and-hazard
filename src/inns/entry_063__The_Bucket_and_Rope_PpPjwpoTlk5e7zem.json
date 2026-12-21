@@ -1,0 +1,32 @@
+{
+  "_id": "PpPjwpoTlk5e7zem",
+  "_key": "!journal!PpPjwpoTlk5e7zem",
+  "name": "063. The Bucket and Rope",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 63000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "kuvk8s4CVJ9AQuwI",
+      "_key": "!journal.pages!PpPjwpoTlk5e7zem.kuvk8s4CVJ9AQuwI",
+      "name": "063. The Bucket and Rope",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 63 · Dungeon-Side</span><h1>The Bucket and Rope</h1>\n<p class=\"hh-tagline\">Inn at the top of a well shaft that leads into the dungeon.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon entrance</span><span>Price tier: Medium</span><span>Best for: Getting in, getting out</span></p></header>\n<p class=\"hh-desc\">A windlass stands over a black shaft in the middle of the common room.  For a fee, the innkeeper lowers delvers in a big iron bucket.  A bell on the rope rings when someone below wants to come up.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mags Tolley</strong>, windlass keeper.</p>\n<p><em>Traits:</em> ST 14, Greed (12), Secret (cuts ropes).</p>\n<p><em>Skills:</em> Climbing-13, Merchant-13, Intimidation-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Lowered into the shaft</td><td>$5 each</td></tr><tr><td>Hauled back up</td><td>$10 each, $20 with loot</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for regulars who always come back.</li><li>−2 for anyone who tries to climb down without paying.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A rival party went down three days ago and the bell hasn&#x27;t rung since.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The bell rings at midnight, and whoever is in the bucket is far too heavy.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-e1mZVfBmYhmFAcqg\"><h3>Secret (GM only)</h3><p>Mags has cut the rope on parties who didn&#x27;t pay her what she thought they owed.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

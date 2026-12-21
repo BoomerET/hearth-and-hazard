@@ -1,0 +1,32 @@
+{
+  "_id": "fRxhRdFaYk6qpK6m",
+  "_key": "!journal!fRxhRdFaYk6qpK6m",
+  "name": "060. The Spider Bridge",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 60000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "TTlPp20kuAUti8Jb",
+      "_key": "!journal.pages!fRxhRdFaYk6qpK6m.TTlPp20kuAUti8Jb",
+      "name": "060. The Spider Bridge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 60 · Wilderness</span><h1>The Spider Bridge</h1>\n<p class=\"hh-tagline\">Lodge at the edge of a chasm crossed by a rope bridge.</p>\n<p class=\"hh-meta\"><span>Where: Chasm</span><span>Price tier: Medium</span><span>Best for: Crossings, climbing, spiders</span></p></header>\n<p class=\"hh-desc\">The lodge clings to the cliff edge, and the only bridge across the chasm starts at its back door.  Ropes, pulleys and nets hang everywhere.  Webs glint in the depths below.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ketta Rope</strong>, bridge-keeper.</p>\n<p><em>Traits:</em> Fearlessness 2, Secret (feeds the spiders), Greed (12).</p>\n<p><em>Skills:</em> Climbing-16, Knot-Tying-16, Merchant-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Bridge crossing</td><td>$5</td></tr><tr><td>Rope, 10 yards</td><td>$1</td></tr><tr><td>Climbing guide</td><td>$20</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for good climbers.</li><li>−3 for anyone who damages the bridge.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Giant spiders live in the chasm, and the bridge is half rope and half web.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The bridge snaps while the heroes are halfway across, and they land in the webs.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-CkY0fuwimNQ0SU4N\"><h3>Secret (GM only)</h3><p>Ketta feeds the spiders, and in return they keep the bridge strong.  This time, she cut it herself.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

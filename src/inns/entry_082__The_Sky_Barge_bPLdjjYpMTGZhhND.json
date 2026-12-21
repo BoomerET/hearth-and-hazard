@@ -1,0 +1,32 @@
+{
+  "_id": "bPLdjjYpMTGZhhND",
+  "_key": "!journal!bPLdjjYpMTGZhhND",
+  "name": "082. The Sky Barge",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 82000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "qf2yXCcFl1UQ0hzp",
+      "_key": "!journal.pages!bPLdjjYpMTGZhhND.qf2yXCcFl1UQ0hzp",
+      "name": "082. The Sky Barge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 82 · Strange and Exotic</span><h1>The Sky Barge</h1>\n<p class=\"hh-tagline\">Flying inn on a tethered cloud-ship.</p>\n<p class=\"hh-meta\"><span>Where: Above the clouds</span><span>Price tier: Very high</span><span>Best for: Travel, views, sky pirates</span></p></header>\n<p class=\"hh-desc\">A wooden ship floats on enchanted sails, tied to a mountain peak by a long chain.  Guests ride up in a basket and dine above the clouds.  Every few weeks, the chain is cut and the inn sails somewhere new.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Captain Aelith Windward</strong>, sky captain.</p>\n<p><em>Traits:</em> Fearlessness 2, Overconfidence (12), Code of Honor (Sky sailor&#x27;s).</p>\n<p><em>Skills:</em> Shiphandling (Airship)-15, Navigation (Air)-14, Shortsword-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Cabin</td><td>$80</td></tr><tr><td>Supper above the clouds</td><td>$15</td></tr><tr><td>Passage when the inn sails</td><td>$100 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who isn&#x27;t sick on the way up.</li><li>−3 for anyone who touches the sails.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Sky pirates are hunting enchanted ships for their sails.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Pirates board during dinner.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-1EyM5A7ycu7SMd3q\"><h3>Secret (GM only)</h3><p>The sails are made from the wings of a captured storm spirit, and it wants them back.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

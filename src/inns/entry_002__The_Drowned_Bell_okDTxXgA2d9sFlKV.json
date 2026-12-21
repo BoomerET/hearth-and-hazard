@@ -1,0 +1,32 @@
+{
+  "_id": "okDTxXgA2d9sFlKV",
+  "_key": "!journal!okDTxXgA2d9sFlKV",
+  "name": "002. The Drowned Bell",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "RU5uQ3sLYqLuda3I",
+      "_key": "!journal.pages!okDTxXgA2d9sFlKV.RU5uQ3sLYqLuda3I",
+      "name": "002. The Drowned Bell",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 2 · Road and River</span><h1>The Drowned Bell</h1>\n<p class=\"hh-tagline\">Tavern on a moored river barge.</p>\n<p class=\"hh-meta\"><span>Where: River</span><span>Price tier: Low</span><span>Best for: Gambling, smuggling</span></p></header>\n<p class=\"hh-desc\">The deck tilts a little with the current and every table is nailed down.  A cracked bronze bell hangs from the mast, and the regulars go quiet whenever it rings on its own.  Ale is cheap and fish stew is always on.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Old Pell</strong>, river captain.</p>\n<p><em>Traits:</em> Greed (12), Odious Personal Habit (spits).</p>\n<p><em>Skills:</em> Boating-14, Gambling-14, Fast-Talk-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Hammock below deck</td><td>$5</td></tr><tr><td>Stew and ale</td><td>$3</td></tr><tr><td>All-night gambling table</td><td>$1 minimum bet</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who wins big and buys a round.</li><li>−1 after three drinks, as the tilting deck makes everyone grumpy (and −1 DX).</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The bell rings when something large swims under the hull, and it has been ringing more each week.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Something cuts the mooring ropes at midnight and the barge starts drifting toward the weir.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-gSadf57GfrfaeHav\"><h3>Secret (GM only)</h3><p>Pell runs a smuggling drop through a hatch below the waterline.  The thing under the hull is a creature his last shipment let loose.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

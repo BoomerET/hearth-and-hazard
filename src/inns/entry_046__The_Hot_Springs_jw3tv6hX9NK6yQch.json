@@ -1,0 +1,32 @@
+{
+  "_id": "jw3tv6hX9NK6yQch",
+  "_key": "!journal!jw3tv6hX9NK6yQch",
+  "name": "046. The Hot Springs",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 46000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "uF7kjKEKh3btvfay",
+      "_key": "!journal.pages!jw3tv6hX9NK6yQch.uF7kjKEKh3btvfay",
+      "name": "046. The Hot Springs",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 46 · Wilderness</span><h1>The Hot Springs</h1>\n<p class=\"hh-tagline\">Mountain spa built around steaming pools.</p>\n<p class=\"hh-meta\"><span>Where: Mountains</span><span>Price tier: Medium</span><span>Best for: Rest, recovery, fire spirits</span></p></header>\n<p class=\"hh-desc\">Wooden bathhouses sit around pools of steaming water that smell of sulfur.  Guests come to soak away wounds and aches.  The water has been getting hotter every year.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Grandmother Brisa</strong>, bath-keeper and herbalist.</p>\n<p><em>Traits:</em> Charitable (12), Empathy, Stubbornness.</p>\n<p><em>Skills:</em> Herb Lore-14, Physician-12, Hidden Lore (Spirits)-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$20</td></tr><tr><td>Day of soaking</td><td>$5; +1 to HT rolls to recover HP that day</td></tr><tr><td>Herbal poultice</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for wounded guests.</li><li>−2 for anyone who fouls the water.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Last week one pool boiled over and a bather was badly burned.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A fire salamander climbs out of the hottest pool.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-urg7zfknBIS2ZNjl\"><h3>Secret (GM only)</h3><p>The springs are the breath of a sleeping fire spirit under the mountain.  Brisa sings it a lullaby every night.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

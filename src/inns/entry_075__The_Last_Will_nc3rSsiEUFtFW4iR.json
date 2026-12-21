@@ -1,0 +1,32 @@
+{
+  "_id": "nc3rSsiEUFtFW4iR",
+  "_key": "!journal!nc3rSsiEUFtFW4iR",
+  "name": "075. The Last Will",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 75000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "4LNgV6GYF9NLqCCu",
+      "_key": "!journal.pages!nc3rSsiEUFtFW4iR.4LNgV6GYF9NLqCCu",
+      "name": "075. The Last Will",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 75 · Dungeon-Side</span><h1>The Last Will</h1>\n<p class=\"hh-tagline\">Notary&#x27;s tavern where delvers leave wills and money.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Medium</span><span>Best for: Banking, wills, inheritance</span></p></header>\n<p class=\"hh-desc\">Quiet rooms, a heavy vault and a notary who sees every delver before they go down.  Wills are written and sealed at the bar.  Unclaimed fortunes are read out on the first of every month.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Notary Silas Thorne</strong>, notary and banker.</p>\n<p><em>Traits:</em> Honesty (9), Miserliness (12), Secret (knows who comes back).</p>\n<p><em>Skills:</em> Law-15, Administration-15, Accounting-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Will written and sealed</td><td>$20</td></tr><tr><td>Deposit in the vault</td><td>2% per month</td></tr><tr><td>Inheritance claimed</td><td>5% fee</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone with a deposit.</li><li>−3 for anyone trying to claim a will that isn&#x27;t theirs.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A delver who died last week left everything to strangers.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The strangers are the heroes.  The dead delver&#x27;s family is not happy.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-gGUdSoMsBZYPmkja\"><h3>Secret (GM only)</h3><p>Silas has an arrangement with the shrine (No. 65) and knows which dead delvers will be raised.  He delays their wills.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

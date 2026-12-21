@@ -1,0 +1,32 @@
+{
+  "_id": "Swmdvj5PwZh0mrlx",
+  "_key": "!journal!Swmdvj5PwZh0mrlx",
+  "name": "094. The Brass Embassy",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 94000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "fuSh7PA4JatxFax6",
+      "_key": "!journal.pages!Swmdvj5PwZh0mrlx.fuSh7PA4JatxFax6",
+      "name": "094. The Brass Embassy",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 94 · Strange and Exotic</span><h1>The Brass Embassy</h1>\n<p class=\"hh-tagline\">Demon-run inn where contracts are always honored.</p>\n<p class=\"hh-meta\"><span>Where: Crossroads at midnight</span><span>Price tier: Very high</span><span>Best for: Deals, devils, desperate needs</span></p></header>\n<p class=\"hh-desc\">Red velvet, brass fixtures and perfect service.  The staff have horns and impeccable manners.  Anything can be bought here, as long as you read the small print.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mister Ashgrave</strong>, infernal envoy.</p>\n<p><em>Traits:</em> Code of Honor (keeps contracts), Charisma 3, Secret (true name).</p>\n<p><em>Skills:</em> Law (Infernal Contracts)-20, Diplomacy-17, Detect Lies-16.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>One small favor</td></tr><tr><td>A wish</td><td>A soul, or a substitute</td></tr><tr><td>Legal advice</td><td>$100</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who signs a contract.</li><li>−3 for anyone who quotes scripture.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A desperate noble signed his firstborn away here last month.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The noble begs the heroes to find a loophole in his contract.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-SrumRX4ZSBbmyMj4\"><h3>Secret (GM only)</h3><p>Every contract has a loophole, and Ashgrave hides it in plain sight.  He respects anyone who finds it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

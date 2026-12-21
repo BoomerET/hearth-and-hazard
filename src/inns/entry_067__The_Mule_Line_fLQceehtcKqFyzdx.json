@@ -1,0 +1,32 @@
+{
+  "_id": "fLQceehtcKqFyzdx",
+  "_key": "!journal!fLQceehtcKqFyzdx",
+  "name": "067. The Mule Line",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 67000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "r38mOHyElXcUOPfi",
+      "_key": "!journal.pages!fLQceehtcKqFyzdx.r38mOHyElXcUOPfi",
+      "name": "067. The Mule Line",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 67 · Dungeon-Side</span><h1>The Mule Line</h1>\n<p class=\"hh-tagline\">Porters&#x27; and hirelings&#x27; hall near the dungeon entrance.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Low</span><span>Best for: Hiring help</span></p></header>\n<p class=\"hh-desc\">Strong backs, torch-bearers and cooks wait on benches for work.  The hiring board lists who&#x27;s available and what they charge.  Everyone has a story about a party that didn&#x27;t pay.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Big Tam</strong>, hiring master.</p>\n<p><em>Traits:</em> ST 15, Sense of Duty (hirelings), Bad Temper (12).</p>\n<p><em>Skills:</em> Leadership-12, Packing-14, Brawling-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$5</td></tr><tr><td>Porter</td><td>$15 per day plus a share</td></tr><tr><td>Torchbearer</td><td>$10 per day plus a share</td></tr><tr><td>Cook</td><td>$12 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for parties that brought their hirelings home.</li><li>−4 for parties known to abandon hirelings.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Hirelings have been going missing, even from parties that came back safely.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The hirelings go on strike until someone finds out what happened to the missing.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Hp1GJ7z54UPPO6On\"><h3>Secret (GM only)</h3><p>A rival company is luring hirelings with fake contracts and selling them to something below.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

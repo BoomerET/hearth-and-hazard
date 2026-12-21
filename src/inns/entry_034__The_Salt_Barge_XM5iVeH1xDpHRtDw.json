@@ -1,0 +1,32 @@
+{
+  "_id": "XM5iVeH1xDpHRtDw",
+  "_key": "!journal!XM5iVeH1xDpHRtDw",
+  "name": "034. The Salt Barge",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 34000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Rh3jyQK7tdrpLO9M",
+      "_key": "!journal.pages!XM5iVeH1xDpHRtDw.Rh3jyQK7tdrpLO9M",
+      "name": "034. The Salt Barge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 34 · Road and River</span><h1>The Salt Barge</h1>\n<p class=\"hh-tagline\">Trading barge that carries guests downriver.</p>\n<p class=\"hh-meta\"><span>Where: River</span><span>Price tier: Medium</span><span>Best for: River travel, trade, pirates</span></p></header>\n<p class=\"hh-desc\">A wide, flat barge with cabins on deck and salt in the hold.  It drifts downriver by day and ties up at night.  Guests pay for the trip as well as the bed.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Captain Yara Tull</strong>, barge captain.</p>\n<p><em>Traits:</em> Sense of Duty (crew), Secret (pirate family), Combat Reflexes.</p>\n<p><em>Skills:</em> Boating-15, Merchant-14, Shortsword-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Cabin, per day of travel</td><td>$15</td></tr><tr><td>Meals</td><td>$3</td></tr><tr><td>Cargo space</td><td>$5 per 100 lbs</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for paying passengers who help with the poles.</li><li>−2 for anyone who goes into the hold.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>River pirates have been taking barges between here and the delta.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Pirates attack at dusk, and they seem to know exactly which cabin to raid.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-WHT5zySivzNeoxAp\"><h3>Secret (GM only)</h3><p>Yara&#x27;s sister is the pirate queen.  The hold carries a hostage being returned to her.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

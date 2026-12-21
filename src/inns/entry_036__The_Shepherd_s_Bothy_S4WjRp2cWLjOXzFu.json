@@ -1,0 +1,32 @@
+{
+  "_id": "S4WjRp2cWLjOXzFu",
+  "_key": "!journal!S4WjRp2cWLjOXzFu",
+  "name": "036. The Shepherd's Bothy",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 36000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "dRSDr9ZoJgFvhjhV",
+      "_key": "!journal.pages!S4WjRp2cWLjOXzFu.dRSDr9ZoJgFvhjhV",
+      "name": "036. The Shepherd's Bothy",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 36 · Road and River</span><h1>The Shepherd&#x27;s Bothy</h1>\n<p class=\"hh-tagline\">Drovers&#x27; stopover on a high moorland road.</p>\n<p class=\"hh-meta\"><span>Where: Moorland road</span><span>Price tier: Low</span><span>Best for: Weather, local lore</span></p></header>\n<p class=\"hh-desc\">A stone hut with a turf roof, a peat fire and a sheepdog that watches everyone.  Drovers sleep in rows on the floor.  Wind howls over the moor all night.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Old Ewan</strong>, shepherd.</p>\n<p><em>Traits:</em> Loner (12), Stubbornness, Animal Empathy.</p>\n<p><em>Skills:</em> Animal Handling (Dogs)-15, Survival (Plains)-14, Weather Sense-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Floor by the peat fire</td><td>$3</td></tr><tr><td>Mutton stew</td><td>$2</td></tr><tr><td>Guide across the moor</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone the dog likes (roll 1d: 4 or less).</li><li>−2 for anyone who kicks the dog.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Sheep are being found on the moor drained of blood, with no marks on them.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Ewan asks the heroes to hunt the killer, and the dog leads them to an old standing stone.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-XVo70U9wnKj1fmzv\"><h3>Secret (GM only)</h3><p>The dog is a spirit guardian of the moor, and it brought the heroes here for a reason.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

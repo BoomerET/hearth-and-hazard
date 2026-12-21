@@ -1,0 +1,32 @@
+{
+  "_id": "HCJ7WfNEQjI4lt9e",
+  "_key": "!journal!HCJ7WfNEQjI4lt9e",
+  "name": "091. The Mimic",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 91000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "09bA79wJ7FSFzNGa",
+      "_key": "!journal.pages!HCJ7WfNEQjI4lt9e.09bA79wJ7FSFzNGa",
+      "name": "091. The Mimic",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 91 · Strange and Exotic</span><h1>The Mimic</h1>\n<p class=\"hh-tagline\">An inn that is, entirely, a monster.</p>\n<p class=\"hh-meta\"><span>Where: Lonely road</span><span>Price tier: Low</span><span>Best for: Horror, escape</span></p></header>\n<p class=\"hh-desc\">A charming little inn appears beside a lonely road with smoke curling from the chimney.  Inside is warm, cozy and very quiet.  The walls are slightly damp.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>&quot;Innkeeper&quot;</strong>, a lure on a stalk.</p>\n<p><em>Traits:</em> Chameleon 4, Clinging, Dependency (living flesh).</p>\n<p><em>Skills:</em> Acting-12, Fast-Talk-12, Grappling-16.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>Free</td></tr><tr><td>Hot meal</td><td>Free</td></tr><tr><td>Leaving</td><td>Not included</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+4 for anyone who stays the night.</li><li>Anyone who heads for the door gets an immediate reaction of Hostile.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Travelers on this road keep vanishing, and the road keeps getting longer.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The door won&#x27;t open.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-yWMDtZret4UqVbNz\"><h3>Secret (GM only)</h3><p>The whole building is one ancient mimic.  The innkeeper is a lure growing from its tongue.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

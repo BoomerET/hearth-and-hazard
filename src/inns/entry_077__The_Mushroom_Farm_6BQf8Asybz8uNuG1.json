@@ -1,0 +1,32 @@
+{
+  "_id": "6BQf8Asybz8uNuG1",
+  "_key": "!journal!6BQf8Asybz8uNuG1",
+  "name": "077. The Mushroom Farm",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 77000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "UL4wPTygq7b9CGfH",
+      "_key": "!journal.pages!6BQf8Asybz8uNuG1.UL4wPTygq7b9CGfH",
+      "name": "077. The Mushroom Farm",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 77 · Dungeon-Side</span><h1>The Mushroom Farm</h1>\n<p class=\"hh-tagline\">Underground farm stall that feeds delvers on the second level.</p>\n<p class=\"hh-meta\"><span>Where: Inside the dungeon</span><span>Price tier: Medium</span><span>Best for: Food below, fungus folk</span></p></header>\n<p class=\"hh-desc\">Rows of glowing mushrooms stretch into the dark, tended by quiet fungus folk.  A stall sells hot mushroom soup and dry bunks.  Spores drift in the air like dust.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Gribble Spore</strong>, myconid farmer.</p>\n<p><em>Traits:</em> Pacifism (Self-Defense Only), Telecommunication (spores only), Basic Move 2.</p>\n<p><em>Skills:</em> Gardening-16, Herb Lore (Fungi)-15, Merchant-11.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Dry bunk</td><td>$10</td></tr><tr><td>Mushroom soup</td><td>$3</td></tr><tr><td>Glowcap lantern (burns 3 days)</td><td>$15</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who helps tend the crops.</li><li>−4 for anyone who tramples them.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A blight is killing the deep crops, and it came from somewhere below.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes inhale spores and start to hear the farm&#x27;s thoughts.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-tOo2sSGk6CCz3ArV\"><h3>Secret (GM only)</h3><p>The fungus folk are slowly connecting the whole dungeon through their roots.  They know everything that happens in it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

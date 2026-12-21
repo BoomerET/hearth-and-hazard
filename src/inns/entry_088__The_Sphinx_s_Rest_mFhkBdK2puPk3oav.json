@@ -1,0 +1,32 @@
+{
+  "_id": "mFhkBdK2puPk3oav",
+  "_key": "!journal!mFhkBdK2puPk3oav",
+  "name": "088. The Sphinx's Rest",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 88000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "mDKsisanj6jjsrZ8",
+      "_key": "!journal.pages!mFhkBdK2puPk3oav.mDKsisanj6jjsrZ8",
+      "name": "088. The Sphinx's Rest",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 88 · Strange and Exotic</span><h1>The Sphinx&#x27;s Rest</h1>\n<p class=\"hh-tagline\">Library inn where the host asks a riddle at the door.</p>\n<p class=\"hh-meta\"><span>Where: Desert ruins</span><span>Price tier: Medium</span><span>Best for: Riddles, lore, ancient secrets</span></p></header>\n<p class=\"hh-desc\">A sphinx lies across the entrance of a sandstone library.  Answer her riddle and you stay free.  Fail, and you pay, or you leave.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Aseneth</strong>, sphinx.</p>\n<p><em>Traits:</em> Code of Honor (riddle law), Curious (6), Size Modifier +2.</p>\n<p><em>Skills:</em> Hidden Lore (Ancient History)-17, Research-16, Detect Lies-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room, if you answer the riddle</td><td>Free</td></tr><tr><td>Room, if you don&#x27;t</td><td>$100</td></tr><tr><td>Research done for you</td><td>$50</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who answers her riddle.</li><li>−3 for anyone who tries to cheat.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The library holds the only map to the tomb of the first king.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Aseneth will give the map to whoever answers a riddle she has never told anyone.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Z9MkD8uNnHlOyyjr\"><h3>Secret (GM only)</h3><p>She has forgotten the answer to her own last riddle, and it binds her to the library.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

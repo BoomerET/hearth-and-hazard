@@ -1,0 +1,32 @@
+{
+  "_id": "gW42uFC3ucvnvZtJ",
+  "_key": "!journal!gW42uFC3ucvnvZtJ",
+  "name": "081. The Inn Between",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 81000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "q6ooTlOX6tuqGp4q",
+      "_key": "!journal.pages!gW42uFC3ucvnvZtJ.q6ooTlOX6tuqGp4q",
+      "name": "081. The Inn Between",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 81 · Strange and Exotic</span><h1>The Inn Between</h1>\n<p class=\"hh-tagline\">An inn whose front door opens onto a different town each night.</p>\n<p class=\"hh-meta\"><span>Where: Everywhere</span><span>Price tier: High</span><span>Best for: Fast travel, getting lost</span></p></header>\n<p class=\"hh-desc\">Walk in from a muddy village, walk out into a desert port.  The rooms never change but the view does.  The innkeeper keeps a chalkboard of tonight&#x27;s destination.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mistress Doorwarden</strong>, keeper of the doors.</p>\n<p><em>Traits:</em> Unaging, Secret (bound to the inn), Unfazeable.</p>\n<p><em>Skills:</em> Area Knowledge (the Realms)-16, Merchant-14, Thaumatology-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$40</td></tr><tr><td>Choosing tonight&#x27;s door</td><td>$200</td></tr><tr><td>Message sent through the door</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who pays to choose the door.</li><li>−3 for anyone who tries to force the door open early.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>One of the doors opens onto a place nobody has come back from.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes oversleep, and the door now opens onto that place.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-WI5uoaoj2d7zhd2j\"><h3>Secret (GM only)</h3><p>Mistress Doorwarden is bound to the inn until someone agrees to take her place.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

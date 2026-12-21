@@ -1,0 +1,32 @@
+{
+  "_id": "M9QeNgQZ4JCH5Roe",
+  "_key": "!journal!M9QeNgQZ4JCH5Roe",
+  "name": "085. The Clockwork Inn",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 85000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "d5iM4W03scgauQ4J",
+      "_key": "!journal.pages!M9QeNgQZ4JCH5Roe.d5iM4W03scgauQ4J",
+      "name": "085. The Clockwork Inn",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 85 · Strange and Exotic</span><h1>The Clockwork Inn</h1>\n<p class=\"hh-tagline\">Fully automated inn where no living staff remain.</p>\n<p class=\"hh-meta\"><span>Where: Ruined city</span><span>Price tier: Medium</span><span>Best for: Ancient technology, puzzles</span></p></header>\n<p class=\"hh-desc\">Brass servants bow at the door, carry luggage and cook meals with perfect precision.  The owner hasn&#x27;t been seen in fifty years.  The machines are starting to make mistakes.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Manager Unit Seven</strong>, clockwork steward.</p>\n<p><em>Traits:</em> Machine, Indomitable, Reprogrammable.</p>\n<p><em>Skills:</em> Administration-16, Cooking-12, Mechanic (Clockwork)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$25</td></tr><tr><td>Meal</td><td>$5</td></tr><tr><td>Brass servant hired out</td><td>$30 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who fixes a broken servant.</li><li>−3 for anyone who damages one.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The servants have started locking guests in their rooms &quot;for their safety.&quot;</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes are locked in.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-w8Wq6GmPRkmEEzGU\"><h3>Secret (GM only)</h3><p>The owner is still in the building, frozen in a clockwork chair.  Unit Seven is trying to wake him.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

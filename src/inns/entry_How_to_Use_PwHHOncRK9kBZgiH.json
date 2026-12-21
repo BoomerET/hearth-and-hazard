@@ -1,0 +1,32 @@
+{
+  "_id": "PwHHOncRK9kBZgiH",
+  "_key": "!journal!PwHHOncRK9kBZgiH",
+  "name": "How to Use",
+  "folder": "C3J3OxnmNbfVcyTq",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Yext06BbXLcJmaHs",
+      "_key": "!journal.pages!PwHHOncRK9kBZgiH.Yext06BbXLcJmaHs",
+      "name": "How to Use",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><h1>Hearth and Hazard</h1>\n<p class=\"hh-tagline\">100 inns, taverns and lodgings for GURPS Fourth Edition, Dungeon Fantasy style.</p></header>\n<p class=\"hh-desc\">Each entry gives the heroes a place to sleep, a host to deal with, a rumor to chase and trouble to fall into.  Everything uses Basic Set rules and assumes a world where adventurers are common, dungeons are nearby, and coin talks.</p>\n<h2>How the book is organized</h2>\n<p>The 100 inns are split into five groups of 20, each in its own folder: Town and City, Road and River, Wilderness, Dungeon-Side, and Strange and Exotic.  Each group has a 1d20 roll table in the Hearth and Hazard: Roll Tables compendium, and the Quick-Pick Table lists every inn with its roll.</p>\n<h2>Entry format</h2>\n<p>Every inn lists its look and feel, the host (key traits and skill levels), services and prices, reaction modifiers, a house rumor, a hook, and a secret.  Secrets sit in Foundry secret blocks: players never see them, and the GM can reveal one with a click.  Several inns refer to each other by number, so a campaign can link them.</p>\n<h2>Prices</h2>\n<p>Costs are in $ and sit roughly in line with a Status 0 cost of living in a TL3 town.  Adjust by up to 50% for remote or wealthy places.</p>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Typical price</th></tr></thead><tbody>\n<tr><td>Floor space in the common room</td><td>$5</td></tr>\n<tr><td>Bed in a shared room</td><td>$10</td></tr>\n<tr><td>Private room</td><td>$25</td></tr>\n<tr><td>Fine suite</td><td>$100 and up</td></tr>\n<tr><td>Simple meal / hearty meal with drink</td><td>$3 / $8</td></tr>\n<tr><td>Mug of ale</td><td>$1</td></tr>\n<tr><td>Stabling, per mount per night</td><td>$5</td></tr></tbody></table>\n<h2>Running the evening</h2>\n<ul class=\"hh-reactions\">\n<li>Roll a reaction for the host when the party arrives, applying the entry's modifiers.</li>\n<li>Allow one Carousing roll per hero per evening ($10 to $20 in drinks).  Success gives the house rumor.  Critical success gives the secret.  Failure by 5 or more starts the hook, or a brawl.</li>\n<li>Streetwise works instead of Carousing in rough places.  Savoir-Faire (High Society) works instead in fine ones.</li>\n<li>Strange and Exotic inns often charge in favors, memories or stories.  Treat those prices as hooks of their own.</li></ul>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

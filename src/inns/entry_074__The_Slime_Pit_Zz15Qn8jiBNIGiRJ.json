@@ -1,0 +1,32 @@
+{
+  "_id": "Zz15Qn8jiBNIGiRJ",
+  "_key": "!journal!Zz15Qn8jiBNIGiRJ",
+  "name": "074. The Slime Pit",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 74000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "V76wvcvT3RPaRSrB",
+      "_key": "!journal.pages!Zz15Qn8jiBNIGiRJ.V76wvcvT3RPaRSrB",
+      "name": "074. The Slime Pit",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 74 · Dungeon-Side</span><h1>The Slime Pit</h1>\n<p class=\"hh-tagline\">Tavern built over a cavern of garbage-eating slime.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Low</span><span>Best for: Disposal, odd jobs</span></p></header>\n<p class=\"hh-desc\">A grate in the floor drops into a cavern where a vast slime eats the town&#x27;s garbage.  The smell is bad, the beer is cheap, and anything thrown down never comes back.  People pay for that.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Dregs Malloy</strong>, slime-keeper.</p>\n<p><em>Traits:</em> Odious Personal Habit (smells), Callous, Unfazeable.</p>\n<p><em>Skills:</em> Merchant-12, Hazardous Materials (Biological)-13, Streetwise-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$5</td></tr><tr><td>Beer</td><td>$1</td></tr><tr><td>Something disposed of, no questions</td><td>$20</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who pays cash.</li><li>−2 for anyone who asks what went down the grate.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The slime is growing faster than ever.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The slime oozes up through the grate one night and starts eating the tavern.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-TiCrhLfdj0TOYQYR\"><h3>Secret (GM only)</h3><p>Something dropped down the grate was a magic potion of growth, and the slime is now intelligent.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

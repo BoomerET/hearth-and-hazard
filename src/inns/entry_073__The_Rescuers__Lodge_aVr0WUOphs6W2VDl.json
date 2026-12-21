@@ -1,0 +1,32 @@
+{
+  "_id": "aVr0WUOphs6W2VDl",
+  "_key": "!journal!aVr0WUOphs6W2VDl",
+  "name": "073. The Rescuers' Lodge",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 73000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "410NSPb1QiXv62tO",
+      "_key": "!journal.pages!aVr0WUOphs6W2VDl.410NSPb1QiXv62tO",
+      "name": "073. The Rescuers' Lodge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 73 · Dungeon-Side</span><h1>The Rescuers&#x27; Lodge</h1>\n<p class=\"hh-tagline\">Rescue company that brings lost parties back, for a fee.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon entrance</span><span>Price tier: High</span><span>Best for: Rescue, recovery</span></p></header>\n<p class=\"hh-desc\">A lodge full of stretchers, ropes and bandages.  Rescuers sleep in their boots.  A slate by the door lists parties overdue and the rewards offered.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Captain Mirela Dace</strong>, rescue leader.</p>\n<p><em>Traits:</em> Sense of Duty (the lost), Fearlessness 2, Workaholic.</p>\n<p><em>Skills:</em> Tracking-15, Climbing-14, First Aid-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$10</td></tr><tr><td>Rescue contract</td><td>$100 per person plus 10% of recovered loot</td></tr><tr><td>Body recovery</td><td>$50</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who has helped a rescue.</li><li>−2 for anyone who left a party member behind.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A rival company was lost on the second level a week ago, and no one has paid for their rescue.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Mirela hires the heroes to rescue their own rivals.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-UzW69XHHZpBGyuyp\"><h3>Secret (GM only)</h3><p>Mirela&#x27;s company is paid by the shrine (No. 65) to recover bodies.  Fresh ones pay best.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

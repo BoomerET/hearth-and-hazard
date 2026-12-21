@@ -1,0 +1,32 @@
+{
+  "_id": "li8UU2i973Ss0ryK",
+  "_key": "!journal!li8UU2i973Ss0ryK",
+  "name": "069. The Echo",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 69000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "gKnQb1yvTL9VVJG4",
+      "_key": "!journal.pages!li8UU2i973Ss0ryK.gKnQb1yvTL9VVJG4",
+      "name": "069. The Echo",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 69 · Dungeon-Side</span><h1>The Echo</h1>\n<p class=\"hh-tagline\">Inn carved into the dungeon&#x27;s outer antechamber.</p>\n<p class=\"hh-meta\"><span>Where: Inside the dungeon</span><span>Price tier: Medium</span><span>Best for: Last rest, omens</span></p></header>\n<p class=\"hh-desc\">A carved chamber with bunks in the walls, just inside the dungeon gate.  Every sound echoes seven times.  Some say the echoes repeat things nobody has said yet.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Silent Nan</strong>, keeper.</p>\n<p><em>Traits:</em> Mute, Intuition, Danger Sense.</p>\n<p><em>Skills:</em> Gesture-14, Observation-15, Merchant-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$12</td></tr><tr><td>Hot meal</td><td>$4</td></tr><tr><td>Message left for a party</td><td>$2</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who speaks softly.</li><li>−2 for anyone who shouts.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The echoes speak the future, if you listen closely enough at midnight.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>At midnight, the echo repeats one hero&#x27;s dying scream.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-0msEqTGsiaUWCRWx\"><h3>Secret (GM only)</h3><p>Nan lost her voice to the echoes.  They take a voice in exchange for each true prophecy.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

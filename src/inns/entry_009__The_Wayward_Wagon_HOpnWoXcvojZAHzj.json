@@ -1,0 +1,32 @@
+{
+  "_id": "HOpnWoXcvojZAHzj",
+  "_key": "!journal!HOpnWoXcvojZAHzj",
+  "name": "009. The Wayward Wagon",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "03mudXOCn2KM5g2q",
+      "_key": "!journal.pages!HOpnWoXcvojZAHzj.03mudXOCn2KM5g2q",
+      "name": "009. The Wayward Wagon",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 9 · Road and River</span><h1>The Wayward Wagon</h1>\n<p class=\"hh-tagline\">Travelling caravan inn.  It camps somewhere new each week.</p>\n<p class=\"hh-meta\"><span>Where: Anywhere</span><span>Price tier: Low</span><span>Best for: Fortunes, fresh horses</span></p></header>\n<p class=\"hh-desc\">A ring of painted wagons around a big fire, with music, roast goat and dancing every night.  The rooms are curtained wagon beds.  The caravan is never in the same place twice, and somehow it always finds the people who need it.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mother Zolya</strong>, caravan matriarch.</p>\n<p><em>Traits:</em> Sense of Duty (the caravan), Curious (12), Intuition.</p>\n<p><em>Skills:</em> Fortune-Telling-14, Animal Handling (Equines)-13, Merchant-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Wagon bed</td><td>$12</td></tr><tr><td>Supper</td><td>$4</td></tr><tr><td>Fortune (GM may give one true hint)</td><td>$5</td></tr><tr><td>Fresh horses</td><td>Market price</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who plays music or dances by the fire.</li><li>−3 for anyone who tries to open the locked wagon.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The caravan passed a burned village last week, and nothing there had been looted.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A child from the caravan has gone missing, and her tracks lead toward the dungeon.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-cqaxBQVDqcy6s4ax\"><h3>Secret (GM only)</h3><p>The locked wagon holds an elderly faerie lord the caravan has been hiding from his own court for forty years.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

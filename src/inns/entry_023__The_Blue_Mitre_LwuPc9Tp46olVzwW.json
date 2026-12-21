@@ -1,0 +1,32 @@
+{
+  "_id": "LwuPc9Tp46olVzwW",
+  "_key": "!journal!LwuPc9Tp46olVzwW",
+  "name": "023. The Blue Mitre",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 23000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "QP6sdc6bFBdanNFQ",
+      "_key": "!journal.pages!LwuPc9Tp46olVzwW.QP6sdc6bFBdanNFQ",
+      "name": "023. The Blue Mitre",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 23 · Town and City</span><h1>The Blue Mitre</h1>\n<p class=\"hh-tagline\">Grand temple inn for wealthy pilgrims.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Blessings, exorcism, holy trouble</span></p></header>\n<p class=\"hh-desc\">Blue banners, gilded icons and incense thick enough to chew.  Pilgrims pay for rooms near the relic chapel.  Prayers are said at every meal, loudly.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Father Benedek</strong>, senior priest.</p>\n<p><em>Traits:</em> Fanaticism, Intolerance (other faiths), Clerical Investment.</p>\n<p><em>Skills:</em> Religious Ritual-15, Theology-14, Exorcism-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$20</td></tr><tr><td>Blessing</td><td>$10</td></tr><tr><td>Exorcism</td><td>$200</td></tr><tr><td>Holy relic viewed</td><td>$2</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for followers of the same faith.</li><li>−3 for followers of other faiths or none.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The relic in the chapel weeps blood every night at the same hour.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Guests hear chanting from the cellar, where no one is supposed to go.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-ODntFmcscitasFyW\"><h3>Secret (GM only)</h3><p>Benedek&#x27;s predecessor executed heretics in the cellar.  Their ghosts have started to wake.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

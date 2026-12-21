@@ -1,0 +1,32 @@
+{
+  "_id": "mGtsAZYObfxkkZfb",
+  "_key": "!journal!mGtsAZYObfxkkZfb",
+  "name": "032. The Hollow Oak",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 32000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Fgk93Ha7LSP1OJk1",
+      "_key": "!journal.pages!mGtsAZYObfxkkZfb.Fgk93Ha7LSP1OJk1",
+      "name": "032. The Hollow Oak",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 32 · Road and River</span><h1>The Hollow Oak</h1>\n<p class=\"hh-tagline\">Inn built inside a giant oak on the forest road.</p>\n<p class=\"hh-meta\"><span>Where: Forest road</span><span>Price tier: Medium</span><span>Best for: Woodland lore, guides</span></p></header>\n<p class=\"hh-desc\">Stairs spiral up inside the trunk to rooms in the branches.  The common room is a hollow at the roots, warm and smelling of sap.  Owls nest in the upper boughs.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Brannoc</strong>, woodsman.</p>\n<p><em>Traits:</em> Sense of Duty (the forest), Loner (12), Night Vision 2.</p>\n<p><em>Skills:</em> Bow-14, Tracking-14, Survival (Woodlands)-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Branch room</td><td>$18</td></tr><tr><td>Venison supper</td><td>$4</td></tr><tr><td>Forest guide</td><td>$15 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for rangers and druids.</li><li>−3 for anyone carrying an axe for cutting wood.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Green lights have been seen moving between the trees, always toward the old ruins.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The great oak is rotting from within, and the rot is spreading fast.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-jdjYLcLKh39J219D\"><h3>Secret (GM only)</h3><p>The rot is a spirit trying to wake beneath the roots.  Brannoc&#x27;s grandfather bound it there.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

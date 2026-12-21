@@ -1,0 +1,32 @@
+{
+  "_id": "4p5LrRI8H8u9SzQN",
+  "_key": "!journal!4p5LrRI8H8u9SzQN",
+  "name": "018. The Lame Mule",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "htfa02GebTFiafhR",
+      "_key": "!journal.pages!4p5LrRI8H8u9SzQN.htfa02GebTFiafhR",
+      "name": "018. The Lame Mule",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 18 · Town and City</span><h1>The Lame Mule</h1>\n<p class=\"hh-tagline\">Flophouse in the slums.</p>\n<p class=\"hh-meta\"><span>Where: City slums</span><span>Price tier: Very low</span><span>Best for: Hiding, cheap beds, rumors from below</span></p></header>\n<p class=\"hh-desc\">Damp walls, straw that crawls and a pot of stew nobody asks about.  It is cheap, nobody asks questions, and the door bolts from inside.  At night something scratches under the floorboards.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Skeg</strong>, ex-soldier.</p>\n<p><em>Traits:</em> Lame (Crippled Legs), Alcoholism, Secret (pays the wererats).</p>\n<p><em>Skills:</em> Streetwise-13, Crossbow-13, Area Knowledge (slums)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Floor</td><td>$2</td></tr><tr><td>Shared bed</td><td>$4</td></tr><tr><td>Bowl of mystery stew</td><td>$1</td></tr><tr><td>No questions asked</td><td>$5 extra</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who shares a drink.</li><li>−1 for anyone showing off jewelry.  He warns them, and then he stops caring.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The rat-catchers have found tunnels under the slums too big for rats.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A guest vanishes in the night, leaving a trail of small bloody footprints to the cellar.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-JPxr4OS1MIxeQJ2X\"><h3>Secret (GM only)</h3><p>A pack of wererats lives below the Mule.  Skeg pays them rent in silence and the occasional lone traveler.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

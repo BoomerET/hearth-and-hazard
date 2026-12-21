@@ -1,0 +1,32 @@
+{
+  "_id": "NSegs92itpmdKZdo",
+  "_key": "!journal!NSegs92itpmdKZdo",
+  "name": "045. The Hunter's Lodge",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 45000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "uY9xG7Gz5dA87mEi",
+      "_key": "!journal.pages!NSegs92itpmdKZdo.uY9xG7Gz5dA87mEi",
+      "name": "045. The Hunter's Lodge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 45 · Wilderness</span><h1>The Hunter&#x27;s Lodge</h1>\n<p class=\"hh-tagline\">Noble&#x27;s hunting lodge that rents rooms to paying guests.</p>\n<p class=\"hh-meta\"><span>Where: Royal forest</span><span>Price tier: High</span><span>Best for: Hunting, nobles, dark sport</span></p></header>\n<p class=\"hh-desc\">Antlers cover every wall and a fire roars in a stone hearth big enough to stand in.  Hounds sleep on the rugs.  Guests are invited to join the hunt at dawn.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Wyn Tarrow</strong>, gamekeeper.</p>\n<p><em>Traits:</em> Sense of Duty (the lord), Callous, Secret (the lord&#x27;s prey).</p>\n<p><em>Skills:</em> Tracking-15, Bow-14, Traps-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$50</td></tr><tr><td>Place in the hunt</td><td>$25</td></tr><tr><td>Trophy mounted</td><td>$40</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for nobles and good hunters.</li><li>−3 for poachers.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The lord hunts something on the night of the full moon, and nobody is allowed to watch.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes are invited to the full-moon hunt.  The prey is a captured goblin child.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-G6HjZ6PfHgQwaUfY\"><h3>Secret (GM only)</h3><p>The lord hunts sapient prey for sport.  Wyn captures it for him and hates every moment.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

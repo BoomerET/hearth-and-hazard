@@ -1,0 +1,32 @@
+{
+  "_id": "qSQtgT1Ls4vinM8w",
+  "_key": "!journal!qSQtgT1Ls4vinM8w",
+  "name": "033. Coachmen's Halt",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 33000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "DbMRzxFj8V0HDZGo",
+      "_key": "!journal.pages!qSQtgT1Ls4vinM8w.DbMRzxFj8V0HDZGo",
+      "name": "033. Coachmen's Halt",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 33 · Road and River</span><h1>Coachmen&#x27;s Halt</h1>\n<p class=\"hh-tagline\">Staging post for mail coaches.</p>\n<p class=\"hh-meta\"><span>Where: Road</span><span>Price tier: Medium</span><span>Best for: Travel, letters, horses</span></p></header>\n<p class=\"hh-desc\">Fresh horses wait in clean stalls and a horn blows whenever a coach arrives.  Travelers bolt their meals in the ten minutes allowed.  The postmaster knows everyone&#x27;s business.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Postmaster Ewart Bly</strong>, royal post official.</p>\n<p><em>Traits:</em> Curious (9), Secret (reads the mail), Status 1.</p>\n<p><em>Skills:</em> Administration-13, Riding-13, Animal Handling (Equines)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$12</td></tr><tr><td>Letter carried</td><td>$1</td></tr><tr><td>Change of horses</td><td>$10</td></tr><tr><td>Seat on the mail coach</td><td>$5 per stage</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for royal officials.</li><li>−2 for anyone who delays a coach.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A masked rider robs the mail coaches but returns every letter unopened.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Ewart hires the heroes to guard the next mail coach.  The masked rider stops it anyway.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-9cSBJ84YRmhpdwpV\"><h3>Secret (GM only)</h3><p>Ewart steams open letters and sells the secrets.  The masked rider is stealing them back from him.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

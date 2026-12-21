@@ -1,0 +1,32 @@
+{
+  "_id": "zB4nYhpcorlgk2wV",
+  "_key": "!journal!zB4nYhpcorlgk2wV",
+  "name": "048. The Eyrie",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 48000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "2a5grRhWa4y04XST",
+      "_key": "!journal.pages!zB4nYhpcorlgk2wV.2a5grRhWa4y04XST",
+      "name": "048. The Eyrie",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 48 · Wilderness</span><h1>The Eyrie</h1>\n<p class=\"hh-tagline\">Cliff-top inn reached by a basket lift.</p>\n<p class=\"hh-meta\"><span>Where: Cliffs</span><span>Price tier: Medium</span><span>Best for: Heights, falconry, griffons</span></p></header>\n<p class=\"hh-desc\">Guests ride a creaking basket up 200 feet of cliff.  Falcons perch everywhere and the wind never stops.  The view takes in three valleys.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Corvin</strong>, falconer.</p>\n<p><em>Traits:</em> Animal Empathy, Vow (to the griffons), Fearlessness 2.</p>\n<p><em>Skills:</em> Animal Handling (Raptors)-15, Climbing-14, Weather Sense-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$20</td></tr><tr><td>Basket lift</td><td>$2 each way</td></tr><tr><td>Trained hawk</td><td>$200</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who climbs up instead of using the lift.</li><li>−2 for anyone afraid of heights.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A griffon nests higher up the cliff, and its eggs are worth a fortune.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A collector offers the heroes $3,000 for a griffon egg.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-9GDwX0b4rZm5mMLl\"><h3>Secret (GM only)</h3><p>Corvin is sworn to the griffons.  If the eggs are threatened, he will cut the lift rope.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

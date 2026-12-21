@@ -1,0 +1,32 @@
+{
+  "_id": "aYIGbkOuxJnk3K5G",
+  "_key": "!journal!aYIGbkOuxJnk3K5G",
+  "name": "042. The Smoke and Saddle",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 42000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "mOEJFmNOaeKoYQSM",
+      "_key": "!journal.pages!aYIGbkOuxJnk3K5G.mOEJFmNOaeKoYQSM",
+      "name": "042. The Smoke and Saddle",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 42 · Road and River</span><h1>The Smoke and Saddle</h1>\n<p class=\"hh-tagline\">Horse breeders&#x27; inn on the open plains.</p>\n<p class=\"hh-meta\"><span>Where: Plains road</span><span>Price tier: Medium</span><span>Best for: Horses, riding, plains tribes</span></p></header>\n<p class=\"hh-desc\">Corrals stretch to the horizon and the common room smells of leather and smoke.  Breeders trade horses over strong drink.  Everyone talks about one stallion.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Jorund Ash</strong>, horse breeder.</p>\n<p><em>Traits:</em> Animal Empathy, Stubbornness, Code of Honor (Horse trader&#x27;s).</p>\n<p><em>Skills:</em> Riding-16, Animal Handling (Equines)-16, Bow-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$12</td></tr><tr><td>Horse for sale</td><td>Market price, 10% off on a Good reaction</td></tr><tr><td>Riding lessons</td><td>$5 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for good riders.</li><li>−3 for anyone who mistreats a horse.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A wild black stallion leads a great herd on the plains, and no one has ever caught it.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Jorund offers $2,000 for the stallion alive.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-H5zVqBVgBvYmZMP3\"><h3>Secret (GM only)</h3><p>The stallion is a fey creature, a nightmare, and catching it binds the rider to the fey court.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "cQaYFoSr2zxWagNh",
+  "_key": "!journal!cQaYFoSr2zxWagNh",
+  "name": "044. The Treehouse",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 44000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "5hIHQN9B6ZApAeu1",
+      "_key": "!journal.pages!cQaYFoSr2zxWagNh.5hIHQN9B6ZApAeu1",
+      "name": "044. The Treehouse",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 44 · Wilderness</span><h1>The Treehouse</h1>\n<p class=\"hh-tagline\">Guest lodge in an elven forest village.</p>\n<p class=\"hh-meta\"><span>Where: Deep forest</span><span>Price tier: Medium</span><span>Best for: Elven allies, archery, forest trouble</span></p></header>\n<p class=\"hh-desc\">Rope bridges link platforms high in the canopy.  Guests sleep in woven pods that sway in the wind.  The elves are polite, watchful and very good with bows.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Faelan</strong>, elven ranger.</p>\n<p><em>Traits:</em> Intolerance (loggers), Sense of Duty (the forest), Acute Vision 2.</p>\n<p><em>Skills:</em> Bow-16, Stealth-14, Naturalist-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Woven pod</td><td>$20</td></tr><tr><td>Forest supper</td><td>$4</td></tr><tr><td>Arrows, elven make</td><td>$4 each</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for elves and druids.</li><li>−3 for anyone who lights a fire on the platforms.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Poachers have been killing the white stags in the eastern woods.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A logging camp at the forest&#x27;s edge is falling sick, and the loggers blame the elves.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-P4mwwgNVwY6eVGJs\"><h3>Secret (GM only)</h3><p>Some of the younger elves are poisoning the loggers&#x27; wells.  Faelan knows and has done nothing.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "4OutfroD2L9SMgbj",
+  "_key": "!journal!4OutfroD2L9SMgbj",
+  "name": "011. The Gilded Goose",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 11000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "wkWU1E8eXIwDJeHx",
+      "_key": "!journal.pages!4OutfroD2L9SMgbj.wkWU1E8eXIwDJeHx",
+      "name": "011. The Gilded Goose",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 11 · Town and City</span><h1>The Gilded Goose</h1>\n<p class=\"hh-tagline\">Merchants&#x27; guild inn where deals are signed over supper.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Contracts, trade news</span></p></header>\n<p class=\"hh-desc\">Brass scales hang over every table, and the waiters carry ink and sealing wax as well as wine.  Merchants talk prices in low voices, and a clerk records every handshake in a fat ledger.  The roast goose is famous, and so is the bill.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Bertram Fenwick</strong>, guild factor.</p>\n<p><em>Traits:</em> Miserliness (12), Wealth (Comfortable), Reputation +1 (fair dealer, among merchants).</p>\n<p><em>Skills:</em> Administration-14, Merchant-16, Law (Commercial)-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$30</td></tr><tr><td>Roast goose supper</td><td>$12</td></tr><tr><td>Contract witnessed and sealed</td><td>$10</td></tr><tr><td>Strongbox in the guild vault</td><td>$5 per night</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for guild members.</li><li>−2 for anyone who haggles over the bill.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A spice caravan vanished on the north road, and the guild pays 10% of its value to whoever recovers it.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A merchant collapses dead at breakfast.  His partner quietly asks the heroes to &quot;find&quot; the will before the lawyers do.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-QbgozgZLkAmuwJv4\"><h3>Secret (GM only)</h3><p>Bertram has been cooking the guild ledger for years.  The missing caravan never existed.  It was invented to hide the gap.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

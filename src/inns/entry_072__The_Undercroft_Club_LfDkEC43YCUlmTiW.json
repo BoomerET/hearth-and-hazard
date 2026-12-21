@@ -1,0 +1,32 @@
+{
+  "_id": "LfDkEC43YCUlmTiW",
+  "_key": "!journal!LfDkEC43YCUlmTiW",
+  "name": "072. The Undercroft Club",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 72000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "8D6Bz8CzXMWW90qd",
+      "_key": "!journal.pages!LfDkEC43YCUlmTiW.8D6Bz8CzXMWW90qd",
+      "name": "072. The Undercroft Club",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 72 · Dungeon-Side</span><h1>The Undercroft Club</h1>\n<p class=\"hh-tagline\">Exclusive club for delvers who have reached the third level.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Very high</span><span>Best for: Elite contacts, prestige</span></p></header>\n<p class=\"hh-desc\">Leather chairs, a roaring fire and trophies from the deep levels.  Only delvers who have reached the third level may join.  Members drink with legends and plan expeditions.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Valerius Crane</strong>, club president.</p>\n<p><em>Traits:</em> Reputation +2 (legendary delver), Wealth (Very Wealthy), Secret (fraud).</p>\n<p><em>Skills:</em> Broadsword-18, Savoir-Faire (High Society)-14, Carousing-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Membership</td><td>$500</td></tr><tr><td>Room</td><td>$40</td></tr><tr><td>Expedition planning room</td><td>$20 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for members.</li><li>−3 for anyone who can&#x27;t prove they reached the third level.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Valerius once went down to the seventh level and came back alone.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A rival club member challenges the heroes&#x27; claim to have reached the third level.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-fllh9QOn6eNaHAPB\"><h3>Secret (GM only)</h3><p>Valerius never went past the third level.  The trophies were bought, and the other members are starting to suspect.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

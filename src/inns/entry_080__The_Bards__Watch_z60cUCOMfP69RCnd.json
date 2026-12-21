@@ -1,0 +1,32 @@
+{
+  "_id": "z60cUCOMfP69RCnd",
+  "_key": "!journal!z60cUCOMfP69RCnd",
+  "name": "080. The Bards' Watch",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 80000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "xPnkg33Y0fuwPCxz",
+      "_key": "!journal.pages!z60cUCOMfP69RCnd.xPnkg33Y0fuwPCxz",
+      "name": "080. The Bards' Watch",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 80 · Dungeon-Side</span><h1>The Bards&#x27; Watch</h1>\n<p class=\"hh-tagline\">Tavern where bards wait to buy the stories of returning delvers.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Medium</span><span>Best for: Fame, rumors, reputation</span></p></header>\n<p class=\"hh-desc\">Bards and chroniclers wait by the windows for parties to come back.  A good tale earns gold and a song.  A great tale earns fame across the kingdom.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Lyrel Songbright</strong>, bard.</p>\n<p><em>Traits:</em> Voice, Charisma 1, Secret (spreads lies).</p>\n<p><em>Skills:</em> Singing-15, Poetry-14, Current Affairs (Popular Culture)-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Your story bought</td><td>$20, more if true</td></tr><tr><td>Ballad of your deeds</td><td>$50; may add +1 Reputation in town</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone with a good story.</li><li>−2 for anyone who won&#x27;t talk.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A ballad about the heroes is already going around.  Nobody knows who wrote it.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A bard insists on following the heroes into the dungeon to see the action firsthand.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-1g79X0UFXFLnaLD7\"><h3>Secret (GM only)</h3><p>Lyrel takes money from rival parties to write mocking songs about their competitors.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

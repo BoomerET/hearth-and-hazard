@@ -1,0 +1,32 @@
+{
+  "_id": "mI0rJiEDOmmB1Mqa",
+  "_key": "!journal!mI0rJiEDOmmB1Mqa",
+  "name": "066. The Map Room",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 66000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "3rnIspsHLteBSoKd",
+      "_key": "!journal.pages!mI0rJiEDOmmB1Mqa.3rnIspsHLteBSoKd",
+      "name": "066. The Map Room",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 66 · Dungeon-Side</span><h1>The Map Room</h1>\n<p class=\"hh-tagline\">Cartographers&#x27; tavern that buys and sells dungeon maps.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Medium</span><span>Best for: Maps, routes, secret levels</span></p></header>\n<p class=\"hh-desc\">Maps cover every wall, inked over and over as delvers bring back new information.  Mapmakers argue over corridors at every table.  A delver&#x27;s survey can pay for a week of drinking.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ilse Quarto</strong>, master cartographer.</p>\n<p><em>Traits:</em> Curious (6), Obsession (complete map of the dungeon), Secret (shifting dungeon).</p>\n<p><em>Skills:</em> Cartography-16, Forgery-13, Navigation (Land)-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Map of level 1</td><td>$50</td></tr><tr><td>Map of a deeper level</td><td>$200 and up</td></tr><tr><td>Your survey bought</td><td>$10 to $200</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who brings an accurate map of somewhere new.</li><li>−3 for anyone who sells a fake map.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>There&#x27;s a whole level that doesn&#x27;t appear on any map.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Two of Ilse&#x27;s maps contradict each other, and both were made by honest delvers.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-zi5GydLpdX0kElyN\"><h3>Secret (GM only)</h3><p>The dungeon is changing its layout.  Ilse has known for a year and keeps selling the old maps.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

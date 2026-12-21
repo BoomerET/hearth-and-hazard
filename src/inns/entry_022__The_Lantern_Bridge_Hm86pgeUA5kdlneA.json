@@ -1,0 +1,32 @@
+{
+  "_id": "Hm86pgeUA5kdlneA",
+  "_key": "!journal!Hm86pgeUA5kdlneA",
+  "name": "022. The Lantern Bridge",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 22000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Hbqol3yYto2XHYLH",
+      "_key": "!journal.pages!Hm86pgeUA5kdlneA.Hbqol3yYto2XHYLH",
+      "name": "022. The Lantern Bridge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 22 · Town and City</span><h1>The Lantern Bridge</h1>\n<p class=\"hh-tagline\">Inn built on a toll bridge over the river.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: River views, river trouble</span></p></header>\n<p class=\"hh-desc\">Rooms hang over the water on both sides of the roadway.  Lanterns line the parapets all night.  Every traveler pays the toll, and the inn takes a bit of everyone&#x27;s coin.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ada Kell</strong>, toll-mistress.</p>\n<p><em>Traits:</em> Miserliness (12), Sense of Duty (the bridge), Stubbornness.</p>\n<p><em>Skills:</em> Administration-13, Area Knowledge (city)-15, Crossbow-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room with a river view</td><td>$20</td></tr><tr><td>Toll</td><td>$1 a person, $2 a cart</td></tr><tr><td>Rowboat hire</td><td>$5</td></tr><tr><td>Fishing from the bridge</td><td>Free</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for paying the toll without complaint.</li><li>−2 for anyone who tries to swim around it.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Something nests under the bridge&#x27;s central arch, and goats keep going missing.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Cracks are spreading in the central pier, and a booming voice from below demands what it is owed.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-hR7RRJVvjktGrHQD\"><h3>Secret (GM only)</h3><p>A troll holds an old claim to the bridge.  Ada has paid it in goats for years, and the troll has grown tired of goats.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

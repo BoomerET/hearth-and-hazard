@@ -1,0 +1,32 @@
+{
+  "_id": "tyQYjhmnYOQhY7bU",
+  "_key": "!journal!tyQYjhmnYOQhY7bU",
+  "name": "097. The Dragon's Rest",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 97000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "2LcSutcLQg97bAqn",
+      "_key": "!journal.pages!tyQYjhmnYOQhY7bU.2LcSutcLQg97bAqn",
+      "name": "097. The Dragon's Rest",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 97 · Strange and Exotic</span><h1>The Dragon&#x27;s Rest</h1>\n<p class=\"hh-tagline\">Inn run by a retired dragon in human form.</p>\n<p class=\"hh-meta\"><span>Where: Mountain valley</span><span>Price tier: High</span><span>Best for: Dragon lore, treasure, power</span></p></header>\n<p class=\"hh-desc\">Elegant, warm and full of gold fittings.  The innkeeper is a tall red-haired woman with golden eyes who knows everything about everyone.  The cellar is never opened.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Embervex</strong>, old red dragon in human form.</p>\n<p><em>Traits:</em> Shapeshifting, Greed (6), Overconfidence (12).</p>\n<p><em>Skills:</em> Merchant-17, Intimidation-18, Hidden Lore (Dragons)-18.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$100</td></tr><tr><td>Supper</td><td>$20</td></tr><tr><td>Treasure appraised</td><td>$10 and a look at it</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who brings a gift of gold.</li><li>−5 for anyone who calls her a lizard.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A dragon slayer is in town asking about the innkeeper.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The slayer hires the heroes as guides.  The innkeeper hires them to get rid of the slayer.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-ZNQPgg5Igg1FMq6D\"><h3>Secret (GM only)</h3><p>The cellar is her hoard.  She retired because she&#x27;s ill, and the slayer knows.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

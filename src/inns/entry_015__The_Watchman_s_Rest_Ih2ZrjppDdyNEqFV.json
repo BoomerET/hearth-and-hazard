@@ -1,0 +1,32 @@
+{
+  "_id": "Ih2ZrjppDdyNEqFV",
+  "_key": "!journal!Ih2ZrjppDdyNEqFV",
+  "name": "015. The Watchman's Rest",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "tUsMOHeN7SLI4LXH",
+      "_key": "!journal.pages!Ih2ZrjppDdyNEqFV.tUsMOHeN7SLI4LXH",
+      "name": "015. The Watchman's Rest",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 15 · Town and City</span><h1>The Watchman&#x27;s Rest</h1>\n<p class=\"hh-tagline\">Tavern for the city watch, next to the guardhouse.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Low</span><span>Best for: Law, bounties, inside news</span></p></header>\n<p class=\"hh-desc\">Pikes in a rack by the door and a board of wanted posters by the bar.  Off-duty watchmen drink here, complain about their captain and settle grudges in a chalk ring on the floor.  It is the safest tavern in the city, unless you are wanted.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Sergeant Dorn Haley</strong>, retired watchman.</p>\n<p><em>Traits:</em> Sense of Duty (the Watch), Intolerance (criminals), Greed (15).</p>\n<p><em>Skills:</em> Law (City)-12, Intimidation-14, Shortsword-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Cot</td><td>$5</td></tr><tr><td>Stew</td><td>$2</td></tr><tr><td>Bout in the chalk ring</td><td>$2 to enter, winner takes the pot</td></tr><tr><td>Bounty board</td><td>Rewards from $50 to $1,000</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for watchmen and anyone who has helped the watch.</li><li>−3 for known thieves.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Bodies keep turning up in the sewers with no wounds at all, only very pale.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The watch is short-handed for the festival and Dorn deputizes the heroes for a night.  It is a long night.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-UxDXWt9el9lmERx8\"><h3>Secret (GM only)</h3><p>Dorn takes a monthly bribe from the guild behind the Crossed Keys (No. 8) and warns them before raids.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "GPnbiXA4JPTix1xE",
+  "_key": "!journal!GPnbiXA4JPTix1xE",
+  "name": "028. The Mill Wheel",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 28000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "sTuop1uXi5NVlU8I",
+      "_key": "!journal.pages!GPnbiXA4JPTix1xE.sTuop1uXi5NVlU8I",
+      "name": "028. The Mill Wheel",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 28 · Road and River</span><h1>The Mill Wheel</h1>\n<p class=\"hh-tagline\">Riverside inn built onto a working water mill.</p>\n<p class=\"hh-meta\"><span>Where: River road</span><span>Price tier: Low</span><span>Best for: Fresh bread, local disputes</span></p></header>\n<p class=\"hh-desc\">The great wheel turns beside the common room, and the whole building hums.  Bread comes hot from the oven every morning.  Flour dust gets into everything, including the beer.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Hob Dunstan</strong>, miller.</p>\n<p><em>Traits:</em> Greed (12), ST 13, Secret (sabotage).</p>\n<p><em>Skills:</em> Merchant-13, Professional Skill (Miller)-14, Brawling-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Breakfast with fresh bread</td><td>Free with a room</td></tr><tr><td>Sack of flour</td><td>$3</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for farmers.</li><li>−2 for anyone who mentions the other mill downriver.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The millrace has slowed to a trickle.  Something has dammed the river upstream.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The upstream dam is made of logs, bones and armor, and something big is guarding it.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-dlh2Wnc7SU4BFjB7\"><h3>Secret (GM only)</h3><p>Hob wrecked the rival mill downriver last spring.  Its miller is the one who built the dam, with help from something in the woods.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

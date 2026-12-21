@@ -1,0 +1,32 @@
+{
+  "_id": "Fh8zLsJk91g3CNRv",
+  "_key": "!journal!Fh8zLsJk91g3CNRv",
+  "name": "070. The Deep Gate Barracks",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 70000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "EOcE63MOOTsgC1mf",
+      "_key": "!journal.pages!Fh8zLsJk91g3CNRv.EOcE63MOOTsgC1mf",
+      "name": "070. The Deep Gate Barracks",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 70 · Dungeon-Side</span><h1>The Deep Gate Barracks</h1>\n<p class=\"hh-tagline\">Garrison guarding the dungeon that rents bunks to delvers.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon entrance</span><span>Price tier: Medium</span><span>Best for: Law, taxes, guards</span></p></header>\n<p class=\"hh-desc\">Soldiers watch the dungeon gate day and night.  Delvers can rent bunks inside the walls, for a price and a tax.  Everything that comes out of the dungeon gets counted.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Lieutenant Corin Strand</strong>, garrison commander.</p>\n<p><em>Traits:</em> Sense of Duty (the garrison), Secret (embezzling), Status 1.</p>\n<p><em>Skills:</em> Leadership-13, Administration-14, Broadsword-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$10</td></tr><tr><td>Rations</td><td>$2</td></tr><tr><td>Loot tax</td><td>20% of value</td></tr><tr><td>Escort to the gate</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who pays their tax in full.</li><li>−3 for anyone caught hiding loot.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The lord&#x27;s tax collector is coming next week to audit the garrison.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Strand asks the heroes to &quot;lose&quot; some treasure records before the collector arrives.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-DelCPoUD3flP2EIn\"><h3>Secret (GM only)</h3><p>Strand has been skimming the loot tax for years and paying his soldiers out of it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

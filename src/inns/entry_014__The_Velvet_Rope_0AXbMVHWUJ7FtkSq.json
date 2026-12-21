@@ -1,0 +1,32 @@
+{
+  "_id": "0AXbMVHWUJ7FtkSq",
+  "_key": "!journal!0AXbMVHWUJ7FtkSq",
+  "name": "014. The Velvet Rope",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "rnlgUmcsayNI2Eux",
+      "_key": "!journal.pages!0AXbMVHWUJ7FtkSq.rnlgUmcsayNI2Eux",
+      "name": "014. The Velvet Rope",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 14 · Town and City</span><h1>The Velvet Rope</h1>\n<p class=\"hh-tagline\">Gambling hall with rooms upstairs for big winners and bigger losers.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: High</span><span>Best for: Gambling, patrons, debts</span></p></header>\n<p class=\"hh-desc\">Red velvet, crystal lamps and the endless rattle of dice.  Bouncers in matching coats watch every table.  Rooms upstairs are free to anyone who loses enough.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Madame Corisande</strong>, owner of the house.</p>\n<p><em>Traits:</em> Luck, Charisma 1, Secret (borrowed luck).</p>\n<p><em>Skills:</em> Gambling-17, Detect Lies-14, Sleight of Hand-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Suite (free for high rollers)</td><td>$50</td></tr><tr><td>Dice and cards</td><td>House keeps 10%</td></tr><tr><td>Credit</td><td>20% interest per week</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who loses $500 or more in one night.</li><li>−5 for anyone caught cheating.  The bouncers handle the rest.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A lord lost the deed to a whole dungeon on a single roll last week.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The winner of that deed wants the heroes to clear out his new &quot;property.&quot;</p></div>\n<section class=\"secret hh-secret\" id=\"secret-3s8MXtlxf284OLHR\"><h3>Secret (GM only)</h3><p>Corisande&#x27;s Luck was bought from a devil, and the debt comes due soon.  She is looking for someone to take it over.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

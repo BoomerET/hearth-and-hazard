@@ -1,0 +1,32 @@
+{
+  "_id": "kAXhbW13twlbJP3d",
+  "_key": "!journal!kAXhbW13twlbJP3d",
+  "name": "068. The Bone Pile",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 68000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "SK6Cc1Fouq6LZpcA",
+      "_key": "!journal.pages!kAXhbW13twlbJP3d.SK6Cc1Fouq6LZpcA",
+      "name": "068. The Bone Pile",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 68 · Dungeon-Side</span><h1>The Bone Pile</h1>\n<p class=\"hh-tagline\">Tavern that cooks monsters brought up from the dungeon.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Low</span><span>Best for: Monster meat, carcass trade</span></p></header>\n<p class=\"hh-desc\">The menu changes with whatever came up yesterday.  Carcasses hang behind the kitchen, and some of them are still twitching.  The cook is a genius and a little mad.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Chef Rosalind Gorge</strong>, monster cook.</p>\n<p><em>Traits:</em> Curious (6), Callous, Fearlessness 2.</p>\n<p><em>Skills:</em> Cooking-17, Naturalist-13, Professional Skill (Butcher)-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Monster stew</td><td>$5; HT roll or nauseated for an hour</td></tr><tr><td>Carcass bought</td><td>$5 to $500 depending on the beast</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who brings a beast she&#x27;s never cooked.</li><li>−2 for anyone who won&#x27;t try the stew.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Rosalind is paying $1,000 for a whole basilisk, eyes included.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A carcass hanging in the cold room hatches.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-3pxVT0EDJuzsJWLm\"><h3>Secret (GM only)</h3><p>Some of the dishes give permanent minor powers.  Rosalind is testing them on her customers.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "fTn37no8jACNKrYP",
+  "_key": "!journal!fTn37no8jACNKrYP",
+  "name": "007. The Copper Kettle",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "CaZuHRyH8QpPurOs",
+      "_key": "!journal.pages!fTn37no8jACNKrYP.CaZuHRyH8QpPurOs",
+      "name": "007. The Copper Kettle",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 7 · Wilderness</span><h1>The Copper Kettle</h1>\n<p class=\"hh-tagline\">Dwarven bunkhouse cut into a hillside.</p>\n<p class=\"hh-meta\"><span>Where: Hills</span><span>Price tier: Medium</span><span>Best for: Repairs, dwarven lore</span></p></header>\n<p class=\"hh-desc\">The halls are carved stone, warm from a forge that never goes out.  Beds are niches in the rock walls, with curtains.  The ceiling is 6 feet high everywhere, and the ale is the best for a hundred miles.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Dagna Ironmantle</strong>, brewer and smith.</p>\n<p><em>Traits:</em> Stubbornness, Code of Honor (keeps every bargain), Greed (15).</p>\n<p><em>Skills:</em> Professional Skill (Brewer)-16, Armoury (Melee Weapons)-14, Merchant-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Niche bed</td><td>$15</td></tr><tr><td>Dark ale</td><td>$2</td></tr><tr><td>Armor and weapon repair, ready by morning</td><td>Half usual cost</td></tr><tr><td>Keg of stout to take away</td><td>$40</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for dwarves.</li><li>+1 for anyone who praises the ale before drinking it.</li><li>−1 for anyone over 6 feet tall who complains about the ceiling.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The miners next door broke into an old dwarven hall with its doors sealed from the inside.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Tremors shake the bunkhouse each night, and a crack has opened behind the cellar casks.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-3yVZ1QrhU7xzkeSM\"><h3>Secret (GM only)</h3><p>The Kettle stands on the top floor of the sealed hall.  Dagna&#x27;s clan sealed it three generations ago, and she knows why.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

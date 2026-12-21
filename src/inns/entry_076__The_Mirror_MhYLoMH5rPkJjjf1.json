@@ -1,0 +1,32 @@
+{
+  "_id": "MhYLoMH5rPkJjjf1",
+  "_key": "!journal!MhYLoMH5rPkJjjf1",
+  "name": "076. The Mirror",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 76000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "s5AW58EBYQeit1WP",
+      "_key": "!journal.pages!MhYLoMH5rPkJjjf1.s5AW58EBYQeit1WP",
+      "name": "076. The Mirror",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 76 · Dungeon-Side</span><h1>The Mirror</h1>\n<p class=\"hh-tagline\">A perfect copy of the Lantern and Ladder, on the dungeon&#x27;s second level.</p>\n<p class=\"hh-meta\"><span>Where: Inside the dungeon</span><span>Price tier: Strange</span><span>Best for: Rest that isn&#x27;t, illusions</span></p></header>\n<p class=\"hh-desc\">Deep in the dungeon, a door opens into the Lantern and Ladder (No. 1), complete with ladder, owlbear and Marta.  The beer is good, the beds are soft.  Everything is slightly wrong, and the reflections in the mugs are backward.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>&quot;Marta&quot;</strong>, a doppelganger.</p>\n<p><em>Traits:</em> Shapeshifting, Secret (monster), Dependency (stolen memories).</p>\n<p><em>Skills:</em> Acting-16, Mimicry (Speech)-15, Knife-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A bed</td><td>Free</td></tr><tr><td>Supper</td><td>Free</td></tr><tr><td>All of it</td><td>One memory per night, taken in your sleep</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who doesn&#x27;t notice anything strange.</li><li>−5 for anyone who says Marta&#x27;s name backward.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Delvers have found the Lantern and Ladder on the second level.  Real Marta says it&#x27;s impossible.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A hero wakes up unable to remember another hero&#x27;s name.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-lKujhb4UiN3ixKa4\"><h3>Secret (GM only)</h3><p>The inn is a lair of doppelgangers that feed on memories, and it has copied other inns before.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

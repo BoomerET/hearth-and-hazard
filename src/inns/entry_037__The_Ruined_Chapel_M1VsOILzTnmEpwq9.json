@@ -1,0 +1,32 @@
+{
+  "_id": "M1VsOILzTnmEpwq9",
+  "_key": "!journal!M1VsOILzTnmEpwq9",
+  "name": "037. The Ruined Chapel",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 37000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "GKO6ohupf1FzGEMI",
+      "_key": "!journal.pages!M1VsOILzTnmEpwq9.GKO6ohupf1FzGEMI",
+      "name": "037. The Ruined Chapel",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 37 · Road and River</span><h1>The Ruined Chapel</h1>\n<p class=\"hh-tagline\">Inn inside a deconsecrated chapel.</p>\n<p class=\"hh-meta\"><span>Where: Road</span><span>Price tier: Low</span><span>Best for: Omens, the restless dead</span></p></header>\n<p class=\"hh-desc\">Beds stand between the old pews and the bar sits where the altar was.  The bell still hangs in the tower, though its rope was cut years ago.  Many travelers choose to sleep outside.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Lysa Marrow</strong>, former acolyte.</p>\n<p><em>Traits:</em> Phobia (Darkness) (12), Secret (sealed demon), Honesty (12).</p>\n<p><em>Skills:</em> Theology-12, Merchant-11, Exorcism-11.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bed among the pews</td><td>$6</td></tr><tr><td>Supper</td><td>$3</td></tr><tr><td>Candle all night</td><td>$1</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for priests.</li><li>−2 for anyone who climbs the bell tower.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The bell rings by itself the night before someone in the inn dies.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The bell rings tonight.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-bNXc71dfEcIBIgso\"><h3>Secret (GM only)</h3><p>The chapel was abandoned because a demon is sealed under the floor.  The bell rings when the seal weakens.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

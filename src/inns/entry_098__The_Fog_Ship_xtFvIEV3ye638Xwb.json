@@ -1,0 +1,32 @@
+{
+  "_id": "xtFvIEV3ye638Xwb",
+  "_key": "!journal!xtFvIEV3ye638Xwb",
+  "name": "098. The Fog Ship",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 98000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "JUxozC5VPF6TxeTj",
+      "_key": "!journal.pages!xtFvIEV3ye638Xwb.JUxozC5VPF6TxeTj",
+      "name": "098. The Fog Ship",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 98 · Strange and Exotic</span><h1>The Fog Ship</h1>\n<p class=\"hh-tagline\">Ghost ship tavern that appears in thick fog.</p>\n<p class=\"hh-meta\"><span>Where: Foggy coast</span><span>Price tier: Medium</span><span>Best for: Ghosts, pirates, lost treasure</span></p></header>\n<p class=\"hh-desc\">When the fog rolls in, a ship&#x27;s lantern appears at the dock and a gangplank lowers.  The tavern aboard is lively, full of sailors who haven&#x27;t seen land in a century.  The ship leaves when the fog lifts, with whoever is still aboard.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Captain Saltmarrow</strong>, ghost captain.</p>\n<p><em>Traits:</em> Insubstantiality, Compulsion (sail at dawn), Code of Honor (Pirate&#x27;s).</p>\n<p><em>Skills:</em> Seamanship-17, Carousing-15, Shortsword-16.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A berth</td><td>Free, if you sign on</td></tr><tr><td>Grog</td><td>A coin from your home port</td></tr><tr><td>Passage to the drowned isles</td><td>A year of service</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for sailors.</li><li>−3 for anyone who tries to leave without paying.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The ghost crew&#x27;s treasure still lies in their sunken hold.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes lose track of time, and the fog begins to lift with them still aboard.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-o4UlOWy8n8o4BwI0\"><h3>Secret (GM only)</h3><p>The crew can rest only when someone returns their treasure to the family they stole it from.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

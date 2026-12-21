@@ -1,0 +1,32 @@
+{
+  "_id": "AH1RqCXom7TzhnrH",
+  "_key": "!journal!AH1RqCXom7TzhnrH",
+  "name": "030. The Broken Axle",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 30000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "isuJMtmzT5qvooCK",
+      "_key": "!journal.pages!AH1RqCXom7TzhnrH.isuJMtmzT5qvooCK",
+      "name": "030. The Broken Axle",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 30 · Road and River</span><h1>The Broken Axle</h1>\n<p class=\"hh-tagline\">Wheelwright&#x27;s roadhouse on a rough stretch of road.</p>\n<p class=\"hh-meta\"><span>Where: Road</span><span>Price tier: Low</span><span>Best for: Repairs, bandit trouble</span></p></header>\n<p class=\"hh-desc\">Wagons line the yard in every stage of repair.  The smithy rings all day and the stew is thick.  Business is very good, because this stretch of road breaks a lot of wheels.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Gerta Spoke</strong>, wheelwright.</p>\n<p><em>Traits:</em> Greed (12), Secret (pays bandits), ST 12.</p>\n<p><em>Skills:</em> Carpentry-14, Teamster-14, Merchant-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Wheel or axle repaired</td><td>$30</td></tr><tr><td>Wagon hire</td><td>$15 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for teamsters.</li><li>−2 for anyone who examines the caltrops too closely.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Bandits scatter caltrops on the road at night, but they never actually rob anyone.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A noble&#x27;s coach is wrecked on the caltrops, and the noble wants the bandits caught today.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Q93Pt12dc9QaC4pp\"><h3>Secret (GM only)</h3><p>Gerta pays the bandits to break wheels near her shop.  The bandits are her own nephews.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

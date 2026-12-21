@@ -1,0 +1,32 @@
+{
+  "_id": "iJcCyQq0OBtMMmRN",
+  "_key": "!journal!iJcCyQq0OBtMMmRN",
+  "name": "049. The Barrow Inn",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 49000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "PnjwWNmPOzvwJAVS",
+      "_key": "!journal.pages!iJcCyQq0OBtMMmRN.PnjwWNmPOzvwJAVS",
+      "name": "049. The Barrow Inn",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 49 · Wilderness</span><h1>The Barrow Inn</h1>\n<p class=\"hh-tagline\">Moorland inn built against an ancient burial mound.</p>\n<p class=\"hh-meta\"><span>Where: Moor</span><span>Price tier: Low</span><span>Best for: Grave goods, undead</span></p></header>\n<p class=\"hh-desc\">The back wall of the inn is the side of the barrow itself, and it&#x27;s always cold to the touch.  Old stones stand in the yard.  Locals don&#x27;t drink here after dark.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ambrose Gant</strong>, innkeeper.</p>\n<p><em>Traits:</em> Cowardice (12), Secret (the cellar), Greed (12).</p>\n<p><em>Skills:</em> Hidden Lore (Barrows)-13, Occultism-12, Merchant-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$8</td></tr><tr><td>Supper</td><td>$3</td></tr><tr><td>Charm against wights</td><td>$15</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who leaves an offering at the standing stones.</li><li>−3 for anyone carrying a shovel.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Grave robbers dug into the barrow last month and haven&#x27;t been seen since.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Cold mist pours from the cellar, and something in armor walks out of it.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-VBm4fxEXDSdtO7Jv\"><h3>Secret (GM only)</h3><p>The inn&#x27;s cellar breaks into the barrow.  Ambrose has been selling grave goods for years, and the barrow king wants them back.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

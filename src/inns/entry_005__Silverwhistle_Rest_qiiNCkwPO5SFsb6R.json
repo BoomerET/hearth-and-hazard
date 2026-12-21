@@ -1,0 +1,32 @@
+{
+  "_id": "qiiNCkwPO5SFsb6R",
+  "_key": "!journal!qiiNCkwPO5SFsb6R",
+  "name": "005. Silverwhistle Rest",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "jkPDafpzU4xhDYeR",
+      "_key": "!journal.pages!qiiNCkwPO5SFsb6R.jkPDafpzU4xhDYeR",
+      "name": "005. Silverwhistle Rest",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 5 · Town and City</span><h1>Silverwhistle Rest</h1>\n<p class=\"hh-tagline\">Fine inn for wealthy guests.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: High</span><span>Best for: Patrons, intrigue</span></p></header>\n<p class=\"hh-desc\">Polished oak, glass windows, feather beds and a quartet playing in the evenings.  A doorman checks every guest&#x27;s boots for mud.  Adventurers are welcome only if they have washed.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mistress Ivy Thornbury</strong>, innkeeper to nobility.</p>\n<p><em>Traits:</em> Snobbery, Greed (12), Charisma 1.</p>\n<p><em>Skills:</em> Savoir-Faire (High Society)-15, Merchant-15, Detect Lies-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$80</td></tr><tr><td>Suite</td><td>$200</td></tr><tr><td>Hot bath</td><td>$10</td></tr><tr><td>Private dining</td><td>$30 a head</td></tr><tr><td>Laundry and armor polishing</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>−3 for anyone in armor or covered in blood.</li><li>+1 per level of Status above 0.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A visiting duke is quietly hiring bodyguards for a masked ball next week.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A guest&#x27;s jeweled brooch vanishes during dinner.  Ivy needs it found before the guest notices, and before the watch is called.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-H5amYW7M9PObCLCv\"><h3>Secret (GM only)</h3><p>Speaking tubes run from every suite to Ivy&#x27;s office.  She sells what she overhears.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

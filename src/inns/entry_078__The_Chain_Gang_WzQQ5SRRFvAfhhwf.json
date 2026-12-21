@@ -1,0 +1,32 @@
+{
+  "_id": "WzQQ5SRRFvAfhhwf",
+  "_key": "!journal!WzQQ5SRRFvAfhhwf",
+  "name": "078. The Chain Gang",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 78000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "mHhaG8RUi7gDQZqv",
+      "_key": "!journal.pages!WzQQ5SRRFvAfhhwf.mHhaG8RUi7gDQZqv",
+      "name": "078. The Chain Gang",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 78 · Dungeon-Side</span><h1>The Chain Gang</h1>\n<p class=\"hh-tagline\">Prison camp where convicts work the dungeon, with an inn for guards and visitors.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon entrance</span><span>Price tier: Low</span><span>Best for: Convicts, escapes, cheap labor</span></p></header>\n<p class=\"hh-desc\">Chains, guard towers and a canteen.  Convicts are sent into the dungeon to clear rubble and fight monsters to earn their freedom.  Visitors can rent the guards&#x27; old quarters.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Warden Oskar Brand</strong>, prison warden.</p>\n<p><em>Traits:</em> Callous, Bully (12), Secret (no one is ever freed).</p>\n<p><em>Skills:</em> Intimidation-15, Administration-13, Axe/Mace-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$12</td></tr><tr><td>Canteen meal</td><td>$2</td></tr><tr><td>Convict hired for a day</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for officials.</li><li>−3 for anyone caught talking to convicts privately.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>No convict has ever earned their freedom here.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A convict quietly asks the heroes to help her escape.  She says she&#x27;s innocent.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-lI7A6UfhDlZ19eSQ\"><h3>Secret (GM only)</h3><p>The warden sells convicts who &quot;die in the dungeon&quot; to a slaver.  She is right to want out.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

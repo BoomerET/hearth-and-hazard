@@ -1,0 +1,338 @@
+{
+  "_id": "TArlqLAWpMjp5v86",
+  "_key": "!tables!TArlqLAWpMjp5v86",
+  "name": "Hearth and Hazard: Strange and Exotic",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d20",
+  "description": "<p>Roll for a random strange and exotic inn.  Click the result to open its journal entry.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "DrkzMbls43XAyKPq",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.DrkzMbls43XAyKPq",
+      "type": "document",
+      "name": "The Inn Between",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.gW42uFC3ucvnvZtJ",
+      "description": "<p>No. 81.  An inn whose front door opens onto a different town each night.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "UOGkzUF2n04gyrps",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.UOGkzUF2n04gyrps",
+      "type": "document",
+      "name": "The Sky Barge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.bPLdjjYpMTGZhhND",
+      "description": "<p>No. 82.  Flying inn on a tethered cloud-ship.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "91HiVj8Rf0JAjEom",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.91HiVj8Rf0JAjEom",
+      "type": "document",
+      "name": "The Turtle",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.APtjMeXy6imqt4tx",
+      "description": "<p>No. 83.  Inn on the back of a giant sea turtle.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "lYW2cNBlhRX00qZN",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.lYW2cNBlhRX00qZN",
+      "type": "document",
+      "name": "The Graveyard Shift",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.22vBcyb729tHvs1a",
+      "description": "<p>No. 84.  Inn run by ghosts for the living, the dead and the undecided.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ydi7PRK3W52U6zG8",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.ydi7PRK3W52U6zG8",
+      "type": "document",
+      "name": "The Clockwork Inn",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.M9QeNgQZ4JCH5Roe",
+      "description": "<p>No. 85.  Fully automated inn where no living staff remain.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8cxXAS6nzl7NuSYz",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.8cxXAS6nzl7NuSYz",
+      "type": "document",
+      "name": "The Upside-Down",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.I33udVNAVPTxgd4X",
+      "description": "<p>No. 86.  Cavern inn built on the ceiling, where gravity is reversed.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "VMRbwt89TuNRDdf2",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.VMRbwt89TuNRDdf2",
+      "type": "document",
+      "name": "The Dream Inn",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.KLcE5AghRBRPubys",
+      "description": "<p>No. 87.  Inn where every guest shares the same dream.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "hLfy56u0jKjvcOpd",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.hLfy56u0jKjvcOpd",
+      "type": "document",
+      "name": "The Sphinx's Rest",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.mFhkBdK2puPk3oav",
+      "description": "<p>No. 88.  Library inn where the host asks a riddle at the door.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "goEVOZ8spmXrjUJd",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.goEVOZ8spmXrjUJd",
+      "type": "document",
+      "name": "The Frost Palace",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.fX48iZArN8Q1lbAu",
+      "description": "<p>No. 89.  Ice inn that melts every spring and is rebuilt every winter.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "XpL4a0bMw2BfDzE1",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.XpL4a0bMw2BfDzE1",
+      "type": "document",
+      "name": "The Giant's Pocket",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.3amgL5x8tN9wORNi",
+      "description": "<p>No. 90.  Inn inside the coat pocket of a sleeping giant.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "vzg6bzivZd6Vksfx",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.vzg6bzivZd6Vksfx",
+      "type": "document",
+      "name": "The Mimic",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.HCJ7WfNEQjI4lt9e",
+      "description": "<p>No. 91.  An inn that is, entirely, a monster.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ByA2GaNXBGyOhYuu",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.ByA2GaNXBGyOhYuu",
+      "type": "document",
+      "name": "The Last Night",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.HsMsSbnsioDiO6W3",
+      "description": "<p>No. 92.  An inn that appears only to someone on the night before their death.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "WDo66fMTUU6Tbjuy",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.WDo66fMTUU6Tbjuy",
+      "type": "document",
+      "name": "The Bubble",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.6laNuRzgKMzSW7Rt",
+      "description": "<p>No. 93.  Underwater inn inside a magical air bubble.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "WKh2c9Q6SbXG615K",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.WKh2c9Q6SbXG615K",
+      "type": "document",
+      "name": "The Brass Embassy",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Swmdvj5PwZh0mrlx",
+      "description": "<p>No. 94.  Demon-run inn where contracts are always honored.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5BRvLKJ7omtj3bW0",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.5BRvLKJ7omtj3bW0",
+      "type": "document",
+      "name": "The Walking Tower",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.T9jOWPZE3LkbAfQe",
+      "description": "<p>No. 95.  Inn in a tower that walks on giant chicken legs.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ydQ8lZgyYA2rQOv3",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.ydQ8lZgyYA2rQOv3",
+      "type": "document",
+      "name": "The Mirror Lake Inn",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.7JzJt4cQUzV1JaO2",
+      "description": "<p>No. 96.  Lakeside inn whose reflection is another inn.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3l875dKpjyKu2bfR",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.3l875dKpjyKu2bfR",
+      "type": "document",
+      "name": "The Dragon's Rest",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.tyQYjhmnYOQhY7bU",
+      "description": "<p>No. 97.  Inn run by a retired dragon in human form.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "i0cQTCxWkFLQvN2i",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.i0cQTCxWkFLQvN2i",
+      "type": "document",
+      "name": "The Fog Ship",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.xtFvIEV3ye638Xwb",
+      "description": "<p>No. 98.  Ghost ship tavern that appears in thick fog.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "CFpCHwirQMznbOXG",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.CFpCHwirQMznbOXG",
+      "type": "document",
+      "name": "The Tree of Seasons",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.6UpWNUnZnOaN2b17",
+      "description": "<p>No. 99.  Inn in a giant tree where each floor is a different season.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9T4cd5vUwgkh5zmD",
+      "_key": "!tables.results!TArlqLAWpMjp5v86.9T4cd5vUwgkh5zmD",
+      "type": "document",
+      "name": "The Hearth Eternal",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.lf4MpOqANCUx0N91",
+      "description": "<p>No. 100.  The first inn ever built, around the first fire.</p>",
+      "img": "icons/svg/mystery-man.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "gVUB0FUCbccCU1am",
+  "_key": "!journal!gVUB0FUCbccCU1am",
+  "name": "050. The Wolf's Den",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "2EuGS7NrFcVSOTVt",
+      "_key": "!journal.pages!gVUB0FUCbccCU1am.2EuGS7NrFcVSOTVt",
+      "name": "050. The Wolf's Den",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 50 · Wilderness</span><h1>The Wolf&#x27;s Den</h1>\n<p class=\"hh-tagline\">Winter hunting camp in the northern pines.</p>\n<p class=\"hh-meta\"><span>Where: Snowy forest</span><span>Price tier: Low</span><span>Best for: Winter survival, furs, wolves</span></p></header>\n<p class=\"hh-desc\">A log lodge half buried in snow, with furs on every bench and a fire that never goes out.  Hunters swap stories of the white wolf.  Howling starts at sundown.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Kara Grimsdottir</strong>, hunter.</p>\n<p><em>Traits:</em> Secret (shapechanger kin), Loner (12), High Pain Threshold.</p>\n<p><em>Skills:</em> Survival (Arctic)-15, Spear-14, Tracking-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$8</td></tr><tr><td>Venison stew</td><td>$3</td></tr><tr><td>Winter furs</td><td>$50 a set</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who brings back a kill to share.</li><li>−2 for anyone who talks of hunting the white wolf.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A huge white wolf leads the packs, and it seems to understand speech.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Hunters offer $1,000 for the white wolf&#x27;s pelt.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-LZIl7rc80dWYaEbd\"><h3>Secret (GM only)</h3><p>The white wolf is Kara&#x27;s sister, cursed to wolf form.  Kara will defend her with her life.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "AX51SOSI3Iu0wzyT",
+  "_key": "!journal!AX51SOSI3Iu0wzyT",
+  "name": "010. The Hanged Wizard",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "0fPJSj0XWQZ3eNsL",
+      "_key": "!journal.pages!AX51SOSI3Iu0wzyT.0fPJSj0XWQZ3eNsL",
+      "name": "010. The Hanged Wizard",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 10 · Town and City</span><h1>The Hanged Wizard</h1>\n<p class=\"hh-tagline\">Tavern in a dead wizard&#x27;s tower.</p>\n<p class=\"hh-meta\"><span>Where: Town</span><span>Price tier: Medium</span><span>Best for: Magic items, strange nights</span></p></header>\n<p class=\"hh-desc\">Bookshelves still line every wall, stuffed owls watch from the rafters and the lamps light themselves.  The wizard&#x27;s portrait hangs over the bar, and his eyes seem to follow the money.  Leftover magic makes every night a little unpredictable.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ferris Quill</strong>, the wizard&#x27;s former apprentice.</p>\n<p><em>Traits:</em> Cowardice (12), Curious (9), Magery 1.</p>\n<p><em>Skills:</em> Thaumatology-12, Merchant-11, Occultism-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$30</td></tr><tr><td>Spell-lit reading room</td><td>$5 an evening</td></tr><tr><td>Magic item identified (right most of the time)</td><td>$50</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for wizards.</li><li>+1 for anyone who compliments the portrait, which helps more than it should.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The wizard&#x27;s spellbook was never found, and Ferris is quietly paying anyone who looks for it.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Roll 1d each night.  On a 1, something odd happens: furniture rearranges, a guest wakes up a different color, or a long-dead visitor knocks at the door.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Viwv3xUuAveOCego\"><h3>Secret (GM only)</h3><p>The wizard isn&#x27;t dead.  He is trapped in the portrait, and his spellbook is the key to freeing him.  He may not deserve it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

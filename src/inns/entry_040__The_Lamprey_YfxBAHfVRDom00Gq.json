@@ -1,0 +1,32 @@
+{
+  "_id": "YfxBAHfVRDom00Gq",
+  "_key": "!journal!YfxBAHfVRDom00Gq",
+  "name": "040. The Lamprey",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 40000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "VepjSwLbM13PUiLX",
+      "_key": "!journal.pages!YfxBAHfVRDom00Gq.VepjSwLbM13PUiLX",
+      "name": "040. The Lamprey",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 40 · Road and River</span><h1>The Lamprey</h1>\n<p class=\"hh-tagline\">Eel tavern on stilts over a muddy river.</p>\n<p class=\"hh-meta\"><span>Where: Riverbank</span><span>Price tier: Low</span><span>Best for: River lore, smuggling</span></p></header>\n<p class=\"hh-desc\">The stilted floor creaks, and eel traps hang from the rafters.  The house special is jellied eel.  Locals swear it&#x27;s an acquired taste.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Brin Hookhand</strong>, eel fisher.</p>\n<p><em>Traits:</em> One Hand, Callous, Secret (bodies in the river).</p>\n<p><em>Skills:</em> Fishing-15, Knife-14, Boating-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$6</td></tr><tr><td>Jellied eel</td><td>$2</td></tr><tr><td>Boat and guide upriver</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who eats the eel without complaint.</li><li>−2 for anyone who asks about Brin&#x27;s hand.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A giant eel lives in the deep pool below the tavern and has taken a swimmer.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The eel capsizes a boat in daylight, and the drowned man&#x27;s family offers $500 for its head.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-urJj4HPcdd0zMCxV\"><h3>Secret (GM only)</h3><p>Brin dumps smugglers&#x27; victims in the pool for a fee.  That&#x27;s what made the eel so big.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

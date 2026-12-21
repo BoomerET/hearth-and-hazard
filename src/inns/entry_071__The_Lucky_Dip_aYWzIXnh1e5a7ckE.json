@@ -1,0 +1,32 @@
+{
+  "_id": "aYWzIXnh1e5a7ckE",
+  "_key": "!journal!aYWzIXnh1e5a7ckE",
+  "name": "071. The Lucky Dip",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 71000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "lS2xMxRNvNgNAOrj",
+      "_key": "!journal.pages!aYWzIXnh1e5a7ckE.lS2xMxRNvNgNAOrj",
+      "name": "071. The Lucky Dip",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 71 · Dungeon-Side</span><h1>The Lucky Dip</h1>\n<p class=\"hh-tagline\">Charm-seller&#x27;s bar where delvers buy their luck.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Low</span><span>Best for: Charms, superstition</span></p></header>\n<p class=\"hh-desc\">Rabbit&#x27;s feet, horseshoes and glass eyes hang from the ceiling.  Every delver buys a charm before going down.  Half of them are fake, and nobody can tell which half.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mother Ferrin</strong>, charm-seller.</p>\n<p><em>Traits:</em> Trickster, Charisma 1, Secret (one real charm).</p>\n<p><em>Skills:</em> Merchant-15, Fast-Talk-14, Occultism-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Lucky charm</td><td>$5 to $100</td></tr><tr><td>Charm &quot;recharged&quot;</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who believes.</li><li>−2 for anyone who says the charms are fake.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>One charm in the shop really works, and it&#x27;s worth more than the whole building.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A hero&#x27;s cheap charm saves their life in a way that&#x27;s hard to explain.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Qef24jtALAGvYMf8\"><h3>Secret (GM only)</h3><p>Mother Ferrin knows the one real charm is cursed, and she sells it to people she dislikes.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

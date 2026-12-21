@@ -1,0 +1,32 @@
+{
+  "_id": "pOqPn2iLQ54o9MaC",
+  "_key": "!journal!pOqPn2iLQ54o9MaC",
+  "name": "038. The Long Table",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 38000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "FOypxNz6TOcDnSJT",
+      "_key": "!journal.pages!pOqPn2iLQ54o9MaC.FOypxNz6TOcDnSJT",
+      "name": "038. The Long Table",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 38 · Road and River</span><h1>The Long Table</h1>\n<p class=\"hh-tagline\">Village inn that hosts the harvest fair.</p>\n<p class=\"hh-meta\"><span>Where: Village</span><span>Price tier: Low</span><span>Best for: Festivals, contests, local politics</span></p></header>\n<p class=\"hh-desc\">One table runs the length of the hall and seats a hundred.  During the fair it fills with pies, prize pigs and arguments.  The mayor holds court at the head of it.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mayor Gordo Pike</strong>, mayor and innkeeper.</p>\n<p><em>Traits:</em> Gluttony (9), Gregarious, Secret (rigged contests).</p>\n<p><em>Skills:</em> Carousing-15, Politics-13, Cooking-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$8, double during the fair</td></tr><tr><td>Feast</td><td>$5</td></tr><tr><td>Contest entry</td><td>$2</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who enters a contest.</li><li>−2 for anyone who beats the mayor&#x27;s nephew.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The prize pig contest is rigged, and so is the pie contest.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A visiting ogre enters the eating contest, and the mayor needs someone to beat him.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-uIo9tBCf50yyDfan\"><h3>Secret (GM only)</h3><p>The mayor rigs every contest to keep the village&#x27;s rich families happy.  The ogre is there to collect a debt.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

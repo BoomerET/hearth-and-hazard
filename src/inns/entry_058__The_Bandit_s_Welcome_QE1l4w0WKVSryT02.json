@@ -1,0 +1,32 @@
+{
+  "_id": "QE1l4w0WKVSryT02",
+  "_key": "!journal!QE1l4w0WKVSryT02",
+  "name": "058. The Bandit's Welcome",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 58000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "0iAkDUq0Q9WiQphd",
+      "_key": "!journal.pages!QE1l4w0WKVSryT02.0iAkDUq0Q9WiQphd",
+      "name": "058. The Bandit's Welcome",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 58 · Wilderness</span><h1>The Bandit&#x27;s Welcome</h1>\n<p class=\"hh-tagline\">Outlaws&#x27; camp that runs an inn for travelers.</p>\n<p class=\"hh-meta\"><span>Where: Forest road</span><span>Price tier: Low</span><span>Best for: Outlaws, ransom, rebellion</span></p></header>\n<p class=\"hh-desc\">Travelers are stopped, blindfolded and led to a hidden camp, where they find a fire, a feast and a bill.  The outlaws are polite.  The bill is large.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>&quot;Gentle&quot; Gareth Fenn</strong>, bandit chief.</p>\n<p><em>Traits:</em> Charisma 2, Code of Honor (Outlaw&#x27;s), Secret (dispossessed heir).</p>\n<p><em>Skills:</em> Bow-15, Leadership-13, Fast-Talk-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Feast and a bed</td><td>A &quot;donation&quot; of half your purse</td></tr><tr><td>Safe passage token</td><td>$50</td></tr><tr><td>Introductions to outlaws</td><td>A favor</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who robs from the rich.</li><li>−3 for tax collectors.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The sheriff has put a $2,000 bounty on Gareth&#x27;s head.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Gareth offers the heroes a share of the sheriff&#x27;s tax wagon if they help rob it.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-GPK2TksAMZsaLcYd\"><h3>Secret (GM only)</h3><p>Gareth is the rightful heir to the local barony.  The sheriff serves the usurper.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

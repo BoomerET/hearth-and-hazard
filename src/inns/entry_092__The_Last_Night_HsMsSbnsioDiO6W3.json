@@ -1,0 +1,32 @@
+{
+  "_id": "HsMsSbnsioDiO6W3",
+  "_key": "!journal!HsMsSbnsioDiO6W3",
+  "name": "092. The Last Night",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 92000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "higZ9HTGwRJ4x0Nh",
+      "_key": "!journal.pages!HsMsSbnsioDiO6W3.higZ9HTGwRJ4x0Nh",
+      "name": "092. The Last Night",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 92 · Strange and Exotic</span><h1>The Last Night</h1>\n<p class=\"hh-tagline\">An inn that appears only to someone on the night before their death.</p>\n<p class=\"hh-meta\"><span>Where: Wherever it&#x27;s needed</span><span>Price tier: Free</span><span>Best for: Prophecy, last chances</span></p></header>\n<p class=\"hh-desc\">A quiet inn with a warm fire and one table already set for the heroes.  The innkeeper knows their names.  He says, gently, that one of them won&#x27;t live to see the next sunset.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>The Keeper</strong>, a servant of fate.</p>\n<p><em>Traits:</em> Unaging, Secret (bargain with death), Empathy.</p>\n<p><em>Skills:</em> Hidden Lore (Fate)-18, Diplomacy-15, Fortune-Telling-17.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A last night&#x27;s rest</td><td>Free</td></tr><tr><td>The question of who</td><td>A favor</td></tr><tr><td>A second chance</td><td>A heavy price</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who accepts their fate gracefully.</li><li>−2 for anyone who tries to attack the Keeper.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Very few people have seen this inn twice.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The Keeper offers to trade one hero&#x27;s death for someone else&#x27;s.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Zs6jk0GC6TLNreX3\"><h3>Secret (GM only)</h3><p>Death can be cheated here, once.  The Keeper hopes someone will finally take his place.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

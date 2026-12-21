@@ -1,0 +1,32 @@
+{
+  "_id": "YtUEUNJo0N2HLDaS",
+  "_key": "!journal!YtUEUNJo0N2HLDaS",
+  "name": "012. The Bent Nail",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 12000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "N8Ghtk7z0RlYob9Q",
+      "_key": "!journal.pages!YtUEUNJo0N2HLDaS.N8Ghtk7z0RlYob9Q",
+      "name": "012. The Bent Nail",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 12 · Town and City</span><h1>The Bent Nail</h1>\n<p class=\"hh-tagline\">Workers&#x27; alehouse in the builders&#x27; quarter.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Low</span><span>Best for: Labor, gossip, strikes</span></p></header>\n<p class=\"hh-desc\">Sawdust on the floor, tools on hooks by the door, and a slate on the wall listing tomorrow&#x27;s day work.  The ale is thin but honest.  When the bell of the half-built cathedral rings, the whole room raises a mug.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Hanna Lutt</strong>, carpenter&#x27;s widow.</p>\n<p><em>Traits:</em> Gregarious, Bad Temper (12), Sense of Duty (workers of the quarter).</p>\n<p><em>Skills:</em> Carpentry-14, Brawling-13, Leadership-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Floor space</td><td>$3</td></tr><tr><td>Ale</td><td>$1</td></tr><tr><td>Hot meat pie</td><td>$2</td></tr><tr><td>Day labor from the slate</td><td>$8 per day earned</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for tradesmen and anyone with calloused hands.</li><li>−2 for nobles and their servants.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Masons on the cathedral found a skeleton bricked up in an old wall, still wearing a bishop&#x27;s ring.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A strike is brewing.  The foreman wants the heroes as guards, and the workers want them as allies.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-R9qy2LVW8vttxyoJ\"><h3>Secret (GM only)</h3><p>Hanna is organizing the strike.  The bishop&#x27;s ring proves the cathedral&#x27;s builders murdered a bishop, and she plans to use it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

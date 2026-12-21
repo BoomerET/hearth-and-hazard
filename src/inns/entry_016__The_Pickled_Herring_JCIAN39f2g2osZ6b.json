@@ -1,0 +1,32 @@
+{
+  "_id": "JCIAN39f2g2osZ6b",
+  "_key": "!journal!JCIAN39f2g2osZ6b",
+  "name": "016. The Pickled Herring",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 16000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "to8D2PowDyw4E7zj",
+      "_key": "!journal.pages!JCIAN39f2g2osZ6b.to8D2PowDyw4E7zj",
+      "name": "016. The Pickled Herring",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 16 · Town and City</span><h1>The Pickled Herring</h1>\n<p class=\"hh-tagline\">Fish-market inn by the harbor.</p>\n<p class=\"hh-meta\"><span>Where: City harbor</span><span>Price tier: Low</span><span>Best for: Sailors, sea rumors</span></p></header>\n<p class=\"hh-desc\">You smell it two streets away.  The chowder is excellent, the rooms are clean, and everything, including the guests, smells of fish by morning.  Sailors swap stories by the barrel stove.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Ma Gully</strong>, fishwife and cook.</p>\n<p><em>Traits:</em> Odious Personal Habit (reeks of fish), Gregarious, Stubbornness.</p>\n<p><em>Skills:</em> Fishing-14, Cooking-14, Merchant-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$8</td></tr><tr><td>Fish chowder</td><td>$2</td></tr><tr><td>Bath (you will need it)</td><td>$5</td></tr><tr><td>Passage arranged on a fishing boat</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for sailors.</li><li>−2 for anyone who holds their nose.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A fisherman netted a sealed bottle with a map inside, and he&#x27;s been drinking on the story for a week.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The fisherman offers to sell the map.  So do three other people, with three different maps.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-ram2nzaTSPoN0rwf\"><h3>Secret (GM only)</h3><p>Ma Gully drew all the maps.  The real one is pinned under her chowder pot and leads to a drowned temple.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

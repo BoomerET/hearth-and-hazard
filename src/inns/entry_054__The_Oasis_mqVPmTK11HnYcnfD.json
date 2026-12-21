@@ -1,0 +1,32 @@
+{
+  "_id": "mqVPmTK11HnYcnfD",
+  "_key": "!journal!mqVPmTK11HnYcnfD",
+  "name": "054. The Oasis",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 54000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Odw1RoQCqUtNFWqS",
+      "_key": "!journal.pages!mqVPmTK11HnYcnfD.Odw1RoQCqUtNFWqS",
+      "name": "054. The Oasis",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 54 · Wilderness</span><h1>The Oasis</h1>\n<p class=\"hh-tagline\">Desert caravanserai built around a deep well.</p>\n<p class=\"hh-meta\"><span>Where: Desert</span><span>Price tier: Medium</span><span>Best for: Water, caravans, lost cities</span></p></header>\n<p class=\"hh-desc\">Mud-brick walls surround a courtyard of palms and a well so deep you can&#x27;t see the water.  Camels groan in the stables.  Every caravan stops here, because there&#x27;s nowhere else.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mistress Zahra Aldane</strong>, caravanserai keeper.</p>\n<p><em>Traits:</em> Sense of Duty (travelers), Secret (bound djinn), Wealth (Comfortable).</p>\n<p><em>Skills:</em> Survival (Desert)-15, Merchant-15, Diplomacy-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Water</td><td>$5 a gallon</td></tr><tr><td>Camel hire</td><td>$10 per day</td></tr><tr><td>Desert guide</td><td>$20 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who shares water.</li><li>−4 for anyone who fouls the well.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A lost city lies three days east, uncovered by the last sandstorm.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The well is drying up, and a voice from deep inside asks for help.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-La6FANzJTJqOzZh2\"><h3>Secret (GM only)</h3><p>A djinn is bound in the well, and its strength keeps the water flowing.  Its binding runs out soon.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

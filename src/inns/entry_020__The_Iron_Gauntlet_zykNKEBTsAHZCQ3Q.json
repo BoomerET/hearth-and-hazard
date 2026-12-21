@@ -1,0 +1,32 @@
+{
+  "_id": "zykNKEBTsAHZCQ3Q",
+  "_key": "!journal!zykNKEBTsAHZCQ3Q",
+  "name": "020. The Iron Gauntlet",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "qLbQTM1ENVxa0R2Y",
+      "_key": "!journal.pages!zykNKEBTsAHZCQ3Q.qLbQTM1ENVxa0R2Y",
+      "name": "020. The Iron Gauntlet",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 20 · Town and City</span><h1>The Iron Gauntlet</h1>\n<p class=\"hh-tagline\">Mercenary company hall that takes paying guests.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Low</span><span>Best for: Hiring swords, contracts</span></p></header>\n<p class=\"hh-desc\">Bunks in long rows, a sparring yard and a company standard over the fireplace.  The mercenaries eat at long tables and drill at dawn.  Guests are welcome as long as they don&#x27;t mind the noise.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Captain Rhea Varga</strong>, mercenary captain.</p>\n<p><em>Traits:</em> Code of Honor (Soldier&#x27;s), Combat Reflexes, Secret (company is broke).</p>\n<p><em>Skills:</em> Leadership-15, Tactics-14, Broadsword-16.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$8</td></tr><tr><td>Mercenary for hire</td><td>$20 per day each</td></tr><tr><td>Sparring partner</td><td>$5</td></tr><tr><td>Armor and weapon storage</td><td>$2 per week</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for veterans who show scars or rank.</li><li>−3 for deserters.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A warlord in the east is paying triple for anyone who can hold a pike.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Rhea offers the heroes a share of a contract.  The other side of the dispute turns out to be the heroes&#x27; last patron.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-yLjIqeMbhEMIc7q7\"><h3>Secret (GM only)</h3><p>The company hasn&#x27;t been paid in three months.  Rhea will take any contract, however dirty, to keep her people fed.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "X0prDPxI25xsVvJm",
+  "_key": "!journal!X0prDPxI25xsVvJm",
+  "name": "004. The Gnawed Bone",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "a2vVmEW97SZA6OsH",
+      "_key": "!journal.pages!X0prDPxI25xsVvJm.a2vVmEW97SZA6OsH",
+      "name": "004. The Gnawed Bone",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 4 · Road and River</span><h1>The Gnawed Bone</h1>\n<p class=\"hh-tagline\">Roadhouse run by a half-ogre.</p>\n<p class=\"hh-meta\"><span>Where: Road</span><span>Price tier: Low</span><span>Best for: Brawls, hunting rumors</span></p></header>\n<p class=\"hh-desc\">A long timber hall with one huge fire pit and no vegetables anywhere.  Meat comes on the bone and drinks come in buckets.  A scarred table in the middle is used for arm wrestling.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Gruk Two-Teeth</strong>, half-ogre cook.</p>\n<p><em>Traits:</em> ST 16, Honesty (9), Gluttony (12).</p>\n<p><em>Skills:</em> Cooking-13, Intimidation-13, Brawling-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Floor by the fire</td><td>$5</td></tr><tr><td>Whole roast joint (feeds four)</td><td>$12</td></tr><tr><td>Gruk&#x27;s &quot;bucket of ale&quot;</td><td>$4</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who beats Gruk at arm wrestling (a Quick Contest of ST; the winner eats free).</li><li>−2 for elves, from an old feud he won&#x27;t explain.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Hunters say the big game in the hills is fleeing east, away from something.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A party of hunters drags in a beast to roast.  It isn&#x27;t quite dead.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-2cYP5TPLfJu2aEyW\"><h3>Secret (GM only)</h3><p>Gruk is the half-ogre son of a local baron, and the baron&#x27;s men are looking for him.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

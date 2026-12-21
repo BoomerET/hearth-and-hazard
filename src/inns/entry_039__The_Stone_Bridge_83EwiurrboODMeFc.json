@@ -1,0 +1,32 @@
+{
+  "_id": "83EwiurrboODMeFc",
+  "_key": "!journal!83EwiurrboODMeFc",
+  "name": "039. The Stone Bridge",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 39000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "GBNNpNPuGLjLFekK",
+      "_key": "!journal.pages!83EwiurrboODMeFc.GBNNpNPuGLjLFekK",
+      "name": "039. The Stone Bridge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 39 · Road and River</span><h1>The Stone Bridge</h1>\n<p class=\"hh-tagline\">Inn at a bridge guarded by a challenging knight.</p>\n<p class=\"hh-meta\"><span>Where: Road bridge</span><span>Price tier: Medium</span><span>Best for: Duels, honor, chivalry</span></p></header>\n<p class=\"hh-desc\">An old knight sits his horse at the bridge every day and challenges all armed travelers to a joust.  His inn stands at the near end.  Broken lances are stacked like firewood.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Sir Aldric Holt</strong>, knight.</p>\n<p><em>Traits:</em> Code of Honor (Chivalry), Stubbornness, Secret (blind).</p>\n<p><em>Skills:</em> Lance-14, Riding-15, Broadsword-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room, free to anyone who unhorses him</td><td>$15 otherwise</td></tr><tr><td>Supper</td><td>$5</td></tr><tr><td>Horse stabled</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for knights.</li><li>−2 for anyone who refuses his challenge.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Sir Aldric hasn&#x27;t lost a joust in twenty years.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>His squire begs the heroes to defeat Aldric so the old man can finally retire.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Qd4zdUKeEKWFFgc9\"><h3>Secret (GM only)</h3><p>Aldric is completely blind.  His horse knows the bridge, and he fights by sound alone.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

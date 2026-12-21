@@ -1,0 +1,38 @@
+/* Hearth and Hazard journal styling.  Scoped to .hh-inn so nothing else in Foundry changes. */
+.hh-inn {
+  --hh-accent: #8a5a24;
+  --hh-gold: #b8893a;
+  --hh-tint: rgba(184, 137, 58, 0.10);
+  --hh-line: rgba(138, 90, 36, 0.45);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.hh-inn h1, .hh-inn h2, .hh-inn h3 { font-family: "Modesto Condensed", "Signika", serif; border: none; }
+.hh-inn .hh-header { border-bottom: 3px double var(--hh-accent); margin-bottom: 0.75em; padding-bottom: 0.4em; }
+.hh-inn .hh-header h1 { margin: 0; font-size: 2.1em; color: var(--hh-accent); }
+.hh-inn .hh-num { font-size: 0.8em; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.7; }
+.hh-inn .hh-tagline { margin: 0.15em 0 0.4em; font-style: italic; }
+.hh-inn .hh-meta { display: flex; flex-wrap: wrap; gap: 0.4em; margin: 0; }
+.hh-inn .hh-meta span {
+  font-size: 0.82em; padding: 0.1em 0.6em; border: 1px solid var(--hh-line);
+  border-radius: 999px; background: var(--hh-tint);
+}
+.hh-inn .hh-desc { font-size: 1.05em; }
+.hh-inn h2 { font-size: 1.35em; color: var(--hh-accent); margin: 0.9em 0 0.3em; border-bottom: 1px solid var(--hh-line); }
+.hh-inn h3 { font-size: 1.1em; margin: 0 0 0.25em; color: var(--hh-accent); }
+.hh-inn .hh-statblock {
+  border: 2px solid var(--hh-accent); border-radius: 6px; background: var(--hh-tint);
+  padding: 0.3em 0.9em 0.5em; margin: 0.8em 0;
+}
+.hh-inn .hh-statblock h2 { margin-top: 0.2em; border: none; }
+.hh-inn .hh-statblock p { margin: 0.2em 0; }
+.hh-inn table.hh-prices { width: 100%; border-collapse: collapse; margin: 0.3em 0 0.6em; border: 1px solid var(--hh-line); }
+.hh-inn table.hh-prices th { background: var(--hh-accent); color: #fff8ec; text-align: left; padding: 0.3em 0.6em; }
+.hh-inn table.hh-prices td { padding: 0.25em 0.6em; border-top: 1px solid var(--hh-line); }
+.hh-inn table.hh-prices tbody tr:nth-child(even) { background: var(--hh-tint); }
+.hh-inn .hh-reactions { margin: 0.2em 0 0.6em; }
+.hh-inn .hh-box { border-left: 4px solid var(--hh-gold); background: var(--hh-tint); padding: 0.4em 0.8em; margin: 0.6em 0; }
+.hh-inn .hh-box p { margin: 0; }
+.hh-inn .hh-hook { border-left-color: #a33a2a; }
+.hh-inn section.secret.hh-secret { border: 1px dashed #8a68c0; border-radius: 4px; padding: 0.4em 0.8em; margin-top: 0.8em; }
+.hh-inn section.secret.hh-secret h3 { color: #8a68c0; }

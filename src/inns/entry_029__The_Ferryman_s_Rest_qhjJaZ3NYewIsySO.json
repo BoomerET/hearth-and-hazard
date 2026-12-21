@@ -1,0 +1,32 @@
+{
+  "_id": "qhjJaZ3NYewIsySO",
+  "_key": "!journal!qhjJaZ3NYewIsySO",
+  "name": "029. The Ferryman's Rest",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 29000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "20ASGDl5arAvhfbQ",
+      "_key": "!journal.pages!qhjJaZ3NYewIsySO.20ASGDl5arAvhfbQ",
+      "name": "029. The Ferryman's Rest",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 29 · Road and River</span><h1>The Ferryman&#x27;s Rest</h1>\n<p class=\"hh-tagline\">Ferry house at a wide, slow river crossing.</p>\n<p class=\"hh-meta\"><span>Where: River crossing</span><span>Price tier: Low</span><span>Best for: Crossings, river spirits</span></p></header>\n<p class=\"hh-desc\">A low stone house on the bank, with a rope ferry and a lamp that burns all night.  The ferryman never sleeps that anyone has seen.  Coins left on the dock at dusk are gone by dawn.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Old Moss</strong>, ferryman.</p>\n<p><em>Traits:</em> Unfazeable, Vow (never refuse a passenger), Secret (ancient pact).</p>\n<p><em>Skills:</em> Boating-15, Weather Sense-13, Hidden Lore (Spirits)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Crossing</td><td>$2 a person, $5 a horse</td></tr><tr><td>Room</td><td>$8</td></tr><tr><td>Fish supper</td><td>$3</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who pays the toll without arguing.</li><li>−3 for anyone who tries to cross without paying.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Moss crosses at night with passengers nobody saw board.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A pale passenger pays with an ancient coin and asks the heroes to finish an errand she died before completing.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-jgB2RwEYzpiighxS\"><h3>Secret (GM only)</h3><p>Moss ferries the dead across under a pact older than the kingdom.  He needs a successor, and he is watching the heroes.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

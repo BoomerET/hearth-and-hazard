@@ -1,0 +1,32 @@
+{
+  "_id": "58l6IWfdm3NEVv4D",
+  "_key": "!journal!58l6IWfdm3NEVv4D",
+  "name": "006. The Last Torch",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "CgBKZa1QBwE6VoB4",
+      "_key": "!journal.pages!58l6IWfdm3NEVv4D.CgBKZa1QBwE6VoB4",
+      "name": "006. The Last Torch",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 6 · Dungeon-Side</span><h1>The Last Torch</h1>\n<p class=\"hh-tagline\">Lone hut at the dungeon entrance, outside the town walls.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon entrance</span><span>Price tier: Very high</span><span>Best for: Last-minute supplies</span></p></header>\n<p class=\"hh-desc\">One smoky room, a few bunks and a counter of overpriced supplies.  Chalk tallies cover the door frame: marks for every hero who went in, and crosses for every one who came out.  There are far more marks than crosses.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Hesk</strong>, gaunt hermit.</p>\n<p><em>Traits:</em> Paranoia, Secret (cursed), Loner (12).</p>\n<p><em>Skills:</em> Survival-14, Detect Lies-13, Merchant-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$10</td></tr><tr><td>Torch</td><td>$5</td></tr><tr><td>10 yards of rope</td><td>$10</td></tr><tr><td>Rations</td><td>$6 per day</td></tr><tr><td>Gear held for a party inside</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who comes out of the dungeon and tells him what they saw.</li><li>−2 for anyone who laughs at his tally.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Hesk swears the dungeon breathes in at dusk, and that anything left at the entrance overnight is gone by morning.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A crossed-out name on his tally belongs to someone who just walked into the hut, alive.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Rp8176swnnumhG9Z\"><h3>Secret (GM only)</h3><p>Hesk was a delver who broke a dungeon seal.  The curse kills him if he goes more than a mile from the entrance.  He would pay anything to have it lifted.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

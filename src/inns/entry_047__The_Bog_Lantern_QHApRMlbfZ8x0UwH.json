@@ -1,0 +1,32 @@
+{
+  "_id": "QHApRMlbfZ8x0UwH",
+  "_key": "!journal!QHApRMlbfZ8x0UwH",
+  "name": "047. The Bog Lantern",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 47000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "8t5LM3C6gykom2cU",
+      "_key": "!journal.pages!QHApRMlbfZ8x0UwH.8t5LM3C6gykom2cU",
+      "name": "047. The Bog Lantern",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 47 · Wilderness</span><h1>The Bog Lantern</h1>\n<p class=\"hh-tagline\">Stilt house in the middle of a marsh.</p>\n<p class=\"hh-meta\"><span>Where: Swamp</span><span>Price tier: Low</span><span>Best for: Poisons, herbs, bargains</span></p></header>\n<p class=\"hh-desc\">A crooked house on stilts above black water, reached by a plank path.  Strange herbs dry from the ceiling and something bubbles in a pot.  Lights dance out on the marsh every night.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Mother Mire</strong>, swamp herbalist.</p>\n<p><em>Traits:</em> Code of Honor (always keeps a bargain), Unattractive, Secret (hag).</p>\n<p><em>Skills:</em> Poisons-14, Herb Lore-15, Hidden Lore (Swamp Spirits)-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Hammock</td><td>$5</td></tr><tr><td>Bowl of swamp stew</td><td>$1</td></tr><tr><td>Antidote or poison</td><td>$30 and up</td></tr><tr><td>A favor</td><td>A favor in return</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who brings a rare herb.</li><li>−4 for anyone who breaks a promise in her house.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The lights on the marsh lead travelers to treasure, or to drowning.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A village child follows the lights into the marsh, and the parents beg the heroes to find her.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-Cu1RJ7aJDJcAh53p\"><h3>Secret (GM only)</h3><p>Mother Mire is a hag, and the lights are her servants.  She keeps every bargain, to the letter.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

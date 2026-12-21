@@ -1,0 +1,32 @@
+{
+  "_id": "IAGemswQgDZGDZjm",
+  "_key": "!journal!IAGemswQgDZGDZjm",
+  "name": "025. The Weeping Willow",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 25000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "G9uHPIjlXqvXuUog",
+      "_key": "!journal.pages!IAGemswQgDZGDZjm.G9uHPIjlXqvXuUog",
+      "name": "025. The Weeping Willow",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 25 · Town and City</span><h1>The Weeping Willow</h1>\n<p class=\"hh-tagline\">Elven tea house in a walled garden.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Calm, herbs, elven contacts</span></p></header>\n<p class=\"hh-desc\">A quiet garden of moss paths and paper lanterns around a vast old willow.  Guests sleep in pavilions among the flowers.  Voices are kept low, and boots are left at the gate.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Silvaren</strong>, elven gardener.</p>\n<p><em>Traits:</em> Appearance (Attractive), Sense of Duty (the willow), Shyness (Mild).</p>\n<p><em>Skills:</em> Gardening-16, Connoisseur (Tea)-15, Herb Lore-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Garden pavilion</td><td>$35</td></tr><tr><td>Pot of tea</td><td>$2</td></tr><tr><td>Healing herbs</td><td>$10 a dose</td></tr><tr><td>Meditation lesson</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for elves.</li><li>−2 for anyone who steps on the moss.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The willow is older than the city, and the city council wants it cut down for a new road.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Surveyors arrive with axes and a council order.  Silvaren asks the heroes to stop them without violence.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-iaUZHfseItXqQUtx\"><h3>Secret (GM only)</h3><p>A dryad lives in the willow.  She is the true owner of the garden, and her anger can bring down the city wall.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

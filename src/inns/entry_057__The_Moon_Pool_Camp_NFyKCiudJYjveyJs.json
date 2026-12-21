@@ -1,0 +1,32 @@
+{
+  "_id": "NFyKCiudJYjveyJs",
+  "_key": "!journal!NFyKCiudJYjveyJs",
+  "name": "057. The Moon Pool Camp",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 57000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "9RtDkbQV59bURGtK",
+      "_key": "!journal.pages!NFyKCiudJYjveyJs.9RtDkbQV59bURGtK",
+      "name": "057. The Moon Pool Camp",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 57 · Wilderness</span><h1>The Moon Pool Camp</h1>\n<p class=\"hh-tagline\">Druids&#x27; grove that hosts travelers by a sacred pool.</p>\n<p class=\"hh-meta\"><span>Where: Sacred grove</span><span>Price tier: Free to low</span><span>Best for: Nature magic, healing, blight</span></p></header>\n<p class=\"hh-desc\">A ring of stones around a still pool that reflects the moon even on cloudy nights.  Guests sleep on moss beds.  The druids eat no meat and allow none.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Archdruid Elowen</strong>, druid.</p>\n<p><em>Traits:</em> Pacifism (Cannot Kill), Sense of Duty (nature), Secret (the blight).</p>\n<p><em>Skills:</em> Naturalist-15, Herb Lore-15, Religious Ritual (Druidic)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Moss bed</td><td>Free, a gift for the grove expected</td></tr><tr><td>Healing</td><td>Free for those who respect the grove</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for druids and rangers.</li><li>−4 for anyone who brings meat or cut wood.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A gray blight is spreading through the woods from the direction of the dungeon.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Elowen asks the heroes to find the source of the blight.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-LpCQ6UTnnjTDj3r5\"><h3>Secret (GM only)</h3><p>A druid ritual meant to wall off the dungeon caused the blight.  Elowen led it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

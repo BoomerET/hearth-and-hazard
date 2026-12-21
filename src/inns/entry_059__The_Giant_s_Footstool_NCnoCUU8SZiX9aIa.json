@@ -1,0 +1,32 @@
+{
+  "_id": "NCnoCUU8SZiX9aIa",
+  "_key": "!journal!NCnoCUU8SZiX9aIa",
+  "name": "059. The Giant's Footstool",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 59000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "qRlDgS3CDBqEMSNb",
+      "_key": "!journal.pages!NCnoCUU8SZiX9aIa.qRlDgS3CDBqEMSNb",
+      "name": "059. The Giant's Footstool",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 59 · Wilderness</span><h1>The Giant&#x27;s Footstool</h1>\n<p class=\"hh-tagline\">Halfling inn built inside an enormous stone boot.</p>\n<p class=\"hh-meta\"><span>Where: Hills</span><span>Price tier: Low</span><span>Best for: Comfort, food, giant lore</span></p></header>\n<p class=\"hh-desc\">A giant&#x27;s stone boot, three stories tall, with round windows and a chimney in the heel.  The food is the best for miles, and there&#x27;s always second breakfast.  The ceilings are low.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Pip Underbough</strong>, halfling cook.</p>\n<p><em>Traits:</em> Gluttony (12), Gregarious, Cowardice (12).</p>\n<p><em>Skills:</em> Cooking-16, Merchant-12, Stealth-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Second breakfast</td><td>$2</td></tr><tr><td>Picnic basket for the road</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who compliments the cooking.</li><li>−2 for anyone over 6 feet tall who complains.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Locals say the giant who lost the boot is coming back for it.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The ground shakes at night with enormous footsteps that stop right outside.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-jhwYODSswIvfTExz\"><h3>Secret (GM only)</h3><p>The giant is real, very old and very sad.  He only wants his boot back, and he&#x27;s willing to trade.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

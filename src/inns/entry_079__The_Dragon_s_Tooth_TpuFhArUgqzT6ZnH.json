@@ -1,0 +1,32 @@
+{
+  "_id": "TpuFhArUgqzT6ZnH",
+  "_key": "!journal!TpuFhArUgqzT6ZnH",
+  "name": "079. The Dragon's Tooth",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 79000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "9Q4VwYSFLF1xJxls",
+      "_key": "!journal.pages!TpuFhArUgqzT6ZnH.9Q4VwYSFLF1xJxls",
+      "name": "079. The Dragon's Tooth",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 79 · Dungeon-Side</span><h1>The Dragon&#x27;s Tooth</h1>\n<p class=\"hh-tagline\">Trophy tavern built by the band that slew a dragon.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Medium</span><span>Best for: Legends, dragon lore</span></p></header>\n<p class=\"hh-desc\">A dragon&#x27;s tooth the size of a man hangs over the bar.  The walls are decorated with scales and stories.  The last surviving slayer runs the place and tells the tale for a drink.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Old Sigrun</strong>, dragon slayer.</p>\n<p><em>Traits:</em> Reputation +3 (dragon slayer), Flashbacks (Mild), Secret (the dragon lives).</p>\n<p><em>Skills:</em> Spear-16, Carousing-13, Hidden Lore (Dragons)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$20</td></tr><tr><td>The story of the slaying</td><td>A drink</td></tr><tr><td>Dragon scale (genuine)</td><td>$200</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who has fought a dragon.</li><li>−3 for anyone who doubts the story.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The dragon had a mate, and she has been seen in the mountains.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Sigrun asks the heroes to finish what her band started.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-OKX6j6yfTakbCdQi\"><h3>Secret (GM only)</h3><p>The dragon wasn&#x27;t killed.  It traded a tooth and its hoard to be left alone, and Sigrun&#x27;s band lied about the rest.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "h0UnakcptgJiTxg3",
+  "_key": "!journal!h0UnakcptgJiTxg3",
+  "name": "056. The Hermit's Cave",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 56000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "0Vrqt5CcKFZe89gR",
+      "_key": "!journal.pages!h0UnakcptgJiTxg3.0Vrqt5CcKFZe89gR",
+      "name": "056. The Hermit's Cave",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 56 · Wilderness</span><h1>The Hermit&#x27;s Cave</h1>\n<p class=\"hh-tagline\">Sage&#x27;s cave that shelters seekers of wisdom.</p>\n<p class=\"hh-meta\"><span>Where: Mountains</span><span>Price tier: Strange</span><span>Best for: Answers, lore, riddles</span></p></header>\n<p class=\"hh-desc\">A cave lit by glowing crystals, full of scrolls and smelling of incense.  The sage answers one question per guest, for a price.  He speaks only in daylight.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Sage Oriel</strong>, hermit scholar.</p>\n<p><em>Traits:</em> Vow (silence after dark), Secret (dragon), Unfazeable.</p>\n<p><em>Skills:</em> Hidden Lore (Ancient History)-16, Meditation-15, Research-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Shelter</td><td>Free</td></tr><tr><td>One true answer</td><td>A task, a treasure or a story</td></tr><tr><td>Scroll copied</td><td>$20</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for scholars.</li><li>−3 for anyone who speaks after dark.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The sage has lived in the cave for three hundred years.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The sage&#x27;s price for an answer is a book stolen from a wizard&#x27;s tower.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-mF7LmBSM2NMoHTFS\"><h3>Secret (GM only)</h3><p>The sage is an old bronze dragon in human shape.  His hoard is the cave&#x27;s library.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

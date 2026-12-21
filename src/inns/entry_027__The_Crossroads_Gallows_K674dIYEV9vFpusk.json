@@ -1,0 +1,32 @@
+{
+  "_id": "K674dIYEV9vFpusk",
+  "_key": "!journal!K674dIYEV9vFpusk",
+  "name": "027. The Crossroads Gallows",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 27000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "D3y1P4SfUNhBcRI7",
+      "_key": "!journal.pages!K674dIYEV9vFpusk.D3y1P4SfUNhBcRI7",
+      "name": "027. The Crossroads Gallows",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 27 · Road and River</span><h1>The Crossroads Gallows</h1>\n<p class=\"hh-tagline\">Inn beside a gibbet where four roads meet.</p>\n<p class=\"hh-meta\"><span>Where: Crossroads</span><span>Price tier: Low</span><span>Best for: Ghosts, justice, bad omens</span></p></header>\n<p class=\"hh-desc\">The common room window looks straight at the gallows, and the innkeeper won&#x27;t close the shutters.  Travelers drink quickly and leave early.  The crows never seem to leave at all.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Widow Tamsin Crowe</strong>, innkeeper.</p>\n<p><em>Traits:</em> Callous, Secret (false witness), Stubbornness.</p>\n<p><em>Skills:</em> Occultism-12, Merchant-12, Detect Lies-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Supper</td><td>$3</td></tr><tr><td>Charm against the restless dead</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who salutes the gallows.</li><li>−2 for anyone who asks who was hanged there.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The last man hanged here swore he would come back for the one who lied about him.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>At midnight the hanged man climbs down from the gibbet and asks the heroes to find out who lied.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-QgtOQcF099roeE1h\"><h3>Secret (GM only)</h3><p>Tamsin lied at his trial to get his land.  The inn stands on it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

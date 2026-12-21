@@ -1,0 +1,32 @@
+{
+  "_id": "22vBcyb729tHvs1a",
+  "_key": "!journal!22vBcyb729tHvs1a",
+  "name": "084. The Graveyard Shift",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 84000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "UicC3a3kP3PfzMJq",
+      "_key": "!journal.pages!22vBcyb729tHvs1a.UicC3a3kP3PfzMJq",
+      "name": "084. The Graveyard Shift",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 84 · Strange and Exotic</span><h1>The Graveyard Shift</h1>\n<p class=\"hh-tagline\">Inn run by ghosts for the living, the dead and the undecided.</p>\n<p class=\"hh-meta\"><span>Where: Old cemetery</span><span>Price tier: Medium</span><span>Best for: Talking to the dead</span></p></header>\n<p class=\"hh-desc\">Candles burn blue, the staff are see-through and the guests are a mix of travelers and the recently deceased.  The food is real and very good.  The cook has been dead for two hundred years.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Lord Mortimer</strong>, ghost nobleman.</p>\n<p><em>Traits:</em> Insubstantiality, Status 2 (among the dead), Code of Honor (hospitality).</p>\n<p><em>Skills:</em> Savoir-Faire (High Society)-16, Hidden Lore (the Dead)-15, Diplomacy-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Supper</td><td>$5</td></tr><tr><td>A conversation with a dead person</td><td>$50</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for necromancers and priests of death.</li><li>−4 for anyone who tries to exorcise the staff.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A newly dead guest says he was murdered and doesn&#x27;t know by whom.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The murdered guest asks the heroes to solve his death so he can move on.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-aJVhFwLQO9lR91mo\"><h3>Secret (GM only)</h3><p>Lord Mortimer&#x27;s own murder was never solved.  He runs the inn to find his killer, who is still alive.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

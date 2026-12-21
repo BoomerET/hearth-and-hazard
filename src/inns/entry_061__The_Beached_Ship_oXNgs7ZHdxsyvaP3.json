@@ -1,0 +1,32 @@
+{
+  "_id": "oXNgs7ZHdxsyvaP3",
+  "_key": "!journal!oXNgs7ZHdxsyvaP3",
+  "name": "061. The Beached Ship",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 61000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "3rgwnhl9thqa3eGs",
+      "_key": "!journal.pages!oXNgs7ZHdxsyvaP3.3rgwnhl9thqa3eGs",
+      "name": "061. The Beached Ship",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 61 · Wilderness</span><h1>The Beached Ship</h1>\n<p class=\"hh-tagline\">Inn inside a wrecked warship on a lonely beach.</p>\n<p class=\"hh-meta\"><span>Where: Coast</span><span>Price tier: Low</span><span>Best for: Sea stories, treasure, ghosts</span></p></header>\n<p class=\"hh-desc\">A great warship lies on its side in the dunes, turned into an inn.  The captain&#x27;s cabin is the best room.  At high tide the hull groans like it&#x27;s trying to sail.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Captain Barnaby Grell</strong>, retired sea captain.</p>\n<p><em>Traits:</em> Compulsive Lying (12), Lame (wooden leg), Secret (mutiny).</p>\n<p><em>Skills:</em> Seamanship-15, Carousing-14, Shortsword-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Hammock</td><td>$5</td></tr><tr><td>Captain&#x27;s cabin</td><td>$25</td></tr><tr><td>Grog</td><td>$1</td></tr><tr><td>Sea chart</td><td>$30</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for sailors.</li><li>−2 for anyone who calls him a liar.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The ship&#x27;s treasure chest went down with its first mate in the bay.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The drowned crew comes aboard at the next spring tide, looking for their captain.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-YZtnjK3oKBpjw1Pw\"><h3>Secret (GM only)</h3><p>Barnaby led a mutiny and drowned the real captain.  The crew&#x27;s ghosts know it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

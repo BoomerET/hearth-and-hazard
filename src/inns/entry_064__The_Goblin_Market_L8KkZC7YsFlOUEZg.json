@@ -1,0 +1,32 @@
+{
+  "_id": "L8KkZC7YsFlOUEZg",
+  "_key": "!journal!L8KkZC7YsFlOUEZg",
+  "name": "064. The Goblin Market",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 64000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Pfp52vm47P6sr0PL",
+      "_key": "!journal.pages!L8KkZC7YsFlOUEZg.Pfp52vm47P6sr0PL",
+      "name": "064. The Goblin Market",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 64 · Dungeon-Side</span><h1>The Goblin Market</h1>\n<p class=\"hh-tagline\">Goblin-run inn in a truce zone on the dungeon&#x27;s first level.</p>\n<p class=\"hh-meta\"><span>Where: Inside the dungeon</span><span>Price tier: Very high</span><span>Best for: Trade, truce, information</span></p></header>\n<p class=\"hh-desc\">A cavern full of stalls, smoke and haggling goblins.  A painted line on the floor marks the truce: no fighting inside.  Everything is for sale, including the delvers&#x27; own lost gear.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Snikka</strong>, goblin trader.</p>\n<p><em>Traits:</em> Cowardice (9), Greed (9), Secret (spy for the boss).</p>\n<p><em>Skills:</em> Merchant-15, Fast-Talk-14, Stealth-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Safe corner to sleep</td><td>$20</td></tr><tr><td>Food (don&#x27;t ask)</td><td>$5</td></tr><tr><td>Anything at all</td><td>Triple town price, loot accepted</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone trading monster parts.</li><li>−3 for anyone who has killed goblins nearby.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>There&#x27;s a shortcut to the third level, and Snikka sells the map.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Someone breaks the truce, and every goblin in the market blames the heroes.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-GD0J9ts5x7aWAeww\"><h3>Secret (GM only)</h3><p>Snikka reports every delver&#x27;s strength and route to the goblin king deeper down.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

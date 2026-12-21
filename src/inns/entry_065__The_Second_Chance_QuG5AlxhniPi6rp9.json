@@ -1,0 +1,32 @@
+{
+  "_id": "QuG5AlxhniPi6rp9",
+  "_key": "!journal!QuG5AlxhniPi6rp9",
+  "name": "065. The Second Chance",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 65000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "hKcggVJpxf0BCkDZ",
+      "_key": "!journal.pages!QuG5AlxhniPi6rp9.hKcggVJpxf0BCkDZ",
+      "name": "065. The Second Chance",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 65 · Dungeon-Side</span><h1>The Second Chance</h1>\n<p class=\"hh-tagline\">Temple outpost that brings back the dead, for a price.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon entrance</span><span>Price tier: Very high</span><span>Best for: Resurrection, healing</span></p></header>\n<p class=\"hh-desc\">A marble shrine with a waiting room full of grieving delvers and their sacks of coin.  Bodies are brought in on stretchers, and some walk out.  The priests smile a lot.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Brother Corwin Hale</strong>, priest of the shrine.</p>\n<p><em>Traits:</em> Greed (12), Clerical Investment, Secret (what comes back).</p>\n<p><em>Skills:</em> Religious Ritual-15, Physician-13, Merchant-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bed in the infirmary</td><td>$20</td></tr><tr><td>Healing</td><td>$50 and up</td></tr><tr><td>Resurrection</td><td>Steep; set by your campaign&#x27;s magic rules</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who pays in advance.</li><li>−3 for anyone who complains about the price.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Sometimes a resurrected delver doesn&#x27;t come back quite the same.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A hero the shrine raised last month is acting strangely, and his party asks for help.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-MWpilW2LroqpDRpQ\"><h3>Secret (GM only)</h3><p>When the ritual is rushed, something else answers the call.  Corwin rushes it when the line is long.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

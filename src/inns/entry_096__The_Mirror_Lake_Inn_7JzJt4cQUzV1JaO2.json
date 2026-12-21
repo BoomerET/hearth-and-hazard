@@ -1,0 +1,32 @@
+{
+  "_id": "7JzJt4cQUzV1JaO2",
+  "_key": "!journal!7JzJt4cQUzV1JaO2",
+  "name": "096. The Mirror Lake Inn",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 96000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "jZn4NIgrhk7iYgZx",
+      "_key": "!journal.pages!7JzJt4cQUzV1JaO2.jZn4NIgrhk7iYgZx",
+      "name": "096. The Mirror Lake Inn",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 96 · Strange and Exotic</span><h1>The Mirror Lake Inn</h1>\n<p class=\"hh-tagline\">Lakeside inn whose reflection is another inn.</p>\n<p class=\"hh-meta\"><span>Where: Mountain lake</span><span>Price tier: Medium</span><span>Best for: Doubles, other worlds</span></p></header>\n<p class=\"hh-desc\">A pretty inn on the shore of a still lake.  Its reflection shows a darker, stranger inn full of different guests.  On moonless nights, you can walk into the reflection.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Elias and Saile</strong>, twin innkeepers, one on each side.</p>\n<p><em>Traits:</em> Mind Link (each other), Secret (swapped), Sense of Duty (each other).</p>\n<p><em>Skills:</em> Merchant-14, Hidden Lore (Reflections)-15, Diplomacy-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$25</td></tr><tr><td>A walk into the reflection</td><td>$50</td></tr><tr><td>A message to your reflection</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who treats both twins the same.</li><li>−3 for anyone who breaks a mirror.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Every guest has a reflection on the other side, and they&#x27;re not always friendly.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes&#x27; reflections walk out of the lake and try to take their places.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-1YsQzEdttglmyHM6\"><h3>Secret (GM only)</h3><p>The twins swapped places years ago.  The one on this side is the reflection.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

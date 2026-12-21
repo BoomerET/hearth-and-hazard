@@ -1,0 +1,338 @@
+{
+  "_id": "d9pBiYylzVlZ7pei",
+  "_key": "!tables!d9pBiYylzVlZ7pei",
+  "name": "Hearth and Hazard: Road and River",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d20",
+  "description": "<p>Roll for a random road and river inn.  Click the result to open its journal entry.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "xcYZ2xc0kmbroDoP",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.xcYZ2xc0kmbroDoP",
+      "type": "document",
+      "name": "The Drowned Bell",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.okDTxXgA2d9sFlKV",
+      "description": "<p>No. 2.  Tavern on a moored river barge.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Lxz0SLhySAbW64l4",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.Lxz0SLhySAbW64l4",
+      "type": "document",
+      "name": "The Gnawed Bone",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.X0prDPxI25xsVvJm",
+      "description": "<p>No. 4.  Roadhouse run by a half-ogre.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cadrr5mB7MKtOnOm",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.cadrr5mB7MKtOnOm",
+      "type": "document",
+      "name": "The Wayward Wagon",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.HOpnWoXcvojZAHzj",
+      "description": "<p>No. 9.  Travelling caravan inn.  It camps somewhere new each week.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "gVwpvkx1OLktGn39",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.gVwpvkx1OLktGn39",
+      "type": "document",
+      "name": "The Crossroads Gallows",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.K674dIYEV9vFpusk",
+      "description": "<p>No. 27.  Inn beside a gibbet where four roads meet.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "VG9Xer8W2alCdqN9",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.VG9Xer8W2alCdqN9",
+      "type": "document",
+      "name": "The Mill Wheel",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.GPnbiXA4JPTix1xE",
+      "description": "<p>No. 28.  Riverside inn built onto a working water mill.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6jNUd00jLfywXq3O",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.6jNUd00jLfywXq3O",
+      "type": "document",
+      "name": "The Ferryman's Rest",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.qhjJaZ3NYewIsySO",
+      "description": "<p>No. 29.  Ferry house at a wide, slow river crossing.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Ta4Qg3Nji4rz2Mkt",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.Ta4Qg3Nji4rz2Mkt",
+      "type": "document",
+      "name": "The Broken Axle",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.AH1RqCXom7TzhnrH",
+      "description": "<p>No. 30.  Wheelwright&#x27;s roadhouse on a rough stretch of road.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ClUgDJcuuCrSftyn",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.ClUgDJcuuCrSftyn",
+      "type": "document",
+      "name": "The Weary Pilgrim",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.9QXk8vOjxJbjKn1Y",
+      "description": "<p>No. 31.  Waystation on the pilgrim road.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Cu3k9Nk0zwu7rUSG",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.Cu3k9Nk0zwu7rUSG",
+      "type": "document",
+      "name": "The Hollow Oak",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.mGtsAZYObfxkkZfb",
+      "description": "<p>No. 32.  Inn built inside a giant oak on the forest road.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8Il1xKEEYQIvgNW1",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.8Il1xKEEYQIvgNW1",
+      "type": "document",
+      "name": "Coachmen's Halt",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.qSQtgT1Ls4vinM8w",
+      "description": "<p>No. 33.  Staging post for mail coaches.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "iSIymYGrKao1xnLO",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.iSIymYGrKao1xnLO",
+      "type": "document",
+      "name": "The Salt Barge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.XM5iVeH1xDpHRtDw",
+      "description": "<p>No. 34.  Trading barge that carries guests downriver.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fQxOCBKlggwXQmyi",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.fQxOCBKlggwXQmyi",
+      "type": "document",
+      "name": "The Toll House",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.NRIhDDqHDVKyGeoO",
+      "description": "<p>No. 35.  Border customs post with rooms for travelers.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "K9CfSl1qyNW6RMC4",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.K9CfSl1qyNW6RMC4",
+      "type": "document",
+      "name": "The Shepherd's Bothy",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.S4WjRp2cWLjOXzFu",
+      "description": "<p>No. 36.  Drovers&#x27; stopover on a high moorland road.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ryBhMSXl5dO7CPle",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.ryBhMSXl5dO7CPle",
+      "type": "document",
+      "name": "The Ruined Chapel",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.M1VsOILzTnmEpwq9",
+      "description": "<p>No. 37.  Inn inside a deconsecrated chapel.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "h2sUhcgxe6bxsf12",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.h2sUhcgxe6bxsf12",
+      "type": "document",
+      "name": "The Long Table",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.pOqPn2iLQ54o9MaC",
+      "description": "<p>No. 38.  Village inn that hosts the harvest fair.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "H0YVpTSQYX9eF9zQ",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.H0YVpTSQYX9eF9zQ",
+      "type": "document",
+      "name": "The Stone Bridge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.83EwiurrboODMeFc",
+      "description": "<p>No. 39.  Inn at a bridge guarded by a challenging knight.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ESu4SdzNGxX02dAN",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.ESu4SdzNGxX02dAN",
+      "type": "document",
+      "name": "The Lamprey",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.YfxBAHfVRDom00Gq",
+      "description": "<p>No. 40.  Eel tavern on stilts over a muddy river.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6syZmYeRRwFgIEwt",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.6syZmYeRRwFgIEwt",
+      "type": "document",
+      "name": "The Painted Way",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.kLLLtBpHPdog68FW",
+      "description": "<p>No. 41.  Peddlers&#x27; inn where the traveling markets meet.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Xbujgitu6hJ8ZTqb",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.Xbujgitu6hJ8ZTqb",
+      "type": "document",
+      "name": "The Smoke and Saddle",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.aYIGbkOuxJnk3K5G",
+      "description": "<p>No. 42.  Horse breeders&#x27; inn on the open plains.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "nnEUDKWm5SUB3DJW",
+      "_key": "!tables.results!d9pBiYylzVlZ7pei.nnEUDKWm5SUB3DJW",
+      "type": "document",
+      "name": "The Snowbound",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.yh1T3S2AZoyzpVPU",
+      "description": "<p>No. 43.  Mountain pass hospice run by monks and their dogs.</p>",
+      "img": "icons/svg/wing.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ]
+}

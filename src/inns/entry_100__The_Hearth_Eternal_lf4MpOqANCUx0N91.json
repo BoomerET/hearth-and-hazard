@@ -1,0 +1,32 @@
+{
+  "_id": "lf4MpOqANCUx0N91",
+  "_key": "!journal!lf4MpOqANCUx0N91",
+  "name": "100. The Hearth Eternal",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "F3pF4olKne7vO66F",
+      "_key": "!journal.pages!lf4MpOqANCUx0N91.F3pF4olKne7vO66F",
+      "name": "100. The Hearth Eternal",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 100 · Strange and Exotic</span><h1>The Hearth Eternal</h1>\n<p class=\"hh-tagline\">The first inn ever built, around the first fire.</p>\n<p class=\"hh-meta\"><span>Where: Legend</span><span>Price tier: Priceless</span><span>Best for: Endings, beginnings, legends</span></p></header>\n<p class=\"hh-desc\">A simple stone room around a fire that has burned since before history.  Every great hero has slept here once, and their names are carved in the walls.  There is always a seat by the fire.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>The Hearthkeeper</strong>, the eternal host.</p>\n<p><em>Traits:</em> Unaging, Empathy, Code of Honor (all are welcome).</p>\n<p><em>Skills:</em> Hidden Lore (Every Inn)-20, Diplomacy-18, Cooking-18.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A seat by the fire</td><td>Your story</td></tr><tr><td>A night&#x27;s rest</td><td>Free</td></tr><tr><td>Your name on the wall</td><td>A great deed</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who tells their story honestly.</li><li>Anyone who means harm can&#x27;t find the door.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Every innkeeper in the world keeps a coal from this fire.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The fire is going out.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-YYzZCi4g3DIAYlPa\"><h3>Secret (GM only)</h3><p>Every inn in this book is lit from a coal of this hearth.  If it dies, they all go cold.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

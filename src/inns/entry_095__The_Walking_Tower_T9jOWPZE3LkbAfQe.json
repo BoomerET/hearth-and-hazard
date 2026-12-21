@@ -1,0 +1,32 @@
+{
+  "_id": "T9jOWPZE3LkbAfQe",
+  "_key": "!journal!T9jOWPZE3LkbAfQe",
+  "name": "095. The Walking Tower",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 95000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "iSaBiAZIE3f1xzXR",
+      "_key": "!journal.pages!T9jOWPZE3LkbAfQe.iSaBiAZIE3f1xzXR",
+      "name": "095. The Walking Tower",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 95 · Strange and Exotic</span><h1>The Walking Tower</h1>\n<p class=\"hh-tagline\">Inn in a tower that walks on giant chicken legs.</p>\n<p class=\"hh-meta\"><span>Where: Anywhere it walks</span><span>Price tier: Medium</span><span>Best for: Witchcraft, folklore</span></p></header>\n<p class=\"hh-desc\">A crooked tower strides across the land on two enormous bird legs.  It stops for guests who ask politely.  Inside, an old woman stirs a cauldron and cackles at her own jokes.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Grandmother Hollis</strong>, old witch.</p>\n<p><em>Traits:</em> Trickster, Unaging, Code of Honor (ask politely and you&#x27;ll be treated well).</p>\n<p><em>Skills:</em> Hidden Lore (Folk Magic)-17, Cooking-15, Thaumatology-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A night&#x27;s rest</td><td>Chores in the morning</td></tr><tr><td>A potion</td><td>A task</td></tr><tr><td>A ride</td><td>A good story</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+3 for anyone who is polite.</li><li>−4 for anyone who is rude.  She cooks rude people.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The tower is heading toward the dungeon, and it&#x27;s in a hurry.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Grandmother Hollis asks the heroes to fetch something from the dungeon that she lost a long time ago.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-vtctoHLByWlVUNNJ\"><h3>Secret (GM only)</h3><p>What she lost is her own heart.  Without it, she can&#x27;t die, and she&#x27;s tired.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

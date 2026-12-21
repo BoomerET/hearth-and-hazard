@@ -1,0 +1,32 @@
+{
+  "_id": "3amgL5x8tN9wORNi",
+  "_key": "!journal!3amgL5x8tN9wORNi",
+  "name": "090. The Giant's Pocket",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 90000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "PpleCpHVhgG7BYu1",
+      "_key": "!journal.pages!3amgL5x8tN9wORNi.PpleCpHVhgG7BYu1",
+      "name": "090. The Giant's Pocket",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 90 · Strange and Exotic</span><h1>The Giant&#x27;s Pocket</h1>\n<p class=\"hh-tagline\">Inn inside the coat pocket of a sleeping giant.</p>\n<p class=\"hh-meta\"><span>Where: Hillside</span><span>Price tier: Low</span><span>Best for: Giants, earthquakes</span></p></header>\n<p class=\"hh-desc\">A giant has slept on the hill so long that grass grows on his coat.  The inn is in his breast pocket, warmed by his heartbeat.  When he snores, the walls shake.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Nell Buttons</strong>, pocket-dweller.</p>\n<p><em>Traits:</em> Fearlessness 1, Gregarious, Sense of Duty (the giant).</p>\n<p><em>Skills:</em> Cooking-14, Climbing-14, Hidden Lore (Giants)-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$8</td></tr><tr><td>Supper</td><td>$3</td></tr><tr><td>Climb up to the giant&#x27;s face</td><td>$10</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who whispers when the giant stirs.</li><li>−4 for anyone who pokes the giant.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The giant has started talking in his sleep about an army.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The giant wakes.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-xMWg0CLz5aNi0C2Y\"><h3>Secret (GM only)</h3><p>The giant was put to sleep to stop a war, and his army still waits under the next hill.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

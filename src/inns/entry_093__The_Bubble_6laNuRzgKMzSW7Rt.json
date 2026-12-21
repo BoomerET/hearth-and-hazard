@@ -1,0 +1,32 @@
+{
+  "_id": "6laNuRzgKMzSW7Rt",
+  "_key": "!journal!6laNuRzgKMzSW7Rt",
+  "name": "093. The Bubble",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 93000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "W3Ue9DgSDHkPBShs",
+      "_key": "!journal.pages!6laNuRzgKMzSW7Rt.W3Ue9DgSDHkPBShs",
+      "name": "093. The Bubble",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 93 · Strange and Exotic</span><h1>The Bubble</h1>\n<p class=\"hh-tagline\">Underwater inn inside a magical air bubble.</p>\n<p class=\"hh-meta\"><span>Where: Sea floor</span><span>Price tier: High</span><span>Best for: Sea folk, sunken treasure</span></p></header>\n<p class=\"hh-desc\">A glass-like bubble on the sea floor holds a coral inn full of air.  Fish swim past the walls and merfolk come in through a water lock.  Guests reach it by diving with a borrowed charm.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Marinel</strong>, merfolk innkeeper.</p>\n<p><em>Traits:</em> Amphibious, Doesn&#x27;t Breathe (water only), Curious (9).</p>\n<p><em>Skills:</em> Swimming-18, Merchant-14, Hidden Lore (Sea)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$60</td></tr><tr><td>Breathing charm (lasts the stay)</td><td>$50</td></tr><tr><td>Guided treasure dive</td><td>$100</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who has helped sea folk.</li><li>−3 for anyone who disturbs the coral.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A sunken warship nearby holds a chest of royal gold.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The bubble starts to shrink.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-wvlFiNzGN4J6BzIL\"><h3>Secret (GM only)</h3><p>The bubble is powered by a pearl stolen from a sea dragon.  The dragon has found it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

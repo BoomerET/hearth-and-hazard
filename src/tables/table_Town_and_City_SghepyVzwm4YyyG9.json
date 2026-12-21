@@ -1,0 +1,338 @@
+{
+  "_id": "SghepyVzwm4YyyG9",
+  "_key": "!tables!SghepyVzwm4YyyG9",
+  "name": "Hearth and Hazard: Town and City",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d20",
+  "description": "<p>Roll for a random town and city inn.  Click the result to open its journal entry.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "869wORuRjRXGw74z",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.869wORuRjRXGw74z",
+      "type": "document",
+      "name": "Brother Aldo's Hostel",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.wbp8s0x5OFyswDLV",
+      "description": "<p>No. 3.  Temple guesthouse beside a shrine.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "RDcNT6YQQvaiXLJ0",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.RDcNT6YQQvaiXLJ0",
+      "type": "document",
+      "name": "Silverwhistle Rest",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.qiiNCkwPO5SFsb6R",
+      "description": "<p>No. 5.  Fine inn for wealthy guests.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "RKEl958opbvGTflT",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.RKEl958opbvGTflT",
+      "type": "document",
+      "name": "The Crossed Keys",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.qhIuHXwQAfAbCRbE",
+      "description": "<p>No. 8.  Respectable tavern with a thieves&#x27; guild behind it.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5f3hI5mwRKkEeT4F",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.5f3hI5mwRKkEeT4F",
+      "type": "document",
+      "name": "The Hanged Wizard",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.AX51SOSI3Iu0wzyT",
+      "description": "<p>No. 10.  Tavern in a dead wizard&#x27;s tower.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "BFtfGA8TfypkcBUG",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.BFtfGA8TfypkcBUG",
+      "type": "document",
+      "name": "The Gilded Goose",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.4OutfroD2L9SMgbj",
+      "description": "<p>No. 11.  Merchants&#x27; guild inn where deals are signed over supper.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "VyIwod9QFF9rgX5S",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.VyIwod9QFF9rgX5S",
+      "type": "document",
+      "name": "The Bent Nail",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.YtUEUNJo0N2HLDaS",
+      "description": "<p>No. 12.  Workers&#x27; alehouse in the builders&#x27; quarter.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eTeOP1W56gtleNzh",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.eTeOP1W56gtleNzh",
+      "type": "document",
+      "name": "The Scholar's Lamp",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.r2r8wl4ybWbFZd1I",
+      "description": "<p>No. 13.  Student tavern beside the academy.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "oL8wiJzmZk55Cp39",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.oL8wiJzmZk55Cp39",
+      "type": "document",
+      "name": "The Velvet Rope",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.0AXbMVHWUJ7FtkSq",
+      "description": "<p>No. 14.  Gambling hall with rooms upstairs for big winners and bigger losers.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "66iuPXK3X4fWgAd0",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.66iuPXK3X4fWgAd0",
+      "type": "document",
+      "name": "The Watchman's Rest",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Ih2ZrjppDdyNEqFV",
+      "description": "<p>No. 15.  Tavern for the city watch, next to the guardhouse.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "U3AbnjeXccujePAE",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.U3AbnjeXccujePAE",
+      "type": "document",
+      "name": "The Pickled Herring",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.JCIAN39f2g2osZ6b",
+      "description": "<p>No. 16.  Fish-market inn by the harbor.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "y6xgm6y43OeaGbxD",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.y6xgm6y43OeaGbxD",
+      "type": "document",
+      "name": "The Crown and Cushion",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.oiwpKG2h8ebMD3sZ",
+      "description": "<p>No. 17.  Courtiers&#x27; inn in the shadow of the palace.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eVmGL1Bgz6UAHwLW",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.eVmGL1Bgz6UAHwLW",
+      "type": "document",
+      "name": "The Lame Mule",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.4p5LrRI8H8u9SzQN",
+      "description": "<p>No. 18.  Flophouse in the slums.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "L7T0KMlyBXURIvjD",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.L7T0KMlyBXURIvjD",
+      "type": "document",
+      "name": "The Healing Hand",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Er8P3rdujP6dD6I2",
+      "description": "<p>No. 19.  Physician&#x27;s house that rents beds to the sick and wounded.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4h6o8Q429xZQaIy8",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.4h6o8Q429xZQaIy8",
+      "type": "document",
+      "name": "The Iron Gauntlet",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.zykNKEBTsAHZCQ3Q",
+      "description": "<p>No. 20.  Mercenary company hall that takes paying guests.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aSgbazoEXRaEd9z9",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.aSgbazoEXRaEd9z9",
+      "type": "document",
+      "name": "The Dancing Bear",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.rbnetYzbohFEpJgf",
+      "description": "<p>No. 21.  Bards&#x27; tavern with a stage and a real bear.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "FCxBI7pisdVWyvEJ",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.FCxBI7pisdVWyvEJ",
+      "type": "document",
+      "name": "The Lantern Bridge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.Hm86pgeUA5kdlneA",
+      "description": "<p>No. 22.  Inn built on a toll bridge over the river.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "pooAyhIinbWOLaCe",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.pooAyhIinbWOLaCe",
+      "type": "document",
+      "name": "The Blue Mitre",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.LwuPc9Tp46olVzwW",
+      "description": "<p>No. 23.  Grand temple inn for wealthy pilgrims.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6GSU8A5T2pw88Zfq",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.6GSU8A5T2pw88Zfq",
+      "type": "document",
+      "name": "The Alchemist's Arms",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.iPBHhJ48ZJjjV42H",
+      "description": "<p>No. 24.  Inn above an alchemist&#x27;s laboratory.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "zcuQKPUAKyELDKcN",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.zcuQKPUAKyELDKcN",
+      "type": "document",
+      "name": "The Weeping Willow",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.IAGemswQgDZGDZjm",
+      "description": "<p>No. 25.  Elven tea house in a walled garden.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "EGuzSY5l7uAQaEZX",
+      "_key": "!tables.results!SghepyVzwm4YyyG9.EGuzSY5l7uAQaEZX",
+      "type": "document",
+      "name": "The Rat and Ratchet",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.bHAIBVn2mCgihn0g",
+      "description": "<p>No. 26.  Tinker&#x27;s workshop with a tavern in the front.</p>",
+      "img": "icons/svg/house.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ]
+}

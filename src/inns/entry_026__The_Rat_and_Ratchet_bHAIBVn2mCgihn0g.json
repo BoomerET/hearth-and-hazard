@@ -1,0 +1,32 @@
+{
+  "_id": "bHAIBVn2mCgihn0g",
+  "_key": "!journal!bHAIBVn2mCgihn0g",
+  "name": "026. The Rat and Ratchet",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 26000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "dnaftRhWxMmAbvrC",
+      "_key": "!journal.pages!bHAIBVn2mCgihn0g.dnaftRhWxMmAbvrC",
+      "name": "026. The Rat and Ratchet",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 26 · Town and City</span><h1>The Rat and Ratchet</h1>\n<p class=\"hh-tagline\">Tinker&#x27;s workshop with a tavern in the front.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Low</span><span>Best for: Locks, gadgets, repairs</span></p></header>\n<p class=\"hh-desc\">Gears hang from the rafters and a clockwork arm pours the ale.  Half-built devices cover every table.  Small brass rats patrol the floor, catching real ones.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Fizwick Cogsworth</strong>, gnome tinkerer.</p>\n<p><em>Traits:</em> Curious (6), Absent-Mindedness, Secret (sells duplicate keys).</p>\n<p><em>Skills:</em> Mechanic (Clockwork)-14, Lockpicking-13, Merchant-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$12</td></tr><tr><td>Lock fitted</td><td>$20 and up</td></tr><tr><td>Clockwork rat-catcher</td><td>$30</td></tr><tr><td>Device repaired</td><td>1d×10 dollars</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who brings an interesting broken device.</li><li>−2 for anyone who touches the inventions without asking.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Thieves stole the plans for Fizwick&#x27;s best lock, the one fitted to the dungeon treasury door.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The clockwork rats go wild one night and start carrying off everything made of metal.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-R09R464C3Nz0phB0\"><h3>Secret (GM only)</h3><p>Fizwick keeps a copy of the key to every lock he sells, and the stolen plans would let someone find his key collection.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

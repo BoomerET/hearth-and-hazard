@@ -1,0 +1,32 @@
+{
+  "_id": "qhIuHXwQAfAbCRbE",
+  "_key": "!journal!qhIuHXwQAfAbCRbE",
+  "name": "008. The Crossed Keys",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 8000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "r0tUdwQoFPIANqOL",
+      "_key": "!journal.pages!qhIuHXwQAfAbCRbE.r0tUdwQoFPIANqOL",
+      "name": "008. The Crossed Keys",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 8 · Town and City</span><h1>The Crossed Keys</h1>\n<p class=\"hh-tagline\">Respectable tavern with a thieves&#x27; guild behind it.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Fencing loot, shady jobs</span></p></header>\n<p class=\"hh-desc\">The front room is clean, quiet and dull, with a fat cat by the fire.  A Streetwise roll shows which barmaid takes the &quot;special order.&quot;  Whoever orders it is led to the back room, where the real business happens.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>&quot;Smiling&quot; Tobin Vell</strong>, guildmaster in disguise.</p>\n<p><em>Traits:</em> Charisma 2, Selfish (12), Enemy (the watch captain, 9).</p>\n<p><em>Skills:</em> Fast-Talk-15, Merchant-14, Smuggling-13, Knife-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room (front)</td><td>$20</td></tr><tr><td>Meal (front)</td><td>$5</td></tr><tr><td>Loot fenced (back room)</td><td>30% of value</td></tr><tr><td>Forged papers</td><td>$100 and up</td></tr><tr><td>Introduction to a specialist</td><td>A fee</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for known guild members.</li><li>−4 for paladins, watchmen and anyone who arrests people for a living.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The guild wants a lock opened in the old treasury vault, and it pays in gold, not favors.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Tobin offers the heroes a job: &quot;retrieve&quot; a relic from a temple that, he says, stole it first.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-HF5a3xqU1vLgoBiu\"><h3>Secret (GM only)</h3><p>The watch captain is Tobin&#x27;s sister.  Their feud is real, but she would never let him hang.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

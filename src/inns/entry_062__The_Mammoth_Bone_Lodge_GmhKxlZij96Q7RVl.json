@@ -1,0 +1,32 @@
+{
+  "_id": "GmhKxlZij96Q7RVl",
+  "_key": "!journal!GmhKxlZij96Q7RVl",
+  "name": "062. The Mammoth Bone Lodge",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 62000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "durY716daqvwRE5q",
+      "_key": "!journal.pages!GmhKxlZij96Q7RVl.durY716daqvwRE5q",
+      "name": "062. The Mammoth Bone Lodge",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 62 · Wilderness</span><h1>The Mammoth Bone Lodge</h1>\n<p class=\"hh-tagline\">Tundra lodge built from the bones of great beasts.</p>\n<p class=\"hh-meta\"><span>Where: Tundra</span><span>Price tier: Low</span><span>Best for: Hunting, ancient beasts</span></p></header>\n<p class=\"hh-desc\">Mammoth ribs arch over the lodge, covered in hides.  Lamps of fat burn all night.  The tribe&#x27;s elders share food and stories with any guest who brings news.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Elder Ukko</strong>, tribal elder.</p>\n<p><em>Traits:</em> Code of Honor (hospitality), Hard of Hearing, Intuition.</p>\n<p><em>Skills:</em> Survival (Arctic)-16, Hidden Lore (Ancient Beasts)-14, Spear-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Place by the lamp</td><td>A gift or news</td></tr><tr><td>Dried meat</td><td>$2</td></tr><tr><td>Guide on the ice</td><td>$15 per day</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who brings news from far away.</li><li>−3 for anyone who wastes food.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The thaw has uncovered a huge beast frozen in the ice, and it looks fresh.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The frozen beast&#x27;s eye moves.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-mw6f7Zmq62dUOnwJ\"><h3>Secret (GM only)</h3><p>The elders&#x27; ancestors froze the beast with powerful magic.  The thaw is breaking it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

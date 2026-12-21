@@ -1,0 +1,338 @@
+{
+  "_id": "2rGv77Myi5wvBz5L",
+  "_key": "!tables!2rGv77Myi5wvBz5L",
+  "name": "Hearth and Hazard: Wilderness",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d20",
+  "description": "<p>Roll for a random wilderness inn.  Click the result to open its journal entry.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "V5l9wZjrxlDDOcMS",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.V5l9wZjrxlDDOcMS",
+      "type": "document",
+      "name": "The Copper Kettle",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.fTn37no8jACNKrYP",
+      "description": "<p>No. 7.  Dwarven bunkhouse cut into a hillside.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "NtA6CIwPhrMqA3ah",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.NtA6CIwPhrMqA3ah",
+      "type": "document",
+      "name": "The Treehouse",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.cQaYFoSr2zxWagNh",
+      "description": "<p>No. 44.  Guest lodge in an elven forest village.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "BZX5JUOiOA01he9R",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.BZX5JUOiOA01he9R",
+      "type": "document",
+      "name": "The Hunter's Lodge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.NSegs92itpmdKZdo",
+      "description": "<p>No. 45.  Noble&#x27;s hunting lodge that rents rooms to paying guests.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "vgXWrOpi8G02lDiG",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.vgXWrOpi8G02lDiG",
+      "type": "document",
+      "name": "The Hot Springs",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.jw3tv6hX9NK6yQch",
+      "description": "<p>No. 46.  Mountain spa built around steaming pools.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "YUJEl6GhtNFTGvMz",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.YUJEl6GhtNFTGvMz",
+      "type": "document",
+      "name": "The Bog Lantern",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.QHApRMlbfZ8x0UwH",
+      "description": "<p>No. 47.  Stilt house in the middle of a marsh.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "N1rL88jwBM15V6g2",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.N1rL88jwBM15V6g2",
+      "type": "document",
+      "name": "The Eyrie",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.zB4nYhpcorlgk2wV",
+      "description": "<p>No. 48.  Cliff-top inn reached by a basket lift.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "uQBjCM5ouBBjkCc4",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.uQBjCM5ouBBjkCc4",
+      "type": "document",
+      "name": "The Barrow Inn",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.iJcCyQq0OBtMMmRN",
+      "description": "<p>No. 49.  Moorland inn built against an ancient burial mound.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Vk7AzXFdYCfsGzBf",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.Vk7AzXFdYCfsGzBf",
+      "type": "document",
+      "name": "The Wolf's Den",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.gVUB0FUCbccCU1am",
+      "description": "<p>No. 50.  Winter hunting camp in the northern pines.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "TdSh0hN2sU5LRzku",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.TdSh0hN2sU5LRzku",
+      "type": "document",
+      "name": "The Mushroom Ring",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.nq9lEPRO6iAFlkkQ",
+      "description": "<p>No. 51.  Fey inn that appears in a fairy ring after dark.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ezRPF85aeUE5XKhr",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.ezRPF85aeUE5XKhr",
+      "type": "document",
+      "name": "The Lighthouse",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.VlYOHitVL142kHUm",
+      "description": "<p>No. 52.  Lonely lighthouse that takes in shipwrecked guests.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "VeJxJ1creyS1C43C",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.VeJxJ1creyS1C43C",
+      "type": "document",
+      "name": "The Trapper's Post",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.50DavskqXu3M9lob",
+      "description": "<p>No. 53.  Fur-trading post deep in the wilds.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "v361gNgiKRvhGOQi",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.v361gNgiKRvhGOQi",
+      "type": "document",
+      "name": "The Oasis",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.mqVPmTK11HnYcnfD",
+      "description": "<p>No. 54.  Desert caravanserai built around a deep well.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "SOZMBzurhAJhbjuU",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.SOZMBzurhAJhbjuU",
+      "type": "document",
+      "name": "The Ice Hall",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.ZQnl1VVNOgQEB3vf",
+      "description": "<p>No. 55.  Northern mead hall where travelers are welcome guests.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jxKXyy72WAeVzmxJ",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.jxKXyy72WAeVzmxJ",
+      "type": "document",
+      "name": "The Hermit's Cave",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.h0UnakcptgJiTxg3",
+      "description": "<p>No. 56.  Sage&#x27;s cave that shelters seekers of wisdom.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9xKyRN6E7S6HIoio",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.9xKyRN6E7S6HIoio",
+      "type": "document",
+      "name": "The Moon Pool Camp",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.NFyKCiudJYjveyJs",
+      "description": "<p>No. 57.  Druids&#x27; grove that hosts travelers by a sacred pool.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "VZ8wSlsQU53W5nEx",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.VZ8wSlsQU53W5nEx",
+      "type": "document",
+      "name": "The Bandit's Welcome",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.QE1l4w0WKVSryT02",
+      "description": "<p>No. 58.  Outlaws&#x27; camp that runs an inn for travelers.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "CurvIEBgxR0iwIwx",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.CurvIEBgxR0iwIwx",
+      "type": "document",
+      "name": "The Giant's Footstool",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.NCnoCUU8SZiX9aIa",
+      "description": "<p>No. 59.  Halfling inn built inside an enormous stone boot.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "KPMTq6Zz009CV6Bt",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.KPMTq6Zz009CV6Bt",
+      "type": "document",
+      "name": "The Spider Bridge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.fRxhRdFaYk6qpK6m",
+      "description": "<p>No. 60.  Lodge at the edge of a chasm crossed by a rope bridge.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "wlYW45jGn85o9NVf",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.wlYW45jGn85o9NVf",
+      "type": "document",
+      "name": "The Beached Ship",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.oXNgs7ZHdxsyvaP3",
+      "description": "<p>No. 61.  Inn inside a wrecked warship on a lonely beach.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f150xMkOax6uyiEs",
+      "_key": "!tables.results!2rGv77Myi5wvBz5L.f150xMkOax6uyiEs",
+      "type": "document",
+      "name": "The Mammoth Bone Lodge",
+      "documentUuid": "Compendium.hearth-and-hazard.inns.JournalEntry.GmhKxlZij96Q7RVl",
+      "description": "<p>No. 62.  Tundra lodge built from the bones of great beasts.</p>",
+      "img": "icons/svg/oak.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ]
+}

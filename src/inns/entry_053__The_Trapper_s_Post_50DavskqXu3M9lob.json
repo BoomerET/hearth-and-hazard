@@ -1,0 +1,32 @@
+{
+  "_id": "50DavskqXu3M9lob",
+  "_key": "!journal!50DavskqXu3M9lob",
+  "name": "053. The Trapper's Post",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 53000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Imxr3MGRWR4N3ZIg",
+      "_key": "!journal.pages!50DavskqXu3M9lob.Imxr3MGRWR4N3ZIg",
+      "name": "053. The Trapper's Post",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 53 · Wilderness</span><h1>The Trapper&#x27;s Post</h1>\n<p class=\"hh-tagline\">Fur-trading post deep in the wilds.</p>\n<p class=\"hh-meta\"><span>Where: Wild river</span><span>Price tier: Medium</span><span>Best for: Furs, trade, wild creatures</span></p></header>\n<p class=\"hh-desc\">Pelts hang from every beam and the trade counter is scarred by a hundred knives.  Trappers come in twice a year to sell.  The rest of the time it&#x27;s just the trader and his traps.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Rolf Hatchet</strong>, fur trader.</p>\n<p><em>Traits:</em> Greed (12), Stubbornness, Hard of Hearing.</p>\n<p><em>Skills:</em> Merchant-13, Traps-15, Survival (Woodlands)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bunk</td><td>$6</td></tr><tr><td>Beans and bacon</td><td>$2</td></tr><tr><td>Furs</td><td>Market price</td></tr><tr><td>Traps</td><td>$20 each</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for trappers.</li><li>−2 for anyone who sells to the competition.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Something has been stealing from traps all along the river and leaving the traps untouched.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Rolf offers $300 for whatever it is, dead or alive.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-66Vno75LsnjLC6c3\"><h3>Secret (GM only)</h3><p>The thief is a hungry young troll whose mother was killed by trappers.  It&#x27;s learning to talk.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "9QXk8vOjxJbjKn1Y",
+  "_key": "!journal!9QXk8vOjxJbjKn1Y",
+  "name": "031. The Weary Pilgrim",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 31000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "fbdLK1bwFRTcO8W4",
+      "_key": "!journal.pages!9QXk8vOjxJbjKn1Y.fbdLK1bwFRTcO8W4",
+      "name": "031. The Weary Pilgrim",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 31 · Road and River</span><h1>The Weary Pilgrim</h1>\n<p class=\"hh-tagline\">Waystation on the pilgrim road.</p>\n<p class=\"hh-meta\"><span>Where: Pilgrim road</span><span>Price tier: Free to low</span><span>Best for: Rest, relics, faithful company</span></p></header>\n<p class=\"hh-desc\">A long hall with straw beds, a soup kitchen and a tiny shrine.  Pilgrims of every kind sing at night.  Peddlers sell relics outside the gate, most of them fake.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Sister Maud</strong>, lay sister.</p>\n<p><em>Traits:</em> Charitable (12), Honesty (12), Secret (fake relic).</p>\n<p><em>Skills:</em> First Aid-13, Theology-12, Cooking-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Straw bed</td><td>Free, donation welcome</td></tr><tr><td>Soup and bread</td><td>$1</td></tr><tr><td>Relic (outside the gate)</td><td>$5 to $500</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for pilgrims.</li><li>−2 for relic peddlers.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A &quot;living saint&quot; on the road ahead demands tribute from every pilgrim.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The saint is a bandit in robes with real healing power, and the pilgrims refuse to hear a word against him.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-zwBUpNtaLZLUHn4M\"><h3>Secret (GM only)</h3><p>The shrine&#x27;s own relic is a fake.  Maud has known for twenty years, and she fears what the pilgrims will do if they learn it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "rbnetYzbohFEpJgf",
+  "_key": "!journal!rbnetYzbohFEpJgf",
+  "name": "021. The Dancing Bear",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 21000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "X75EuZfaIG2ITSnI",
+      "_key": "!journal.pages!rbnetYzbohFEpJgf.X75EuZfaIG2ITSnI",
+      "name": "021. The Dancing Bear",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 21 · Town and City</span><h1>The Dancing Bear</h1>\n<p class=\"hh-tagline\">Bards&#x27; tavern with a stage and a real bear.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Music, fame, celebrations</span></p></header>\n<p class=\"hh-desc\">A wooden stage, a packed room and a bear on a long chain who dances when the fiddle plays.  The music never stops before midnight.  Heroes with a good story to tell drink free.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Jonas Merriweather</strong>, fiddler.</p>\n<p><em>Traits:</em> Gregarious, Charisma 1, Sense of Duty (the bear).</p>\n<p><em>Skills:</em> Musical Instrument (Fiddle)-16, Singing-14, Carousing-15.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Stage time</td><td>Free; a Performance roll earns 1d×5 in tips</td></tr><tr><td>Ballad written about your deeds</td><td>$25</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for performers.</li><li>+1 per level of the heroes&#x27; Reputation.</li><li>−2 for hecklers.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A famous bard&#x27;s lost ballad names the hiding place of a king&#x27;s treasure, if you know the missing verse.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The bear breaks its chain and escapes into the night, and the watch wants it dead by morning.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-SYUOYtT6Nv3AJnMF\"><h3>Secret (GM only)</h3><p>The bear is Jonas&#x27;s brother, cursed by a witch.  Jonas has been looking for a way to break the curse for nine years.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

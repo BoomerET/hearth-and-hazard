@@ -1,0 +1,32 @@
+{
+  "_id": "r2r8wl4ybWbFZd1I",
+  "_key": "!journal!r2r8wl4ybWbFZd1I",
+  "name": "013. The Scholar's Lamp",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 13000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "thXUmBxGMYPRPk5K",
+      "_key": "!journal.pages!r2r8wl4ybWbFZd1I.thXUmBxGMYPRPk5K",
+      "name": "013. The Scholar's Lamp",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 13 · Town and City</span><h1>The Scholar&#x27;s Lamp</h1>\n<p class=\"hh-tagline\">Student tavern beside the academy.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Low</span><span>Best for: Research, lore, debates</span></p></header>\n<p class=\"hh-desc\">Books are stacked on every windowsill and students argue over cheap wine until the candles gutter.  Wednesday is debate night, and the losers buy the next round.  The walls are covered in chalked equations nobody is allowed to wipe off.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Professor Ulric Vane</strong>, retired lecturer.</p>\n<p><em>Traits:</em> Absent-Mindedness, Curious (6), Charitable (12).</p>\n<p><em>Skills:</em> Research-15, History-14, Thaumatology-11.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bed, students</td><td>$8</td></tr><tr><td>Bed, everyone else</td><td>$15</td></tr><tr><td>Library pass</td><td>$5 per day</td></tr><tr><td>Research done for you (a week)</td><td>$40</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who wins a debate (a Quick Contest of a suitable IQ-based skill).</li><li>−1 for anyone who interrupts a debate.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A student went into the academy&#x27;s sealed stacks a month ago and has been seen since, but only in mirrors.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The students dare the heroes to steal a rival academy&#x27;s stuffed basilisk.  It is not stuffed.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-zy9DMbuvdBUSMLJi\"><h3>Secret (GM only)</h3><p>Ulric wrote the forbidden treatise the academy burned thirty years ago.  The only surviving copy is in the sealed stacks.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

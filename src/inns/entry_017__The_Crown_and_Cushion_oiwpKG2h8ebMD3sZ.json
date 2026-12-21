@@ -1,0 +1,32 @@
+{
+  "_id": "oiwpKG2h8ebMD3sZ",
+  "_key": "!journal!oiwpKG2h8ebMD3sZ",
+  "name": "017. The Crown and Cushion",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "QOK53CZp4f2di7Q8",
+      "_key": "!journal.pages!oiwpKG2h8ebMD3sZ.QOK53CZp4f2di7Q8",
+      "name": "017. The Crown and Cushion",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 17 · Town and City</span><h1>The Crown and Cushion</h1>\n<p class=\"hh-tagline\">Courtiers&#x27; inn in the shadow of the palace.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: High</span><span>Best for: Court intrigue, introductions</span></p></header>\n<p class=\"hh-desc\">Tapestries, silver candlesticks and a staff trained to forget faces.  Courtiers meet here to say what they can&#x27;t say in the palace.  Every corner has a curtain, and every curtain has an ear.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Lord Percival Ashby</strong>, disgraced noble.</p>\n<p><em>Traits:</em> Status 1, Wealth (Struggling), Secret (treason), Charisma 1.</p>\n<p><em>Skills:</em> Savoir-Faire (High Society)-16, Heraldry-14, Current Affairs (High Culture)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$60</td></tr><tr><td>Scribe</td><td>$5 per page</td></tr><tr><td>Introduction at court</td><td>$100</td></tr><tr><td>Borrowed court clothes</td><td>$20 per night</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for Status 2 or higher.</li><li>−2 for commoners in muddy boots.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The queen&#x27;s champion has fallen ill, and a replacement may be chosen by tournament.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A lady hires the heroes as escorts for a masked ball.  Someone at the ball intends to kill her.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-vzQzfyD9egcx8Qi0\"><h3>Secret (GM only)</h3><p>Percival was disgraced for treason he really did commit.  He is still in touch with the plotters.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "Er8P3rdujP6dD6I2",
+  "_key": "!journal!Er8P3rdujP6dD6I2",
+  "name": "019. The Healing Hand",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 19000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "YgM1Ss7fEORWMMdT",
+      "_key": "!journal.pages!Er8P3rdujP6dD6I2.YgM1Ss7fEORWMMdT",
+      "name": "019. The Healing Hand",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 19 · Town and City</span><h1>The Healing Hand</h1>\n<p class=\"hh-tagline\">Physician&#x27;s house that rents beds to the sick and wounded.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Healing, surgery, antidotes</span></p></header>\n<p class=\"hh-desc\">Scrubbed floors, white linen and a smell of vinegar and herbs.  Jars of leeches line the windowsill.  Doctor Oake is brusque, expensive and very good.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Doctor Mirelle Oake</strong>, physician.</p>\n<p><em>Traits:</em> Callous, Workaholic, Curious (12).</p>\n<p><em>Skills:</em> Physician-15, Surgery-13, Pharmacy (Herbal)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bed with care</td><td>$15</td></tr><tr><td>Physician roll</td><td>$40</td></tr><tr><td>Surgery</td><td>$100</td></tr><tr><td>Antidote to a known poison</td><td>$40</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for fellow healers.</li><li>−2 for anyone who won&#x27;t pay in advance.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Plague has started in the south quarter, and the doctor is quietly buying up every herb in the city.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The heroes see a body-snatcher leave the back door with a sack.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-m9vdGTkv01T32F8a\"><h3>Secret (GM only)</h3><p>Oake pays the body-snatchers herself.  She is close to a cure for the plague and needs bodies to finish it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

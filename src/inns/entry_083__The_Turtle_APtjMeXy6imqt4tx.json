@@ -1,0 +1,32 @@
+{
+  "_id": "APtjMeXy6imqt4tx",
+  "_key": "!journal!APtjMeXy6imqt4tx",
+  "name": "083. The Turtle",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 83000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "R7wu0XxDEti2CLdW",
+      "_key": "!journal.pages!APtjMeXy6imqt4tx.R7wu0XxDEti2CLdW",
+      "name": "083. The Turtle",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 83 · Strange and Exotic</span><h1>The Turtle</h1>\n<p class=\"hh-tagline\">Inn on the back of a giant sea turtle.</p>\n<p class=\"hh-meta\"><span>Where: Open sea</span><span>Price tier: Medium</span><span>Best for: Sea travel, island adventures</span></p></header>\n<p class=\"hh-desc\">A whole village sits on the shell of a turtle the size of an island.  The inn&#x27;s windows look out on endless sea.  Sometimes the turtle dives, and everyone hurries inside.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Grandfather Shellback</strong>, turtle-speaker.</p>\n<p><em>Traits:</em> Animal Empathy, Unfazeable, Code of Honor (respect the turtle).</p>\n<p><em>Skills:</em> Animal Handling (Giant Turtle)-16, Swimming-15, Weather Sense-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$15</td></tr><tr><td>Seafood supper</td><td>$4</td></tr><tr><td>Ride to a coast of your choice</td><td>Depends on the turtle&#x27;s mood</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who speaks kindly to the turtle.</li><li>−4 for anyone who carves on its shell.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The turtle is heading somewhere it hasn&#x27;t been for a hundred years.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The turtle is sick and dives without warning, and the heroes must find out why.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-AvDa4lbz680Hh7IL\"><h3>Secret (GM only)</h3><p>The turtle is going home to die.  The village needs to find a new turtle before it does.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

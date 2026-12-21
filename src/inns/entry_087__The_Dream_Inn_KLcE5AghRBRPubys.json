@@ -1,0 +1,32 @@
+{
+  "_id": "KLcE5AghRBRPubys",
+  "_key": "!journal!KLcE5AghRBRPubys",
+  "name": "087. The Dream Inn",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 87000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "ogJnGg871uRLnTAD",
+      "_key": "!journal.pages!KLcE5AghRBRPubys.ogJnGg871uRLnTAD",
+      "name": "087. The Dream Inn",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 87 · Strange and Exotic</span><h1>The Dream Inn</h1>\n<p class=\"hh-tagline\">Inn where every guest shares the same dream.</p>\n<p class=\"hh-meta\"><span>Where: Quiet valley</span><span>Price tier: High</span><span>Best for: Dreams, visions, secrets</span></p></header>\n<p class=\"hh-desc\">Soft beds, lavender pillows and a deep, perfect sleep.  Every guest dreams the same dream, and wakes remembering it.  Some come to talk to loved ones far away.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Madam Somnia</strong>, dream-keeper.</p>\n<p><em>Traits:</em> Empathy, Secret (dream thief), Charisma 1.</p>\n<p><em>Skills:</em> Hypnotism-15, Hidden Lore (Dreams)-15, Psychology-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$50</td></tr><tr><td>A guided dream</td><td>$100</td></tr><tr><td>Dream-reading</td><td>$20</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who shares a dream.</li><li>−2 for anyone who refuses to sleep.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Some guests wake up with skills they didn&#x27;t have before.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A hero wakes knowing a stranger&#x27;s deepest secret.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-JWFcHnmgH9Fds8Sf\"><h3>Secret (GM only)</h3><p>Somnia steals secrets from dreams and sells them.  The hero has received a secret by mistake.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "wbp8s0x5OFyswDLV",
+  "_key": "!journal!wbp8s0x5OFyswDLV",
+  "name": "003. Brother Aldo's Hostel",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "1DgE2bpcAmSE8V7t",
+      "_key": "!journal.pages!wbp8s0x5OFyswDLV.1DgE2bpcAmSE8V7t",
+      "name": "003. Brother Aldo's Hostel",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 3 · Town and City</span><h1>Brother Aldo&#x27;s Hostel</h1>\n<p class=\"hh-tagline\">Temple guesthouse beside a shrine.</p>\n<p class=\"hh-meta\"><span>Where: Town shrine</span><span>Price tier: Free to low</span><span>Best for: Healing, safe rest</span></p></header>\n<p class=\"hh-desc\">Clean straw beds, whitewashed walls and a soup pot that never empties.  Bells ring at dawn and dusk, and silence is kept after dark.  Wounded delvers often wake up here without remembering how they arrived.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Brother Aldo</strong>, kindly priest.</p>\n<p><em>Traits:</em> Pacifism (Self-Defense Only), Charitable (12), Honesty (12).</p>\n<p><em>Skills:</em> Diplomacy-14, First Aid-14, Physician-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bed, clergy and holy warriors</td><td>Free</td></tr><tr><td>Bed, everyone else</td><td>$10 &quot;donation&quot;</td></tr><tr><td>First aid</td><td>Free</td></tr><tr><td>Physician roll</td><td>$50</td></tr><tr><td>Holy water</td><td>$25 per vial</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for followers of the temple&#x27;s faith.</li><li>−2 for anyone carrying an unholy taint.</li><li>Drawn weapons inside end the reaction at Very Bad.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>A pilgrim saw lights moving in the crypt below the shrine, though no one has been buried there in a hundred years.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A sleeping pilgrim dies in the night, and the only guests near her bed are the heroes.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-m9Cd3HGJsOJLn516\"><h3>Secret (GM only)</h3><p>The crypt has a sealed door that opens into the upper level of the local dungeon.  Aldo keeps it blessed and locked and has told no one.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

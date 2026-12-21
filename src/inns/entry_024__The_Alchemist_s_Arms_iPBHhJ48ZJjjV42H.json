@@ -1,0 +1,32 @@
+{
+  "_id": "iPBHhJ48ZJjjV42H",
+  "_key": "!journal!iPBHhJ48ZJjjV42H",
+  "name": "024. The Alchemist's Arms",
+  "folder": "jDa9SYpxRxyRs56N",
+  "sort": 24000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "2o0XtT1GVRx9CLzi",
+      "_key": "!journal.pages!iPBHhJ48ZJjjV42H.2o0XtT1GVRx9CLzi",
+      "name": "024. The Alchemist's Arms",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 24 · Town and City</span><h1>The Alchemist&#x27;s Arms</h1>\n<p class=\"hh-tagline\">Inn above an alchemist&#x27;s laboratory.</p>\n<p class=\"hh-meta\"><span>Where: City</span><span>Price tier: Medium</span><span>Best for: Potions, ingredients, explosions</span></p></header>\n<p class=\"hh-desc\">The rooms are fireproofed, the windows have no glass left, and the smell changes every hour.  Colored smoke drifts up through the floorboards.  Guests sign a waiver.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Master Ozric Fume</strong>, alchemist.</p>\n<p><em>Traits:</em> Absent-Mindedness, Curious (6), Overconfidence (12).</p>\n<p><em>Skills:</em> Alchemy-15, Pharmacy (Herbal)-13, Hazardous Materials (Magical)-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Fireproof room</td><td>$25</td></tr><tr><td>Potion brewed to order</td><td>Per your campaign&#x27;s alchemy costs</td></tr><tr><td>Potion of the day (unlabeled)</td><td>$10</td></tr><tr><td>Rare ingredients bought</td><td>Market price</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for alchemists and wizards.</li><li>−2 for anyone with an open flame near the lab.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The alchemists&#x27; guild will pay well for basilisk tears, and the dungeon has a basilisk.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>An explosion at night blows a hole in the lab, and something small, clever and green escapes.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-w0qg3Gm4wsZ7fcga\"><h3>Secret (GM only)</h3><p>Ozric is brewing an elixir of youth for a dying patron.  The escaped homunculus is the only one who knows the recipe.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

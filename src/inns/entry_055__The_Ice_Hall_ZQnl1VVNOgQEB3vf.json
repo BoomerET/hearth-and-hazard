@@ -1,0 +1,32 @@
+{
+  "_id": "ZQnl1VVNOgQEB3vf",
+  "_key": "!journal!ZQnl1VVNOgQEB3vf",
+  "name": "055. The Ice Hall",
+  "folder": "Tuprf94iNp0JHPcG",
+  "sort": 55000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "3ZJ6xh9y2PJj7KBx",
+      "_key": "!journal.pages!ZQnl1VVNOgQEB3vf.3ZJ6xh9y2PJj7KBx",
+      "name": "055. The Ice Hall",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 55 · Wilderness</span><h1>The Ice Hall</h1>\n<p class=\"hh-tagline\">Northern mead hall where travelers are welcome guests.</p>\n<p class=\"hh-meta\"><span>Where: Frozen north</span><span>Price tier: Low</span><span>Best for: Feasts, contests, giants</span></p></header>\n<p class=\"hh-desc\">A long timber hall with a roaring fire, shields on the walls and mead in horns.  Warriors boast and wrestle.  The jarl welcomes every guest who can hold his drink.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Jarl Torvi</strong>, chieftain.</p>\n<p><em>Traits:</em> Gregarious, Overconfidence (12), Code of Honor (hospitality).</p>\n<p><em>Skills:</em> Carousing-16, Axe/Mace-15, Leadership-13.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bench by the fire</td><td>Free to guests</td></tr><tr><td>Mead</td><td>Free to guests</td></tr><tr><td>Gift expected on leaving</td><td>Worth $20 or more</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who boasts well (a Performance or Carousing roll).</li><li>−3 for anyone who refuses a drink.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Frost giants have been seen on the glacier for the first time in a generation.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A frost giant envoy arrives and challenges the hall to a drinking contest.  Stakes: the hall itself.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-uHFaQoQC45nIRh4n\"><h3>Secret (GM only)</h3><p>Torvi owes the giants tribute his father promised, and he has never paid it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

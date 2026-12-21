@@ -1,0 +1,32 @@
+{
+  "_id": "yh1T3S2AZoyzpVPU",
+  "_key": "!journal!yh1T3S2AZoyzpVPU",
+  "name": "043. The Snowbound",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 43000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "qokzIQwvpRm78AW1",
+      "_key": "!journal.pages!yh1T3S2AZoyzpVPU.qokzIQwvpRm78AW1",
+      "name": "043. The Snowbound",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 43 · Road and River</span><h1>The Snowbound</h1>\n<p class=\"hh-tagline\">Mountain pass hospice run by monks and their dogs.</p>\n<p class=\"hh-meta\"><span>Where: Mountain pass</span><span>Price tier: Free to low</span><span>Best for: Shelter, rescue, mysteries</span></p></header>\n<p class=\"hh-desc\">A stone hospice at the top of the pass, with great shaggy dogs that find lost travelers.  Fires burn day and night.  In bad weather, no one leaves for weeks.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Brother Ivo</strong>, monk.</p>\n<p><em>Traits:</em> Charitable (9), Sense of Duty (travelers), Vow (never turn anyone away).</p>\n<p><em>Skills:</em> Survival (Mountain)-15, Animal Handling (Dogs)-15, First Aid-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Bed</td><td>Free, donation welcome</td></tr><tr><td>Hot broth</td><td>Free</td></tr><tr><td>Rescue party</td><td>No charge</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who helps with a rescue.</li><li>−3 for anyone who takes more than their share.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>An avalanche buried a caravan carrying gold near the summit last winter.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A blizzard traps everyone inside for a week, and on the second night a guest is found murdered.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-D3cumqCF43DStuHa\"><h3>Secret (GM only)</h3><p>The monastery guards something frozen in the glacier.  The murderer came to wake it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

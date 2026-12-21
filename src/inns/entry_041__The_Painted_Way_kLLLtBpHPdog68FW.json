@@ -1,0 +1,32 @@
+{
+  "_id": "kLLLtBpHPdog68FW",
+  "_key": "!journal!kLLLtBpHPdog68FW",
+  "name": "041. The Painted Way",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 41000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "w6qOYBb9cyddv5wR",
+      "_key": "!journal.pages!kLLLtBpHPdog68FW.w6qOYBb9cyddv5wR",
+      "name": "041. The Painted Way",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 41 · Road and River</span><h1>The Painted Way</h1>\n<p class=\"hh-tagline\">Peddlers&#x27; inn where the traveling markets meet.</p>\n<p class=\"hh-meta\"><span>Where: Road</span><span>Price tier: Low</span><span>Best for: Odd goods, cursed trinkets</span></p></header>\n<p class=\"hh-desc\">Painted carts crowd the yard and the common room is a bazaar.  Peddlers sell everything from pots to prophecies.  Prices start high and keep moving.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Hesper Lamb</strong>, peddler queen.</p>\n<p><em>Traits:</em> Charisma 2, Trickster, Secret (curses her goods).</p>\n<p><em>Skills:</em> Merchant-16, Fast-Talk-14, Occultism-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$8</td></tr><tr><td>Stall space</td><td>$2 per day</td></tr><tr><td>Trinket</td><td>$1 to $100</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who haggles well (win a Quick Contest of Merchant).</li><li>−2 for anyone who accuses a peddler of cheating.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Several travelers who bought from the market have had strange bad luck on the road.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>One of the heroes&#x27; purchases is cursed and starts to take over its owner.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-vVJYjZ0lkJbHonLF\"><h3>Secret (GM only)</h3><p>Hesper curses a few items each week, then sells the cures on the next stop.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

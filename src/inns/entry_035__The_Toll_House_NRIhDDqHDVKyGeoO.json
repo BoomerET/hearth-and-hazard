@@ -1,0 +1,32 @@
+{
+  "_id": "NRIhDDqHDVKyGeoO",
+  "_key": "!journal!NRIhDDqHDVKyGeoO",
+  "name": "035. The Toll House",
+  "folder": "bKOZfyPv7CE71iNX",
+  "sort": 35000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "RKgzcPh9VeC1L8eJ",
+      "_key": "!journal.pages!NRIhDDqHDVKyGeoO.RKgzcPh9VeC1L8eJ",
+      "name": "035. The Toll House",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 35 · Road and River</span><h1>The Toll House</h1>\n<p class=\"hh-tagline\">Border customs post with rooms for travelers.</p>\n<p class=\"hh-meta\"><span>Where: Border road</span><span>Price tier: Medium</span><span>Best for: Paperwork, smuggling</span></p></header>\n<p class=\"hh-desc\">A stone house with a barrier pole across the road.  Inside are ledgers, stamps and a long queue.  Every bag is opened and every item is taxed.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Felix Drabb</strong>, customs officer.</p>\n<p><em>Traits:</em> Selfish (12), Secret (smuggling tunnel), Status 1.</p>\n<p><em>Skills:</em> Law (Customs)-13, Detect Lies-14, Administration-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$10</td></tr><tr><td>Customs duty</td><td>10% of goods&#x27; value</td></tr><tr><td>Travel papers</td><td>$20</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for anyone who declares everything.</li><li>−3 for anyone caught with undeclared goods.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>Smugglers have a tunnel under the border somewhere nearby.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>Felix declares the heroes&#x27; dungeon loot contraband and seizes it.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-9Gb8UWv5RPAyBtyZ\"><h3>Secret (GM only)</h3><p>Felix runs the tunnel himself.  The confiscated goods go through it to the other side.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "fX48iZArN8Q1lbAu",
+  "_key": "!journal!fX48iZArN8Q1lbAu",
+  "name": "089. The Frost Palace",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 89000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "wawgjJu0xnktF0W6",
+      "_key": "!journal.pages!fX48iZArN8Q1lbAu.wawgjJu0xnktF0W6",
+      "name": "089. The Frost Palace",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 89 · Strange and Exotic</span><h1>The Frost Palace</h1>\n<p class=\"hh-tagline\">Ice inn that melts every spring and is rebuilt every winter.</p>\n<p class=\"hh-meta\"><span>Where: Frozen lake</span><span>Price tier: High</span><span>Best for: Winter festivals, frost magic</span></p></header>\n<p class=\"hh-desc\">Walls, beds and furniture are carved from ice and lit from within.  Guests sleep under furs.  On the first warm day, the whole inn melts into the lake.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>The Frost Witch Ingrid</strong>, ice witch.</p>\n<p><em>Traits:</em> Temperature Tolerance (cold), Secret (the price), Magery 2.</p>\n<p><em>Skills:</em> Thaumatology-14, Artist (Ice Carving)-17, Survival (Arctic)-14.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Ice room with furs</td><td>$60</td></tr><tr><td>Hot drink</td><td>$2</td></tr><tr><td>Ice sculpture of your likeness</td><td>$100</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who brings warm wool for her guests.</li><li>−3 for anyone who lights a fire indoors.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>This winter the inn is colder than ever, and the spring may not come.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The spring doesn&#x27;t come.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-q2nc7V8N7CSkZdwb\"><h3>Secret (GM only)</h3><p>Ingrid&#x27;s bargain with winter is that the inn stands only for a season.  This year she broke it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

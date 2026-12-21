@@ -1,0 +1,32 @@
+{
+  "_id": "Cp8bNH9x3nT3xoyU",
+  "_key": "!journal!Cp8bNH9x3nT3xoyU",
+  "name": "001. The Lantern and Ladder",
+  "folder": "oGfWy9qqUt4C1mHY",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "tqqEX4174B4lMBNT",
+      "_key": "!journal.pages!Cp8bNH9x3nT3xoyU.tqqEX4174B4lMBNT",
+      "name": "001. The Lantern and Ladder",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 1 · Dungeon-Side</span><h1>The Lantern and Ladder</h1>\n<p class=\"hh-tagline\">Adventurers&#x27; inn on the main street of a dungeon town.</p>\n<p class=\"hh-meta\"><span>Where: Dungeon town</span><span>Price tier: Low</span><span>Best for: Selling loot, meeting rivals</span></p></header>\n<p class=\"hh-desc\">A ladder hangs from the ceiling beam over the bar, one rung for every party that came back rich.  The walls are covered in cracked shields, broken blades and a stuffed owlbear head with a candle in its mouth.  It is loud, smoky and full of people comparing scars.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Marta Greyhollow</strong>, retired delver.</p>\n<p><em>Traits:</em> One Eye, Bad Temper (12), Sense of Duty (adventurers).</p>\n<p><em>Skills:</em> Merchant-13, Streetwise-14, Broadsword-15 (the blade stays under the bar).</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Floor space</td><td>$5</td></tr><tr><td>Shared bed</td><td>$10</td></tr><tr><td>Private room</td><td>$20</td></tr><tr><td>Hot &quot;delver&#x27;s bath&quot;</td><td>$3</td></tr><tr><td>Locked gear chest</td><td>$2 per week</td></tr><tr><td>Monster parts bought</td><td>40% of value</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+1 for showing a fresh dungeon trophy.</li><li>−3 for anyone who has ever skipped out on a tab.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The map seller in the corner booth sells real maps about one time in three.  Nobody knows which ones.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>A party that never came back left a large tab.  Their creditor, a nervous moneylender, thinks the heroes look exactly like them.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-p8aLjz2h9bK3xCZA\"><h3>Secret (GM only)</h3><p>Marta quietly buys dead delvers&#x27; gear from the town watch and returns heirlooms to families for free.  Some families have paid her back with dungeon secrets.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

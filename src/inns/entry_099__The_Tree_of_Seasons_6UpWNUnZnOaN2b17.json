@@ -1,0 +1,32 @@
+{
+  "_id": "6UpWNUnZnOaN2b17",
+  "_key": "!journal!6UpWNUnZnOaN2b17",
+  "name": "099. The Tree of Seasons",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 99000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "9v0Z5suvGwxAwlG6",
+      "_key": "!journal.pages!6UpWNUnZnOaN2b17.9v0Z5suvGwxAwlG6",
+      "name": "099. The Tree of Seasons",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 99 · Strange and Exotic</span><h1>The Tree of Seasons</h1>\n<p class=\"hh-tagline\">Inn in a giant tree where each floor is a different season.</p>\n<p class=\"hh-meta\"><span>Where: Enchanted forest</span><span>Price tier: High</span><span>Best for: Fey, seasons, healing</span></p></header>\n<p class=\"hh-desc\">Spring blossoms on the ground floor, summer sun on the second, autumn leaves on the third and winter snow at the top.  Guests pick the season that suits them.  The tree changes slowly over a year.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>The Four Sisters</strong>, seasonal spirits.</p>\n<p><em>Traits:</em> Unaging, Empathy, Sense of Duty (the tree).</p>\n<p><em>Skills:</em> Naturalist-17, Herb Lore-16, Weather Sense-18.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>A room in your chosen season</td><td>$40</td></tr><tr><td>Healing in the spring floor</td><td>$30; +2 to HT rolls for recovery</td></tr><tr><td>Seasonal fruit</td><td>$5</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for anyone who compliments all four sisters equally.</li><li>−3 for anyone who favors one.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The winter sister has locked herself in at the top, and the tree is freezing.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The tree&#x27;s lower floors start to freeze.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-2t12grur5unbP5MD\"><h3>Secret (GM only)</h3><p>The winter sister is jealous, and wants the whole tree for herself.  The others need outside help.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}

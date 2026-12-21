@@ -1,0 +1,32 @@
+{
+  "_id": "I33udVNAVPTxgd4X",
+  "_key": "!journal!I33udVNAVPTxgd4X",
+  "name": "086. The Upside-Down",
+  "folder": "o1Ra0mh9OEjYuI93",
+  "sort": 86000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "Zlwcq7i4wUFubXn9",
+      "_key": "!journal.pages!I33udVNAVPTxgd4X.Zlwcq7i4wUFubXn9",
+      "name": "086. The Upside-Down",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hh-inn\">\n<header class=\"hh-header\"><span class=\"hh-num\">No. 86 · Strange and Exotic</span><h1>The Upside-Down</h1>\n<p class=\"hh-tagline\">Cavern inn built on the ceiling, where gravity is reversed.</p>\n<p class=\"hh-meta\"><span>Where: Underground</span><span>Price tier: Medium</span><span>Best for: Strangeness, magical study</span></p></header>\n<p class=\"hh-desc\">Step through a doorway and fall up onto the ceiling.  Furniture, beds and patrons all hang from the cave roof, and the floor is far overhead.  Drinks pour upward.</p>\n<div class=\"hh-statblock\"><h2>Host</h2>\n<p><strong>Professor Topsy</strong>, wizard.</p>\n<p><em>Traits:</em> Absent-Mindedness, Curious (6), Magery 2.</p>\n<p><em>Skills:</em> Thaumatology-15, Physics (Paraphysics)-13, Acrobatics-12.</p></div>\n<h2>Services and prices</h2>\n<table class=\"hh-prices\"><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Room</td><td>$20</td></tr><tr><td>Spell lesson</td><td>$40</td></tr><tr><td>Gravity charm (works 1 hour)</td><td>$50</td></tr></tbody></table>\n<h2>Reactions</h2><ul class=\"hh-reactions\"><li>+2 for wizards.</li><li>−2 for anyone who throws up.</li></ul>\n<div class=\"hh-box hh-rumor\"><h3>House rumor</h3><p>The gravity spell is weakening, and things fall down for a moment every night.</p></div>\n<div class=\"hh-box hh-hook\"><h3>Hook</h3><p>The spell fails completely while everyone is asleep.</p></div>\n<section class=\"secret hh-secret\" id=\"secret-O2m2lY8YEUpCdMZb\"><h3>Secret (GM only)</h3><p>Topsy cast the spell by accident and has no idea how to fix it.</p></section>\n</div>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ]
+}
