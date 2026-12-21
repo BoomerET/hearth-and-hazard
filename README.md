@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="[examples/certified-95.9-ai.png](https://github.com/user-attachments/assets/61ae4506-5ea6-4f05-bb95-62b8704830b3)"
+    src="certified-95.9-ai.png"
     alt="Certified 95.9% AI"
     width="200"
   />
