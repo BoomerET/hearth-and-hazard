@@ -1,6 +1,12 @@
 # Hearth and Hazard: Inns for GURPS
 
-<img width="1254" height="1254" alt="certified-95 9-ai" src="https://github.com/user-attachments/assets/61ae4506-5ea6-4f05-bb95-62b8704830b3" />
+<p align="center">
+  <img
+    src="[examples/certified-95.9-ai.png](https://github.com/user-attachments/assets/61ae4506-5ea6-4f05-bb95-62b8704830b3)"
+    alt="Certified 95.9% AI"
+    width="200"
+  />
+</p>
 
 A Foundry VTT module with 100 inns, taverns and lodgings for GURPS Fourth Edition, Dungeon Fantasy style.  This is version 1.0.0.
 
